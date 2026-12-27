@@ -2,14 +2,25 @@ package com.example.mytube
 
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.app.PictureInPictureParams
+import android.content.Context
+import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.webkit.*
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import java.io.ByteArrayInputStream
+
+// Screen off ba app-er baire gelew WebView-ke "visible" rakhe
+class PlayWebView(context: Context) : WebView(context) {
+    override fun onWindowVisibilityChanged(visibility: Int) {
+        super.onWindowVisibilityChanged(View.VISIBLE)
+    }
+}
 
 class MainActivity : Activity() {
     private lateinit var root: FrameLayout
@@ -18,12 +29,15 @@ class MainActivity : Activity() {
     private var fullView: View? = null
     private var fullCallback: WebChromeClient.CustomViewCallback? = null
     private val bg = Color.rgb(12, 13, 17)
-
     private val blocked = listOf("doubleclick.net", "googlesyndication.com",
         "googleadservices.com", "/pagead/", "/api/stats/ads")
 
     private val adSkip = """
         (function(){if(window.__ab)return;window.__ab=1;
+        Object.defineProperty(document,'hidden',{get:function(){return false;}});
+        Object.defineProperty(document,'visibilityState',{get:function(){return 'visible';}});
+        ['visibilitychange','webkitvisibilitychange'].forEach(function(n){
+        window.addEventListener(n,function(e){e.stopImmediatePropagation();},true);});
         var s=document.createElement('style');
         s.textContent='ytm-promoted-sparkles-web-renderer,ytm-promoted-video-renderer,ytm-companion-slot,ad-slot-renderer{display:none!important}';
         document.documentElement.appendChild(s);
@@ -73,10 +87,13 @@ class MainActivity : Activity() {
 
         root = FrameLayout(this).apply { fitsSystemWindows = true; setBackgroundColor(bg) }
         page = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        web = WebView(this)
+        web = PlayWebView(this)
         web.setBackgroundColor(bg)
         web.settings.javaScriptEnabled = true
         web.settings.domStorageEnabled = true
+        web.settings.mediaPlaybackRequiresUserGesture = false
+        if (Build.VERSION.SDK_INT >= 33)
+            requestPermissions(arrayOf("android.permission.POST_NOTIFICATIONS"), 1)
         CookieManager.getInstance().setAcceptCookie(true)
         CookieManager.getInstance().setCookie("https://m.youtube.com", "PREF=f6=400; domain=.youtube.com; path=/")
 
@@ -113,6 +130,30 @@ class MainActivity : Activity() {
             web.loadUrl("https://m.youtube.com")
     }
 
+    override fun onPause() {
+        super.onPause()
+        val service = Intent(this, PlayService::class.java)
+        if (Build.VERSION.SDK_INT >= 26) startForegroundService(service) else startService(service)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        stopService(Intent(this, PlayService::class.java))
+    }
+
+    // Fullscreen video cholar somoy Home chaple chhoto window (PiP)
+    override fun onUserLeaveHint() {
+        super.onUserLeaveHint()
+        if (fullView != null && Build.VERSION.SDK_INT >= 26)
+            enterPictureInPictureMode(PictureInPictureParams.Builder().build())
+    }
+
+    override fun onDestroy() {
+        stopService(Intent(this, PlayService::class.java))
+        web.destroy()
+        super.onDestroy()
+    }
+
     private fun exitFullscreen() {
         val v = fullView ?: return
         root.removeView(v)
@@ -133,4 +174,5 @@ class MainActivity : Activity() {
         else if (web.canGoBack()) web.goBack()
         else super.onBackPressed()
     }
+
 }
