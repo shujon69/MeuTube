@@ -5,15 +5,22 @@ import android.app.Activity
 import android.app.PictureInPictureParams
 import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.content.pm.ActivityInfo
 import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.view.Gravity
+import android.view.MotionEvent
 import android.view.View
 import android.webkit.*
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import android.widget.TextView
 import java.io.ByteArrayInputStream
+import java.net.URL
+import org.json.JSONArray
 
 // Screen off ba app-er baire gelew WebView-ke "visible" rakhe
 class PlayWebView(context: Context) : WebView(context) {
@@ -39,10 +46,14 @@ class MainActivity : Activity() {
         ['visibilitychange','webkitvisibilitychange'].forEach(function(n){
         window.addEventListener(n,function(e){e.stopImmediatePropagation();},true);});
         var s=document.createElement('style');
-        s.textContent='ytm-promoted-sparkles-web-renderer,ytm-promoted-video-renderer,ytm-companion-slot,ad-slot-renderer{display:none!important}';
+        s.textContent='ytm-promoted-sparkles-web-renderer,ytm-promoted-video-renderer,ytm-companion-slot,ad-slot-renderer,ytm-thumbnail-overlay-resume-playback-renderer{display:none!important}';
         document.documentElement.appendChild(s);
+        document.addEventListener('ratechange',function(e){if(e.target.__sp)localStorage.setItem('mspeed',e.target.playbackRate);},true);
+        document.addEventListener('playing',function(e){var x=e.target;if(x.__sp!==x.currentSrc){var r=+localStorage.getItem('mspeed');if(r)x.playbackRate=r;x.__sp=x.currentSrc;}},true);
         var m=false;setInterval(function(){
         var v=document.querySelector('video'),a=document.querySelector('.ad-showing');
+        var k=window.__sb;if(k&&v&&!a&&location.search.indexOf(k.id)>0)k.s.forEach(function(g){
+        if(v.currentTime>=g[0]&&v.currentTime<g[1]-0.5)v.currentTime=g[1];});
         if(a&&v){if(!v.muted){v.muted=true;m=true;}
         if(isFinite(v.duration))v.currentTime=v.duration;
         var b=document.querySelector('.ytp-ad-skip-button,.ytp-skip-ad-button,.ytp-ad-skip-button-modern');
@@ -79,6 +90,54 @@ class MainActivity : Activity() {
         tick();setInterval(tick,400);})();
     """.trimIndent()
 
+    private val player = """
+        (function(){if(window.__pl)return;window.__pl=1;
+        function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+        var st=el('style');st.textContent='#player-control-container{display:none!important}'
+        +'.mp{position:absolute;inset:0;z-index:2147483000;font:600 13px sans-serif;color:#fff;transition:opacity .25s;background:rgba(0,0,0,.25)}'
+        +'.mp.off{opacity:0;background:none}.mp.off *{pointer-events:none}'
+        +'.mp div{position:absolute;display:flex;align-items:center;justify-content:center;box-sizing:border-box}'
+        +'.mp .b{border-radius:40px;background:rgba(20,20,20,.38);border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 1px rgba(255,255,255,.3);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}'
+        +'.mp .s{width:40px;height:40px}.mp svg{width:52%;height:52%;fill:#fff}';
+        document.documentElement.appendChild(st);
+        var o=el('div','mp'),timer;
+        function V(){return document.querySelector('video');}
+        function M(){return document.getElementById('movie_player');}
+        function show(){o.classList.remove('off');clearTimeout(timer);timer=setTimeout(function(){var v=V();if(v&&!v.paused)o.classList.add('off');},3000);}
+        function icon(d){var n='http://www.w3.org/2000/svg',g=document.createElementNS(n,'svg'),p=document.createElementNS(n,'path');
+        g.setAttribute('viewBox','0 0 24 24');p.setAttribute('d',d);g.appendChild(p);return g;}
+        function btn(css,child,fn,cls){var b=el('div',cls||'b s');b.style.cssText=css;if(child.nodeType)b.appendChild(child);else b.textContent=child;
+        b.onclick=function(e){e.stopPropagation();fn(b);show();};o.appendChild(b);return b;}
+        var PLAY='M8 5v14l11-7z',PAUSE='M6 5h4v14H6zM14 5h4v14h-4z';
+        btn('left:8px;top:8px',icon('M7 9l5 5 5-5 2 2-7 7-7-7z'),function(){location.href='meutube://mini';});
+        btn('left:56px;top:8px',icon('M12 3a9 9 0 0 0-9 9v7h6v-7H5a7 7 0 0 1 14 0h-4v7h6v-7a9 9 0 0 0-9-9z'),function(){var v=V();if(v)v.style.opacity=v.style.opacity==='0'?'1':'0';});
+        var cc=0;btn('right:56px;top:8px','CC',function(){var m=M();if(!m||!m.loadModule)return;cc=!cc;
+        if(cc){m.loadModule('captions');var l=m.getOption('captions','tracklist');if(l&&l[0])m.setOption('captions','track',l[0]);}else m.unloadModule('captions');});
+        btn('right:8px;top:8px',icon('M10 2h4l.5 3 2.5 1.4 2.8-1.1 2 3.5-2.3 1.9v2.6l2.3 1.9-2 3.5-2.8-1.1-2.5 1.4-.5 3h-4l-.5-3L7 17.600l-2.800 1.100-2-3.500 2.300-1.900v-2.600L2.200 8.800l2-3.500L7 6.400 9.500 5zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),function(){
+        var c=document.getElementById('player-control-container');o.style.display='none';if(c)c.style.setProperty('display','block','important');
+        setTimeout(function(){o.style.display='';if(c)c.style.removeProperty('display');},6000);});
+        var mid='top:50%;transform:translate(-50%,-50%);';
+        var pp=btn(mid+'left:50%;width:68px;height:68px',icon(PAUSE),function(){var v=V();if(v){if(v.paused)v.play();else v.pause();}},'b');
+        btn(mid+'left:28%',icon('M6 6h2v12H6zM20 6v12l-10-6z'),function(){history.back();});
+        btn(mid+'left:72%',icon('M16 6h2v12h-2zM4 6l10 6-10 6z'),function(){var m=M();if(m&&m.nextVideo)m.nextVideo();});
+        var tm=btn('left:8px;bottom:18px;height:32px;padding:0 12px','0:00',function(){},'b');
+        var rates=[1,1.25,1.5,2,0.5];var sp=btn('right:120px;bottom:18px;height:32px;width:44px','1x',function(){var v=V();if(v)v.playbackRate=rates[(rates.indexOf(v.playbackRate)+1)%rates.length];},'b');
+        var qs=['hd1080','hd720','large','medium'],qn=['1080p','720p','480p','360p'],q=-1;
+        btn('right:54px;bottom:18px;height:32px;width:60px','Auto',function(b){var m=M();if(!m||!m.setPlaybackQualityRange)return;q=(q+1)%4;m.setPlaybackQualityRange(qs[q],qs[q]);b.textContent=qn[q];},'b');
+        btn('right:8px;bottom:14px',icon('M4 4h6v2H6v4H4zM14 4h6v6h-2V6h-4zM4 14h2v4h4v2H4zM18 14h2v6h-6v-2h4z'),function(){
+        if(document.fullscreenElement)document.exitFullscreen();else if(o.parentNode)o.parentNode.requestFullscreen();});
+        var bar=btn('left:8px;right:8px;bottom:0;height:14px','',function(){},'');var line=el('div'),fill=el('div');
+        line.style.cssText='left:0;right:0;top:6px;height:3px;background:rgba(255,255,255,.3)';fill.style.cssText='left:0;top:0;height:3px;background:#f33';
+        line.appendChild(fill);bar.appendChild(line);
+        bar.onclick=function(e){e.stopPropagation();var v=V(),r=bar.getBoundingClientRect();if(v&&isFinite(v.duration))v.currentTime=v.duration*(e.clientX-r.left)/r.width;show();};
+        o.onclick=function(e){e.stopPropagation();if(o.classList.contains('off'))show();else o.classList.add('off');};
+        function f(n){n=Math.floor(n||0);var h=Math.floor(n/3600),m=Math.floor(n/60)%60,x=n%60;return (h?h+':'+(m<10?'0':''):'')+m+':'+(x<10?'0':'')+x;}
+        var was;setInterval(function(){var v=V();if(location.pathname!=='/watch'||!v){o.remove();return;}
+        var host=v.closest('.html5-video-player');if(!host)return;if(o.parentNode!==host){host.appendChild(o);show();}
+        tm.textContent=f(v.currentTime)+' / '+f(v.duration);sp.textContent=v.playbackRate+'x';fill.style.width=(v.currentTime/v.duration*100||0)+'%';
+        if(was!==v.paused){was=v.paused;pp.replaceChildren(icon(was?PLAY:PAUSE));show();}},400);})();
+    """.trimIndent()
+
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -87,17 +146,28 @@ class MainActivity : Activity() {
 
         root = FrameLayout(this).apply { fitsSystemWindows = true; setBackgroundColor(bg) }
         page = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        web = PlayWebView(this)
-        web.setBackgroundColor(bg)
-        web.settings.javaScriptEnabled = true
-        web.settings.domStorageEnabled = true
-        web.settings.mediaPlaybackRequiresUserGesture = false
+        web = makeWeb()
         if (Build.VERSION.SDK_INT >= 33)
             requestPermissions(arrayOf("android.permission.POST_NOTIFICATIONS"), 1)
+
+        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        root.addView(page)
+        setContentView(root)
+
+        if (savedInstanceState == null || web.restoreState(savedInstanceState) == null)
+            web.loadUrl("https://m.youtube.com")
+    }
+
+    private fun makeWeb(): WebView {
+        val w = PlayWebView(this)
+        w.setBackgroundColor(bg)
+        w.settings.javaScriptEnabled = true
+        w.settings.domStorageEnabled = true
+        w.settings.mediaPlaybackRequiresUserGesture = false
         CookieManager.getInstance().setAcceptCookie(true)
         CookieManager.getInstance().setCookie("https://m.youtube.com", "PREF=f6=400; domain=.youtube.com; path=/")
 
-        web.webViewClient = object : WebViewClient() {
+        w.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
                 val url = request.url.toString()
                 return if (blocked.any { url.contains(it) })
@@ -107,9 +177,21 @@ class MainActivity : Activity() {
             override fun onPageFinished(view: WebView, url: String) {
                 view.evaluateJavascript(adSkip, null)
                 view.evaluateJavascript(theme, null)
+                view.evaluateJavascript(player, null)
+                sponsor(view, url)
+            }
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                if (request.url.scheme != "meutube") return false
+                minimize()
+                return true
+            }
+            override fun doUpdateVisitedHistory(view: WebView, url: String, isReload: Boolean) {
+                // notun video khulle popup bondho
+                if (view === web && url.contains("/watch")) closeMini()
+                sponsor(view, url)
             }
         }
-        web.webChromeClient = object : WebChromeClient() {
+        w.webChromeClient = object : WebChromeClient() {
             override fun onShowCustomView(view: View, callback: CustomViewCallback) {
                 fullView = view
                 fullCallback = callback
@@ -121,14 +203,117 @@ class MainActivity : Activity() {
             }
             override fun onHideCustomView() { exitFullscreen() }
         }
-
-        page.addView(web, LinearLayout.LayoutParams(-1, -1))
-        root.addView(page)
-        setContentView(root)
-
-        if (savedInstanceState == null || web.restoreState(savedInstanceState) == null)
-            web.loadUrl("https://m.youtube.com")
+        return w
     }
+
+    // SponsorBlock: sponsor, intro ongsho skip
+    private fun sponsor(view: WebView, url: String) {
+        if (!url.contains("/watch")) return
+        val id = Uri.parse(url).getQueryParameter("v") ?: return
+        if (!id.matches(Regex("[A-Za-z0-9_-]{11}"))) return
+        Thread {
+            try {
+                val json = JSONArray(URL("https://sponsor.ajay.app/api/skipSegments?videoID=$id" +
+                    "&categories=%5B%22sponsor%22,%22intro%22,%22selfpromo%22,%22interaction%22%5D").readText())
+                val list = (0 until json.length()).joinToString(",") {
+                    val g = json.getJSONObject(it).getJSONArray("segment")
+                    "[${g.getDouble(0)},${g.getDouble(1)}]"
+                }
+                runOnUiThread { view.evaluateJavascript("window.__sb={id:'$id',s:[$list]};", null) }
+            } catch (e: Exception) {
+                // ei video-r kono segment nei
+            }
+        }.start()
+    }
+
+    private var mini: FrameLayout? = null
+    private var miniWeb: WebView? = null
+
+    // Video-r player-ke puro WebView jure dekhay
+    private fun videoOnly(w: WebView, on: Boolean) {
+        val css = "#player-container-id{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;z-index:2147483600!important;background:#000}" +
+            ".html5-video-player,.html5-video-container,video{width:100%!important;height:100%!important;top:0!important;left:0!important;object-fit:contain!important}" +
+            ".mp,#player-control-container{display:none!important}"
+        w.evaluateJavascript("(function(){var s=document.getElementById('mm');if(s)s.remove();" +
+            "if($on){s=document.createElement('style');s.id='mm';s.textContent='$css';" +
+            "document.documentElement.appendChild(s);}})();", null)
+    }
+
+    private fun minimize() {
+        if (mini != null) return
+        val playing = web
+        page.removeView(playing)
+        web = makeWeb()
+        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        web.loadUrl("https://m.youtube.com")
+
+        val box = FrameLayout(this)
+        box.elevation = 24f
+        box.addView(playing, FrameLayout.LayoutParams(-1, -1))
+        val touch = View(this)
+        var dx = 0f
+        var dy = 0f
+        var moved = false
+        touch.setOnTouchListener { _, e ->
+            when (e.action) {
+                MotionEvent.ACTION_DOWN -> { dx = box.translationX - e.rawX; dy = box.translationY - e.rawY; moved = false }
+                MotionEvent.ACTION_MOVE -> {
+                    val x = e.rawX + dx
+                    val y = e.rawY + dy
+                    if (Math.abs(x - box.translationX) + Math.abs(y - box.translationY) > 8) moved = true
+                    box.translationX = x
+                    box.translationY = y
+                }
+                MotionEvent.ACTION_UP -> if (!moved) expand()
+            }
+            true
+        }
+        box.addView(touch, FrameLayout.LayoutParams(-1, -1))
+        val close = TextView(this)
+        close.text = "✕"
+        close.textSize = 18f
+        close.gravity = Gravity.CENTER
+        close.setTextColor(Color.WHITE)
+        close.setBackgroundColor(Color.argb(150, 0, 0, 0))
+        close.setOnClickListener { closeMini() }
+        box.addView(close, FrameLayout.LayoutParams(dp(32), dp(32), Gravity.END or Gravity.TOP))
+        root.addView(box, FrameLayout.LayoutParams(dp(240), dp(135), Gravity.END or Gravity.BOTTOM).apply {
+            setMargins(0, 0, dp(12), dp(90))
+        })
+        mini = box
+        miniWeb = playing
+        videoOnly(playing, true)
+    }
+
+    private fun expand() {
+        val box = mini ?: return
+        val playing = miniWeb ?: return
+        page.removeView(web)
+        web.destroy()
+        box.removeView(playing)
+        root.removeView(box)
+        mini = null
+        miniWeb = null
+        web = playing
+        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        videoOnly(web, false)
+    }
+
+    private fun closeMini() {
+        val box = mini ?: return
+        root.removeView(box)
+        box.removeAllViews()
+        miniWeb?.destroy()
+        mini = null
+        miniWeb = null
+    }
+
+    override fun onPictureInPictureModeChanged(inPip: Boolean, newConfig: Configuration) {
+        super.onPictureInPictureModeChanged(inPip, newConfig)
+        if (fullView == null && mini == null) videoOnly(web, inPip)
+    }
+
+    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
     override fun onPause() {
         super.onPause()
@@ -144,12 +329,14 @@ class MainActivity : Activity() {
     // Fullscreen video cholar somoy Home chaple chhoto window (PiP)
     override fun onUserLeaveHint() {
         super.onUserLeaveHint()
-        if (fullView != null && Build.VERSION.SDK_INT >= 26)
+        val watching = mini == null && web.url?.contains("/watch") == true
+        if ((fullView != null || watching) && Build.VERSION.SDK_INT >= 26)
             enterPictureInPictureMode(PictureInPictureParams.Builder().build())
     }
 
     override fun onDestroy() {
         stopService(Intent(this, PlayService::class.java))
+        closeMini()
         web.destroy()
         super.onDestroy()
     }
@@ -171,6 +358,7 @@ class MainActivity : Activity() {
 
     override fun onBackPressed() {
         if (fullView != null) exitFullscreen()
+        else if (mini == null && web.url?.contains("/watch") == true) minimize()
         else if (web.canGoBack()) web.goBack()
         else super.onBackPressed()
     }
