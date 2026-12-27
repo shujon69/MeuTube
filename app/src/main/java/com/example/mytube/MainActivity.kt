@@ -4,15 +4,11 @@ import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.pm.ActivityInfo
 import android.graphics.Color
-import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
-import android.view.Gravity
 import android.view.View
-import android.view.ViewGroup
 import android.webkit.*
 import android.widget.FrameLayout
 import android.widget.LinearLayout
-import android.widget.TextView
 import java.io.ByteArrayInputStream
 
 class MainActivity : Activity() {
@@ -22,21 +18,35 @@ class MainActivity : Activity() {
     private var fullView: View? = null
     private var fullCallback: WebChromeClient.CustomViewCallback? = null
     private val bg = Color.rgb(12, 13, 17)
-
-    private val blocked = listOf("doubleclick.net", "googlesyndication.com",
-        "googleadservices.com", "/pagead/", "/api/stats/ads")
-
-    private val adSkip = """
-        (function(){if(window.__ab)return;window.__ab=1;
-        var s=document.createElement('style');
-        s.textContent='ytm-promoted-sparkles-web-renderer,ytm-promoted-video-renderer,ytm-companion-slot,ad-slot-renderer{display:none!important}';
+    private val red = Color.rgb(235, 42, 56)
+    private val theme = """
+        (function(){if(window.__mt)return;window.__mt=1;
+        function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+        var s=el('style');
+        s.textContent='ytm-mobile-topbar-renderer,ytm-pivot-bar-renderer{display:none!important}'
+        +'ytm-app{padding-bottom:96px!important}html.mt-top ytm-app{padding-top:68px!important}'
+        +'.media-item-thumbnail-container,.video-thumbnail-container-large{border-radius:20px!important;overflow:hidden!important}'
+        +'.mt-g{position:fixed;left:12px;right:12px;z-index:2147483000;display:flex;align-items:center;border-radius:34px;'
+        +'background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 45%,rgba(255,255,255,.11));'
+        +'-webkit-backdrop-filter:blur(18px) saturate(190%);backdrop-filter:blur(18px) saturate(190%);'
+        +'border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 1px rgba(255,255,255,.45),inset 0 -1px 2px rgba(255,255,255,.12),0 8px 28px rgba(0,0,0,.45);'
+        +'color:#fff;font:600 15px sans-serif}'
+        +'.mt-t{top:8px;height:52px;padding:0 8px 0 16px;gap:12px}.mt-b{bottom:12px;height:64px;padding:0 6px}'
+        +'.mt-t input{flex:1;min-width:0;height:38px;border:0;outline:0;border-radius:20px;padding:0 16px;background:rgba(0,0,0,.28);color:#fff;font-size:15px}'
+        +'.mt-b div{flex:1;text-align:center;padding:8px 0;border-radius:28px;font-size:12px;line-height:17px;white-space:pre;transition:.25s}'
+        +'.mt-b div.on{background:rgba(255,255,255,.2);color:#ff4d5a;box-shadow:inset 0 1px 1px rgba(255,255,255,.4)}';
         document.documentElement.appendChild(s);
-        var m=false;setInterval(function(){
-        var v=document.querySelector('video'),a=document.querySelector('.ad-showing');
-        if(a&&v){if(!v.muted){v.muted=true;m=true;}
-        if(isFinite(v.duration))v.currentTime=v.duration;
-        var b=document.querySelector('.ytp-ad-skip-button,.ytp-skip-ad-button,.ytp-ad-skip-button-modern');
-        if(b)b.click();}else if(m&&v){v.muted=false;m=false;}},300);})();
+        var top=el('div','mt-g mt-t'),i=el('input');i.type='search';i.placeholder='Search';
+        i.onkeydown=function(e){if(e.key==='Enter'&&i.value.trim()){i.blur();location.href='/results?search_query='+encodeURIComponent(i.value.trim());}};
+        top.appendChild(el('span','','\u25B6 MeuTube'));top.appendChild(i);
+        var bar=el('div','mt-g mt-b'),tabs=[['\u2302\nHome','/'],['\u25B6\nShorts','/shorts'],['\u2630\nSubs','/feed/subscriptions'],['\u25C9\nLibrary','/feed/library']];
+        tabs.forEach(function(t){var d=el('div','',t[0]);d.onclick=function(){location.href=t[1];};t.push(d);bar.appendChild(d);});
+        document.body.appendChild(top);document.body.appendChild(bar);
+        function tick(){var p=location.pathname,w=p.indexOf('/watch')===0,h=p.indexOf('/shorts')===0;
+        top.style.display=(w||h)?'none':'flex';bar.style.display=w?'none':'flex';
+        document.documentElement.classList.toggle('mt-top',!(w||h));
+        tabs.forEach(function(t){t[2].className=(t[1]==='/'?p==='/':p.indexOf(t[1])===0)?'on':'';});}
+        tick();setInterval(tick,400);})();
     """.trimIndent()
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -52,6 +62,7 @@ class MainActivity : Activity() {
         web.settings.javaScriptEnabled = true
         web.settings.domStorageEnabled = true
         CookieManager.getInstance().setAcceptCookie(true)
+        CookieManager.getInstance().setCookie("https://m.youtube.com", "PREF=f6=400; domain=.youtube.com; path=/")
 
         web.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
@@ -62,6 +73,7 @@ class MainActivity : Activity() {
             }
             override fun onPageFinished(view: WebView, url: String) {
                 view.evaluateJavascript(adSkip, null)
+                view.evaluateJavascript(theme, null)
             }
         }
         web.webChromeClient = object : WebChromeClient() {
@@ -77,37 +89,12 @@ class MainActivity : Activity() {
             override fun onHideCustomView() { exitFullscreen() }
         }
 
-        page.addView(web, LinearLayout.LayoutParams(-1, 0, 1f))
-        page.addView(bottomBar(), LinearLayout.LayoutParams(-1, dp(62)).apply {
-            setMargins(dp(12), dp(6), dp(12), dp(8))
-        })
+        page.addView(web, LinearLayout.LayoutParams(-1, -1))
         root.addView(page)
         setContentView(root)
 
         if (savedInstanceState == null || web.restoreState(savedInstanceState) == null)
             web.loadUrl("https://m.youtube.com")
-    }
-
-    private fun bottomBar(): LinearLayout {
-        val bar = LinearLayout(this)
-        bar.background = GradientDrawable().apply {
-            setColor(Color.rgb(29, 30, 36))
-            cornerRadius = dp(31).toFloat()
-        }
-        val tabs = listOf(
-            "⌂\nHome" to "/", "▶\nShorts" to "/shorts",
-            "⌕\nSearch" to "/results?search_query=", "☰\nSubs" to "/feed/subscriptions",
-            "◉\nLibrary" to "/feed/library")
-        for ((label, path) in tabs) {
-            val t = TextView(this)
-            t.text = label
-            t.textSize = 12f
-            t.gravity = Gravity.CENTER
-            t.setTextColor(Color.WHITE)
-            t.setOnClickListener { web.loadUrl("https://m.youtube.com$path") }
-            bar.addView(t, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1f))
-        }
-        return bar
     }
 
     private fun exitFullscreen() {
@@ -131,5 +118,4 @@ class MainActivity : Activity() {
         else super.onBackPressed()
     }
 
-    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 }
