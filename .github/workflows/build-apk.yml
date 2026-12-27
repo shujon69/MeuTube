@@ -1,4 +1,4 @@
-name: Build MyTube APK
+name: Build MeuTube APK
 on:
   push:
     branches: [ "main", "master" ]
@@ -20,14 +20,24 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.9
+      - name: Use logo from Icon folder
+        run: |
+          f=$(find . -ipath './icon*/*' \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.webp' \) -printf '%s %p\n' | sort -nr | head -1 | cut -d' ' -f2-)
+          if [ -n "$f" ]; then
+            ext=$(echo "${f##*.}" | tr 'A-Z' 'a-z')
+            mkdir -p app/src/main/res/drawable
+            rm -f app/src/main/res/drawable/ic_launcher.xml
+            cp "$f" "app/src/main/res/drawable/ic_launcher.$ext"
+            echo "Icon used: $f"
+          else
+            echo "::warning::No image found in Icon folder"
+          fi
       - name: Build APK
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: gradle :app:assembleDebug -PYOUTUBE_API_KEY="$YOUTUBE_API_KEY"
+        run: gradle :app:assembleDebug
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: MyTube-debug-apk
+          name: MeuTube-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
       - name: Publish APK to GitHub Releases
@@ -35,6 +45,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v2.0.${{ github.run_number }}
-          name: MyTube v2.0.${{ github.run_number }}
+          name: MeuTube v2.0.${{ github.run_number }}
           files: app/build/outputs/apk/debug/app-debug.apk
           generate_release_notes: true
