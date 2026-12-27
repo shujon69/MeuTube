@@ -18,7 +18,23 @@ class MainActivity : Activity() {
     private var fullView: View? = null
     private var fullCallback: WebChromeClient.CustomViewCallback? = null
     private val bg = Color.rgb(12, 13, 17)
-    private val red = Color.rgb(235, 42, 56)
+
+    private val blocked = listOf("doubleclick.net", "googlesyndication.com",
+        "googleadservices.com", "/pagead/", "/api/stats/ads")
+
+    private val adSkip = """
+        (function(){if(window.__ab)return;window.__ab=1;
+        var s=document.createElement('style');
+        s.textContent='ytm-promoted-sparkles-web-renderer,ytm-promoted-video-renderer,ytm-companion-slot,ad-slot-renderer{display:none!important}';
+        document.documentElement.appendChild(s);
+        var m=false;setInterval(function(){
+        var v=document.querySelector('video'),a=document.querySelector('.ad-showing');
+        if(a&&v){if(!v.muted){v.muted=true;m=true;}
+        if(isFinite(v.duration))v.currentTime=v.duration;
+        var b=document.querySelector('.ytp-ad-skip-button,.ytp-skip-ad-button,.ytp-ad-skip-button-modern');
+        if(b)b.click();}else if(m&&v){v.muted=false;m=false;}},300);})();
+    """.trimIndent()
+
     private val theme = """
         (function(){if(window.__mt)return;window.__mt=1;
         function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
@@ -117,5 +133,4 @@ class MainActivity : Activity() {
         else if (web.canGoBack()) web.goBack()
         else super.onBackPressed()
     }
-
 }
