@@ -4,6 +4,7 @@
         android:allowBackup="true"
         android:label="MyTube"
         android:supportsRtl="true"
+        android:usesCleartextTraffic="false"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity
             android:name=".MainActivity"
