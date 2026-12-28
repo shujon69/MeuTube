@@ -94,6 +94,28 @@ class MainActivity : Activity() {
         g.setAttribute('viewBox','0 0 24 24');q.setAttribute('d',t[2]);q.setAttribute('fill-rule','evenodd');g.appendChild(q);
         d.appendChild(g);d.appendChild(el('span','',t[0]));d.onclick=function(){location.href=t[1];};t[2]=d;bar.appendChild(d);});
         document.body.appendChild(top);document.body.appendChild(bar);
+        var css=el('style');css.textContent='.mt-s{width:36px;height:36px;border:0;border-radius:18px;background:rgba(0,0,0,.28);color:#fff;font-size:18px}'
+        +'.mt-p{position:fixed;left:12px;right:12px;top:68px;z-index:2147483001;display:none;padding:8px;border-radius:24px;background:rgba(28,28,32,.97);border:1px solid rgba(255,255,255,.2);color:#fff;font:600 15px sans-serif}'
+        +'.mt-p div{padding:14px 12px;display:flex;justify-content:space-between}'
+        +'html.mt-ns ytm-reel-shelf-renderer,html.mt-ns ytm-rich-section-renderer:has(a[href^="/shorts"]){display:none!important}';
+        document.documentElement.appendChild(css);
+        function get(k){return localStorage.getItem(k)||'';}
+        var pn=el('div','mt-p'),mins=[0,15,30,60];
+        function row(name,value,fn){var r=el('div'),b=el('span','',value());r.appendChild(el('span','',name));r.appendChild(b);
+        r.onclick=function(){fn();b.textContent=value();};pn.appendChild(r);return function(){b.textContent=value();};}
+        function flip(k){localStorage.setItem(k,get(k)==='1'?'':'1');}
+        var sleepRow=row('Sleep timer',function(){var l=+get('mt-sleep')-Date.now();return l>0?Math.ceil(l/60000)+' min':'Off';},function(){
+        var l=(+get('mt-sleep')-Date.now())/60000,n=0;for(var j=1;j<mins.length;j++){if(mins[j]>l+0.5){n=mins[j];break;}}
+        localStorage.setItem('mt-sleep',n?Date.now()+n*60000:'');});
+        row('Loop video',function(){return get('mt-loop')?'On':'Off';},function(){flip('mt-loop');});
+        row('Hide Shorts',function(){return get('mt-noshorts')?'On':'Off';},function(){flip('mt-noshorts');});
+        row('Picture-in-picture',function(){return get('mt-nopip')?'Off':'On';},function(){flip('mt-nopip');location.href='meutube://pip-'+(get('mt-nopip')?'off':'on');});
+        var gear=el('button','mt-s','\u2699');gear.onclick=function(){sleepRow();pn.style.display=pn.style.display==='block'?'none':'block';};
+        top.appendChild(gear);document.body.appendChild(pn);
+        setInterval(function(){var v=document.querySelector('video'),e=+get('mt-sleep');
+        if(v){v.loop=!!get('mt-loop')&&!document.querySelector('.ad-showing');if(e&&Date.now()>e&&Date.now()<e+10000)v.pause();}
+        var ns=!!get('mt-noshorts');document.documentElement.classList.toggle('mt-ns',ns);tabs[1][2].style.display=ns?'none':'';
+        if(top.style.display==='none')pn.style.display='none';},500);
         function tick(){var p=location.pathname,w=p.indexOf('/watch')===0,h=p.indexOf('/shorts')===0;
         top.style.display=(w||h)?'none':'flex';bar.style.display=w?'none':'flex';
         document.documentElement.classList.toggle('mt-top',!(w||h));
@@ -194,7 +216,11 @@ class MainActivity : Activity() {
             }
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                 if (request.url.scheme != "meutube") return false
-                minimize()
+                when (request.url.host) {
+                    "mini" -> minimize()
+                    "pip-on" -> getPreferences(MODE_PRIVATE).edit().putBoolean("pip", true).apply()
+                    "pip-off" -> getPreferences(MODE_PRIVATE).edit().putBoolean("pip", false).apply()
+                }
                 return true
             }
             override fun doUpdateVisitedHistory(view: WebView, url: String, isReload: Boolean) {
@@ -406,6 +432,7 @@ class MainActivity : Activity() {
     override fun onUserLeaveHint() {
         super.onUserLeaveHint()
         if (Build.VERSION.SDK_INT < 26) return
+        if (!getPreferences(MODE_PRIVATE).getBoolean("pip", true)) return
         val box = mini
         val watching = box == null && web.url?.contains("/watch") == true
         if (fullView == null && box == null && !watching) return
