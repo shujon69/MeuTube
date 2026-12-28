@@ -32,7 +32,19 @@ jobs:
           else
             echo "::warning::No image found in Icon folder"
           fi
+      - name: Signing key
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          if [ -n "$SIGNING_KEY" ]; then
+            echo "$SIGNING_KEY" | base64 -d > "$RUNNER_TEMP/meutube.p12"
+            echo "KEYSTORE_FILE=$RUNNER_TEMP/meutube.p12" >> "$GITHUB_ENV"
+          else
+            echo "::warning::SIGNING_KEY secret is missing, using a temporary key"
+          fi
       - name: Build APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: gradle :app:assembleDebug
       - name: Rename APK
         run: cp app/build/outputs/apk/debug/app-debug.apk MeuTube.apk
