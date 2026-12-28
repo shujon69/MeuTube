@@ -16,7 +16,10 @@ import android.view.MotionEvent
 import android.view.View
 import android.webkit.*
 import android.widget.FrameLayout
-import android.widget.LinearLayout
+import android.graphics.Outline
+import android.graphics.drawable.GradientDrawable
+import android.util.Rational
+import android.view.ViewOutlineProvider
 import android.widget.TextView
 import java.io.ByteArrayInputStream
 import java.net.URL
@@ -31,7 +34,8 @@ class PlayWebView(context: Context) : WebView(context) {
 
 class MainActivity : Activity() {
     private lateinit var root: FrameLayout
-    private lateinit var page: LinearLayout
+    private lateinit var page: FrameLayout
+    private lateinit var webBox: FrameLayout
     private lateinit var web: WebView
     private var fullView: View? = null
     private var fullCallback: WebChromeClient.CustomViewCallback? = null
@@ -74,14 +78,21 @@ class MainActivity : Activity() {
         +'color:#fff;font:600 15px sans-serif}'
         +'.mt-t{top:8px;height:52px;padding:0 8px 0 16px;gap:12px}.mt-b{bottom:12px;height:64px;padding:0 6px}'
         +'.mt-t input{flex:1;min-width:0;height:38px;border:0;outline:0;border-radius:20px;padding:0 16px;background:rgba(0,0,0,.28);color:#fff;font-size:15px}'
-        +'.mt-b div{flex:1;text-align:center;padding:8px 0;border-radius:28px;font-size:12px;line-height:17px;white-space:pre;transition:.25s}'
+        +'.mt-b div{flex:1;min-width:0;height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:28px;font-size:11px;line-height:14px;transition:background .25s}'
+        +'.mt-b svg{width:24px;height:24px;fill:currentColor;margin-bottom:2px}'
+        +'ytm-chip-cloud-chip-renderer .chip-container{border-radius:20px!important}'
         +'.mt-b div.on{background:rgba(255,255,255,.2);color:#ff4d5a;box-shadow:inset 0 1px 1px rgba(255,255,255,.4)}';
         document.documentElement.appendChild(s);
         var top=el('div','mt-g mt-t'),i=el('input');i.type='search';i.placeholder='Search';
         i.onkeydown=function(e){if(e.key==='Enter'&&i.value.trim()){i.blur();location.href='/results?search_query='+encodeURIComponent(i.value.trim());}};
         top.appendChild(el('span','','\u25B6 MeuTube'));top.appendChild(i);
-        var bar=el('div','mt-g mt-b'),tabs=[['\u2302\nHome','/'],['\u25B6\nShorts','/shorts'],['\u2630\nSubs','/feed/subscriptions'],['\u25C9\nLibrary','/feed/library']];
-        tabs.forEach(function(t){var d=el('div','',t[0]);d.onclick=function(){location.href=t[1];};t.push(d);bar.appendChild(d);});
+        var bar=el('div','mt-g mt-b'),tabs=[['Home','/','M12 3l9 8h-3v10h-4v-6h-4v6H6V11H3z'],
+        ['Shorts','/shorts','M5 3h14v18H5zM10 8v8l6-4z'],
+        ['Subscriptions','/feed/subscriptions','M5 3h14v2H5zM3 7h18v14H3zM10 10v8l6-4z'],
+        ['You','/feed/library','M12 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM4 21c0-4 4-6 8-6s8 2 8 6z']];
+        tabs.forEach(function(t){var d=el('div'),n='http://www.w3.org/2000/svg',g=document.createElementNS(n,'svg'),q=document.createElementNS(n,'path');
+        g.setAttribute('viewBox','0 0 24 24');q.setAttribute('d',t[2]);q.setAttribute('fill-rule','evenodd');g.appendChild(q);
+        d.appendChild(g);d.appendChild(el('span','',t[0]));d.onclick=function(){location.href=t[1];};t[2]=d;bar.appendChild(d);});
         document.body.appendChild(top);document.body.appendChild(bar);
         function tick(){var p=location.pathname,w=p.indexOf('/watch')===0,h=p.indexOf('/shorts')===0;
         top.style.display=(w||h)?'none':'flex';bar.style.display=w?'none':'flex';
@@ -145,12 +156,13 @@ class MainActivity : Activity() {
         window.navigationBarColor = bg
 
         root = FrameLayout(this).apply { fitsSystemWindows = true; setBackgroundColor(bg) }
-        page = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        page = FrameLayout(this)
         web = makeWeb()
         if (Build.VERSION.SDK_INT >= 33)
             requestPermissions(arrayOf("android.permission.POST_NOTIFICATIONS"), 1)
 
-        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        webBox = boxFor(web)
+        page.addView(webBox, fullParams())
         root.addView(page)
         setContentView(root)
 
@@ -226,8 +238,26 @@ class MainActivity : Activity() {
         }.start()
     }
 
+    // Protiti WebView nijer box-e thake; box theke kokhono khola hoy na, tai video thame na
     private var mini: FrameLayout? = null
     private var miniWeb: WebView? = null
+    private val miniControls = mutableListOf<View>()
+
+    private fun boxFor(w: WebView) = FrameLayout(this).apply { addView(w, FrameLayout.LayoutParams(-1, -1)) }
+
+    private fun fullParams() = FrameLayout.LayoutParams(-1, -1)
+
+    // Nicher bar-er thik upore chhoto player
+    private fun miniParams() = FrameLayout.LayoutParams(dp(256), dp(144), Gravity.END or Gravity.BOTTOM).apply {
+        setMargins(0, 0, dp(12), dp(88))
+    }
+
+    // Akar bodlanor somoy video nije theme gele abar chalay (2 second porjonto)
+    private fun keepPlaying(w: WebView) {
+        w.evaluateJavascript("(function(){var v=document.querySelector('video');if(!v||v.paused)return;" +
+            "clearInterval(window.__kt);var end=Date.now()+2000;window.__kt=setInterval(function(){" +
+            "if(Date.now()>end||v.ended){clearInterval(window.__kt);return;}if(v.paused)v.play();},150);})();", null)
+    }
 
     // Video-r player-ke puro WebView jure dekhay
     private fun videoOnly(w: WebView, on: Boolean) {
@@ -239,17 +269,34 @@ class MainActivity : Activity() {
             "document.documentElement.appendChild(s);}})();", null)
     }
 
+    private fun miniButton(label: String, gravity: Int, click: (TextView) -> Unit): TextView {
+        val b = TextView(this)
+        b.text = label
+        b.textSize = 15f
+        b.gravity = Gravity.CENTER
+        b.setTextColor(Color.WHITE)
+        b.background = GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(Color.argb(150, 20, 20, 20))
+            setStroke(dp(1), Color.argb(70, 255, 255, 255))
+        }
+        b.setOnClickListener { click(b) }
+        b.layoutParams = FrameLayout.LayoutParams(dp(34), dp(34), gravity).apply { setMargins(dp(6), dp(6), dp(6), dp(6)) }
+        return b
+    }
+
     private fun minimize() {
         if (mini != null) return
         val playing = web
-        page.removeView(playing)
+        val box = webBox
+        keepPlaying(playing)
+        videoOnly(playing, true)
+
         web = makeWeb()
-        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        webBox = boxFor(web)
+        page.addView(webBox, 0, fullParams())
         web.loadUrl("https://m.youtube.com")
 
-        val box = FrameLayout(this)
-        box.elevation = 24f
-        box.addView(playing, FrameLayout.LayoutParams(-1, -1))
         val touch = View(this)
         var dx = 0f
         var dy = 0f
@@ -268,41 +315,66 @@ class MainActivity : Activity() {
             }
             true
         }
+        val close = miniButton("✕", Gravity.END or Gravity.TOP) { closeMini() }
+        val toggle = miniButton("❚❚", Gravity.START or Gravity.BOTTOM) { b ->
+            playing.evaluateJavascript("(function(){clearInterval(window.__kt);var v=document.querySelector('video');" +
+                "if(!v)return false;if(v.paused){v.play();return false;}v.pause();return true;})();") { paused ->
+                b.text = if (paused == "true") "▶" else "❚❚"
+            }
+        }
+        miniControls.clear()
+        miniControls.addAll(listOf(touch, close, toggle))
         box.addView(touch, FrameLayout.LayoutParams(-1, -1))
-        val close = TextView(this)
-        close.text = "✕"
-        close.textSize = 18f
-        close.gravity = Gravity.CENTER
-        close.setTextColor(Color.WHITE)
-        close.setBackgroundColor(Color.argb(150, 0, 0, 0))
-        close.setOnClickListener { closeMini() }
-        box.addView(close, FrameLayout.LayoutParams(dp(32), dp(32), Gravity.END or Gravity.TOP))
-        root.addView(box, FrameLayout.LayoutParams(dp(240), dp(135), Gravity.END or Gravity.BOTTOM).apply {
-            setMargins(0, 0, dp(12), dp(90))
-        })
+        box.addView(close)
+        box.addView(toggle)
+
+        box.outlineProvider = object : ViewOutlineProvider() {
+            override fun getOutline(view: View, outline: Outline) {
+                outline.setRoundRect(0, 0, view.width, view.height, dp(18).toFloat())
+            }
+        }
+        box.elevation = dp(12).toFloat()
+        box.clipToOutline = true
+        box.layoutParams = miniParams()
         mini = box
         miniWeb = playing
-        videoOnly(playing, true)
+    }
+
+    // PiP-er jonno popup-ke puro screen kora, pore abar chhoto kora
+    private fun fillScreen(box: FrameLayout, on: Boolean) {
+        miniControls.forEach { it.visibility = if (on) View.GONE else View.VISIBLE }
+        box.clipToOutline = !on
+        box.translationX = 0f
+        box.translationY = 0f
+        box.layoutParams = if (on) fullParams() else miniParams()
     }
 
     private fun expand() {
         val box = mini ?: return
         val playing = miniWeb ?: return
-        page.removeView(web)
+        keepPlaying(playing)
+        page.removeView(webBox)
+        webBox.removeAllViews()
         web.destroy()
-        box.removeView(playing)
-        root.removeView(box)
+        miniControls.forEach { box.removeView(it) }
+        miniControls.clear()
+        box.clipToOutline = false
+        box.elevation = 0f
+        box.translationX = 0f
+        box.translationY = 0f
+        box.layoutParams = fullParams()
         mini = null
         miniWeb = null
         web = playing
-        page.addView(web, LinearLayout.LayoutParams(-1, -1))
+        webBox = box
         videoOnly(web, false)
     }
 
     private fun closeMini() {
         val box = mini ?: return
-        root.removeView(box)
+        page.removeView(box)
         box.removeAllViews()
+        miniControls.clear()
         miniWeb?.destroy()
         mini = null
         miniWeb = null
@@ -310,7 +382,11 @@ class MainActivity : Activity() {
 
     override fun onPictureInPictureModeChanged(inPip: Boolean, newConfig: Configuration) {
         super.onPictureInPictureModeChanged(inPip, newConfig)
-        if (fullView == null && mini == null) videoOnly(web, inPip)
+        val box = mini
+        val playing = miniWeb ?: web
+        keepPlaying(playing)
+        if (box != null) fillScreen(box, inPip)
+        else if (fullView == null) videoOnly(web, inPip)
     }
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
@@ -326,12 +402,21 @@ class MainActivity : Activity() {
         stopService(Intent(this, PlayService::class.java))
     }
 
-    // Fullscreen video cholar somoy Home chaple chhoto window (PiP)
+    // Video ba popup cholar somoy Home chaple system-er chhoto window (PiP)
     override fun onUserLeaveHint() {
         super.onUserLeaveHint()
-        val watching = mini == null && web.url?.contains("/watch") == true
-        if ((fullView != null || watching) && Build.VERSION.SDK_INT >= 26)
-            enterPictureInPictureMode(PictureInPictureParams.Builder().build())
+        if (Build.VERSION.SDK_INT < 26) return
+        val box = mini
+        val watching = box == null && web.url?.contains("/watch") == true
+        if (fullView == null && box == null && !watching) return
+        keepPlaying(miniWeb ?: web)
+        if (box != null) fillScreen(box, true)
+        val entered = try {
+            enterPictureInPictureMode(PictureInPictureParams.Builder().setAspectRatio(Rational(16, 9)).build())
+        } catch (e: IllegalStateException) {
+            false
+        }
+        if (!entered && box != null) fillScreen(box, false)
     }
 
     override fun onDestroy() {
