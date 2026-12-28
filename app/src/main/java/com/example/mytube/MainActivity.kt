@@ -116,11 +116,18 @@ class MainActivity : Activity() {
         if(v){v.loop=!!get('mt-loop')&&!document.querySelector('.ad-showing');if(e&&Date.now()>e&&Date.now()<e+10000)v.pause();}
         var ns=!!get('mt-noshorts');document.documentElement.classList.toggle('mt-ns',ns);tabs[1][2].style.display=ns?'none':'';
         if(top.style.display==='none')pn.style.display='none';},500);
-        function tick(){var p=location.pathname,w=p.indexOf('/watch')===0,h=p.indexOf('/shorts')===0;if(!h)so=false;
-        top.style.display=(w||(h&&!so))?'none':'flex';bar.style.display=w?'none':'flex';
+        function tick(){var p=location.pathname,w=p.indexOf('/watch')===0,h=p.indexOf('/shorts')===0;
+        top.style.display=(w||(h&&!so))?'none':'flex';if(p!=='/'&&!h)so=false;i.style.visibility=(so||p==='/results')?'visible':'hidden';bar.style.display=w?'none':'flex';
         document.documentElement.classList.toggle('mt-top',!(w||h));
         tabs.forEach(function(t){t[2].className=(t[1]==='/'?p==='/':p.indexOf(t[1])===0)?'on':'';});}
-        tick();setInterval(tick,400);})();
+        tick();setInterval(tick,400);
+        var moved=null;setInterval(function(){
+        var app=document.querySelector('ytm-app'),c=document.getElementById('player-container-id');
+        if(location.pathname!=='/watch'){if(moved){moved.style.marginTop='';if(c)c.style.top='';moved=null;}return;}
+        if(!app||!c||document.getElementById('mm'))return;
+        var y=c.getBoundingClientRect().top;
+        if(!moved&&window.scrollY===0&&y>20&&y<100){app.style.marginTop='-'+y+'px';moved=app;}
+        if(moved&&getComputedStyle(c).position==='fixed')c.style.top='0px';},400);})();
     """.trimIndent()
 
     private val player = """
