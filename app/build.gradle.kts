@@ -13,9 +13,27 @@ android {
         applicationId = "com.example.mytube"
         minSdk = 23
         targetSdk = 35
-        versionCode = 2
-        versionName = "2.0"
+        val run = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 2
+        versionCode = run
+        versionName = "2.0.$run"
         buildConfigField("String", "YOUTUBE_API_KEY", "\"$youtubeApiKey\"")
+    }
+
+    // GitHub Secrets-e key thakle protiti build oi ek key diye sign hoy
+    signingConfigs {
+        getByName("debug") {
+            val path = System.getenv("KEYSTORE_FILE")
+            if (!path.isNullOrEmpty()) {
+                storeFile = file(path)
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = "meutube"
+                keyPassword = System.getenv("KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        getByName("debug") { isDebuggable = false }
     }
 
     buildFeatures {
