@@ -8,13 +8,13 @@
     <string name="setup_next">下一步</string>
     <string name="setup_finish">开始观看</string>
     <string name="setup_done">完成</string>
-    <string name="setup_welcome_title">欢迎使用 MeeTube</string>
+    <string name="setup_welcome_title">欢迎使用 MeuTube</string>
     <string name="setup_welcome_text">只需一分钟，就能为你和你的手机设置好应用。</string>
     <string name="setup_welcome_perf">适合这部手机的效果</string>
     <string name="setup_welcome_look">主题、颜色和布局</string>
     <string name="setup_welcome_watch">跳过片段、Shorts 和后台播放</string>
     <string name="setup_perf_title">为你的手机调校</string>
-    <string name="setup_perf_text">MeeTube 检查了你的手机，并选择了应能流畅运行的效果。你也可以选择其他级别。</string>
+    <string name="setup_perf_text">MeuTube 检查了你的手机，并选择了应能流畅运行的效果。你也可以选择其他级别。</string>
     <string name="setup_perf_note">之后可以在设置中更改每项效果。</string>
     <string name="setup_spec_gb">%1$d GB</string>
     <string name="setup_spec_ghz">%1$s GHz</string>
@@ -36,7 +36,7 @@
     <string name="setup_watch_text">打开你喜欢的功能。这些在设置中也能找到。</string>
     <string name="setup_shorts">显示 Shorts</string>
     <string name="setup_shorts_text">关闭后，应用中不再出现任何 Shorts</string>
-    <string name="setup_background_text">离开 MeeTube 或锁屏后继续播放声音</string>
+    <string name="setup_background_text">离开 MeuTube 或锁屏后继续播放声音</string>
     <string name="setup_account_title">马上就好</string>
     <string name="setup_account_text">这里的一切都是可选的，点按你需要的即可。</string>
     <string name="setup_account_note">你也可以之后再登录或授权。</string>
