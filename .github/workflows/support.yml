@@ -1,0 +1,71 @@
+name: Support link
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Support link and links
+        run: |
+          python3 - <<'PY'
+          import pathlib
+
+          J = 'mobile/src/stmobile/java/com/newtube/mobile/ui/'
+          SUPPORT = 'https://swadeshit.github.io/SHUJON/'
+          MINE = 'https://github.com/shujon69/MyTube'
+
+          def edit(path, old, new):
+              p = pathlib.Path(path)
+              s = p.read_bytes().decode('utf-8')
+              if old in s:
+                  p.write_bytes(s.replace(old, new).encode('utf-8'))
+              elif new and new not in s:
+                  raise SystemExit(f'{path}: expected text not found: {old}')
+
+          # Support button, coffee button: sob ekhane ashe
+          pathlib.Path(J + 'settings/CoffeeSheet.java').write_text('''package com.newtube.mobile.ui.settings;
+
+          import android.content.Context;
+
+          import com.liskovsoft.smartyoutubetv2.common.utils.Utils;
+
+          public final class CoffeeSheet {
+              private CoffeeSheet() { }
+
+              public static void show(Context context) {
+                  Utils.openLinkExt(context, "%s");
+              }
+          }
+          ''' % SUPPORT, encoding='utf-8')
+
+          # Mul app-er TV/Desktop card bad
+          for teaser, title in (('tvTeaser', 'mobile_about_tv_title'), ('desktopTeaser', 'mobile_about_desktop_title')):
+              edit(J + 'settings/SettingsPages.java',
+                   f'        rows.add(SettingsRow.custom(context.getString(R.string.{title}), SettingsPages::{teaser}));\n', '')
+
+          edit('mobile/src/stmobile/res/values/strings_settings.xml', 'https://buymeacoffee.com/yashwynth', SUPPORT)
+          for f in ('common/src/main/res/values/strings.xml', 'mobile/src/stmobile/res/values/strings_mobile.xml',
+                    J + 'playback/Lyrics.java'):
+              edit(f, 'https://github.com/yashoncode/meetube', MINE)
+          PY
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A common mobile
+          git diff --cached --quiet || git commit -m "Support link and own repo links"
+          git push
+          git tag -f v3.9.0
+          git push -f origin v3.9.0
+          gh workflow run release.yml --ref v3.9.0
