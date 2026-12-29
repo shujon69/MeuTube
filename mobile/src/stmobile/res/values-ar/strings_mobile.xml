@@ -561,7 +561,7 @@
     <string name="mobile_shorts_clean_off">عادت الأزرار. اضغط مطولًا لإخفائها</string>
     <string name="mobile_shorts_clean_tip">نصيحة: اضغط مطولًا على أي Short لإخفاء أزراره</string>
     <string name="mobile_mini_needs_keep_activities">يحتاج المشغل المصغر إلى إيقاف خيار عدم الاحتفاظ بالأنشطة في خيارات المطور</string>
-    <string name="mobile_player_open_meetune">فتح في MeeTune</string>
+    <string name="mobile_player_open_meetune">فتح في MeuTune</string>
     <string name="mobile_player_voice">ترجمة صوتية</string>
     <string name="mobile_voice_translate">ترجمة الصوت</string>
     <string name="mobile_voice_stop">إيقاف الترجمة</string>
@@ -683,7 +683,7 @@
     <string name="mobile_settings_pull_down_fullscreen">ملء الشاشة</string>
     <string name="mobile_settings_pull_down_fullscreen_summary">تتحوّل الفيديوهات العريضة إلى الوضع الأفقي</string>
     <string name="mobile_cast_car">السيارة</string>
-    <string name="mobile_cast_car_subtitle">يواصل MeeTune التشغيل في السيارة</string>
+    <string name="mobile_cast_car_subtitle">يواصل MeuTune التشغيل في السيارة</string>
     <string name="mobile_cast_car_playing">قيد التشغيل في السيارة</string>
     <string name="mobile_download_part">تنزيل جزء</string>
     <string name="mobile_download_part_description">اختر بدايته ونهايته</string>
@@ -771,7 +771,7 @@
     <string name="mobile_about_credit_tr">الترجمة التركية (#569)</string>
     <string name="mobile_about_credit_zh_cn">الترجمة الصينية المبسّطة (#594)</string>
     <string name="mobile_about_credit_lyrics">كلمات تلتف لتناسب الشاشة، وإصلاح قائمة التنزيل (#584، #560)</string>
-    <string name="mobile_about_credit_history">استعادة الجلسة الأخيرة، وإصلاحات للإزالة من السجلّ وإعجابات MeeTune وإشعار الوسائط وروابط Shorts (#693، #691، #690، #688، #716)</string>
+    <string name="mobile_about_credit_history">استعادة الجلسة الأخيرة، وإصلاحات للإزالة من السجلّ وإعجابات MeuTune وإشعار الوسائط وروابط Shorts (#693، #691، #690، #688، #716)</string>
     <string name="mobile_about_credit_vi">الترجمة الفيتنامية وسجل التغييرات (#315)</string>
     <string name="mobile_about_credit_signin">إصلاح تسجيل الدخول بحساب الويب في المناطق التي يرفضها YouTube (#422)</string>
     <string name="mobile_about_credit_storage">ذاكرة تخزين مؤقت أصغر على الهواتف محدودة المساحة أو الذاكرة (#434)</string>

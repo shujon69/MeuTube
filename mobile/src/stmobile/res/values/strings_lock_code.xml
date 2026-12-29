@@ -14,10 +14,10 @@
     <string name="meetune_lock_code_digits">Use %1$s digits instead</string>
     <string name="meetune_lock_code_no_recovery">This phone has no screen lock, so a forgotten passcode can\'t be recovered.</string>
     <string name="meetune_lock_code_forgot">Forgot passcode?</string>
-    <string name="meetune_lock_code_forgot_title">Remove the MeeTune passcode</string>
+    <string name="meetune_lock_code_forgot_title">Remove the MeuTune passcode</string>
     <string name="meetune_lock_code_forgot_text">Unlock with your phone\'s own screen lock.</string>
     <string name="meetune_lock_code_fingerprint">Use fingerprint</string>
-    <string name="meetune_lock_code_fingerprint_title">Unlock MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">Unlock MeuTune</string>
     <string name="meetune_lock_code_use_code">Use passcode</string>
     <string name="meetune_lock_code_delete">Delete</string>
     <string name="meetune_lock_code_cancel">Cancel</string>

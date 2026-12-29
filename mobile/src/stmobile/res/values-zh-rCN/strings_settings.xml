@@ -339,7 +339,7 @@
     <string name="mobile_settings_font_file">你的字体文件</string>
     <string name="mobile_settings_font_file_hint">选择一个 TTF 或 OTF 文件</string>
     <string name="mobile_settings_bar_stretch">栏拉伸</string>
-    <string name="mobile_settings_bar_stretch_summary">把标签栏拉过两端，或上下拉动，它会像橡皮一样拉伸。MeuTube 和 MeeTune</string>
+    <string name="mobile_settings_bar_stretch_summary">把标签栏拉过两端，或上下拉动，它会像橡皮一样拉伸。MeuTube 和 MeuTune</string>
     <string name="mobile_settings_emoji">Emoji</string>
     <string name="mobile_settings_emoji_file">你的 Emoji 字体</string>
     <string name="mobile_settings_emoji_file_hint">选择一个 TTF Emoji 字体，例如 iPhone 的</string>
@@ -379,7 +379,7 @@
     <string name="mobile_settings_high_refresh_summary">让应用保持 %1$d Hz，动作最流畅。更耗电；手机发热或省电模式开启时，Android 可能会降低刷新率</string>
     <string name="mobile_settings_tab_motion">标签切换动画</string>
     <string name="mobile_settings_nav_style">导航栏样式</string>
-    <string name="mobile_settings_nav_style_summary">同样适用于 MeeTune 的导航栏。点预览里的标签即可看到切换效果。</string>
+    <string name="mobile_settings_nav_style_summary">同样适用于 MeuTune 的导航栏。点预览里的标签即可看到切换效果。</string>
     <string name="mobile_settings_nav_style_meetube">MeuTube</string>
     <string name="mobile_settings_nav_style_glassy">玻璃感玻璃</string>
     <string name="mobile_settings_nav_style_jelly">极简果冻</string>
@@ -507,10 +507,10 @@
     <string name="mobile_settings_home_effect_sakura_desc">樱花花瓣在卡片后方飘落</string>
     <string name="mobile_settings_home_effect_stars">星空</string>
     <string name="mobile_settings_home_effect_stars_desc">安静闪烁的星空</string>
-    <string name="mobile_settings_home_effect_note">在 MeuTube 和 MeeTune 的信息流、「你」页面和搜索结果后方显示，或只在首页显示。会多耗一点电，在旧手机上滚动可能略不流畅。省电模式开启或手机动画关闭时会停止，期间 MeeTune 的封面光晕也会暂停。</string>
+    <string name="mobile_settings_home_effect_note">在 MeuTube 和 MeuTune 的信息流、「你」页面和搜索结果后方显示，或只在首页显示。会多耗一点电，在旧手机上滚动可能略不流畅。省电模式开启或手机动画关闭时会停止，期间 MeuTune 的封面光晕也会暂停。</string>
     <string name="mobile_settings_home_effect_glow_rest">背景特效开启时暂停，以保持滚动流畅</string>
     <string name="mobile_settings_home_effect_home_only">仅首页</string>
-    <string name="mobile_settings_home_effect_home_only_summary">只在 MeuTube 和 MeeTune 的首页显示，其他页面不显示</string>
+    <string name="mobile_settings_home_effect_home_only_summary">只在 MeuTube 和 MeuTune 的首页显示，其他页面不显示</string>
     <string name="mobile_effects_hint">试试背景特效</string>
     <string name="mobile_settings_shorts_sharp_ends">Shorts 上下锐利边缘</string>
     <string name="mobile_settings_shorts_sharp_ends_summary">Short 的顶部和底部像两侧一样有清晰的圆角边缘，而不是渐隐到光晕中</string>
@@ -634,7 +634,7 @@
     <string name="mobile_settings_customize_bars">顶栏</string>
     <string name="mobile_settings_customize_bars_summary">标签、应用名称、保持显示</string>
     <string name="mobile_settings_customize_nav">导航栏</string>
-    <string name="mobile_settings_customize_nav_summary">样式、大小、玻璃效果、标签页、光晕、文字标签，MeeTune 同样适用</string>
+    <string name="mobile_settings_customize_nav_summary">样式、大小、玻璃效果、标签页、光晕、文字标签，MeuTune 同样适用</string>
     <string name="mobile_settings_nav_og_note">OG 模式不支持导航栏自定义：它的栏是停靠式的扁平样式。灰显的设置会在关闭 OG 模式后恢复。</string>
     <string name="mobile_settings_video_layout_all">所有页面的视频布局</string>
     <string name="mobile_settings_video_layout_follow">与所有页面相同</string>
@@ -715,11 +715,11 @@
     <string name="mobile_settings_transfer_share_text">我的 MeuTube 设置。在 MeuTube 中：设置 &gt; 备份 &gt; 从文件导入设置</string>
     <string name="mobile_settings_transfer_import">从文件导入设置</string>
     <string name="mobile_settings_transfer_import_summary">加载你保存的或朋友发来的设置文件</string>
-    <string name="mobile_settings_transfer_import_confirm">你的设置将被文件中的设置替换，MeuTube 将重启。账号、观看历史、下载和密码保持不变。文件中的 MeeTune 播放列表会添加到你的列表中。</string>
+    <string name="mobile_settings_transfer_import_confirm">你的设置将被文件中的设置替换，MeuTube 将重启。账号、观看历史、下载和密码保持不变。文件中的 MeuTune 播放列表会添加到你的列表中。</string>
     <string name="mobile_settings_transfer_import_button">导入</string>
     <string name="mobile_settings_transfer_include">包含内容</string>
     <string name="mobile_settings_transfer_meetube">MeuTube 设置</string>
-    <string name="mobile_settings_transfer_meetune">MeeTune 设置和播放列表</string>
+    <string name="mobile_settings_transfer_meetune">MeuTune 设置和播放列表</string>
     <string name="mobile_settings_transfer_both">两者</string>
     <string name="mobile_settings_transfer_saved">设置已保存</string>
     <string name="mobile_settings_transfer_imported">设置已导入，MeuTube 正在重启</string>
@@ -901,7 +901,7 @@
     <string name="mobile_settings_shake_report">摇一摇反馈问题</string>
     <string name="mobile_settings_shake_report_summary">在任意界面摇晃手机，发送诊断日志</string>
     <string name="mobile_settings_parts">应用的各个部分</string>
-    <string name="mobile_settings_meetune_on_summary">关闭后，MeuTube 不显示任何进入 MeeTune 的入口：没有顶栏切换、播放器里没有「在 MeeTune 中打开」、没有快捷方式，music.youtube.com 链接也在这里播放</string>
+    <string name="mobile_settings_meetune_on_summary">关闭后，MeuTube 不显示任何进入 MeuTune 的入口：没有顶栏切换、播放器里没有「在 MeuTune 中打开」、没有快捷方式，music.youtube.com 链接也在这里播放</string>
     <string name="mobile_settings_music_videos">音乐视频</string>
     <string name="mobile_settings_music_videos_on_summary">关闭后，首页和搜索中没有音乐视频，也没有音乐标签</string>
     <string name="mobile_settings_shorts_on_summary">关闭后各处都不显示 Shorts：没有 Shorts 标签、首页栏目、Shorts 筛选标签和频道 Shorts 标签，任何列表里也没有 Shorts</string>
@@ -915,7 +915,7 @@
     <string name="mobile_settings_seek_preview_quality_default">默认</string>
     <string name="mobile_settings_seek_preview_quality_same">与视频相同</string>
     <string name="mobile_settings_background_play">后台播放</string>
-    <string name="mobile_settings_background_play_summary">离开 MeuTube、锁屏或划掉它时，声音继续播放。关闭时视频改为暂停（MeeTune 的歌曲仍会播放）</string>
+    <string name="mobile_settings_background_play_summary">离开 MeuTube、锁屏或划掉它时，声音继续播放。关闭时视频改为暂停（MeuTune 的歌曲仍会播放）</string>
     <string name="mobile_offline_mode">离线</string>
     <string name="mobile_history_search_hint">搜索历史记录</string>
     <string name="mobile_history_search_empty">历史记录里没有与“%1$s”匹配的内容</string>
@@ -939,7 +939,7 @@
     <string name="mobile_settings_new_ring_accent">强调色</string>
     <string name="mobile_settings_new_ring_google">Google 彩虹</string>
     <string name="mobile_settings_restore_session">恢复上次会话</string>
-    <string name="mobile_settings_restore_session_summary">重新打开 MeuTube 或 MeeTune 时回到上次的位置，包括上次的标签页、播放列表、搜索或暂停的视频</string>
+    <string name="mobile_settings_restore_session_summary">重新打开 MeuTube 或 MeuTune 时回到上次的位置，包括上次的标签页、播放列表、搜索或暂停的视频</string>
 
     <!-- issue #740 -->
     <string name="mobile_settings_renderer">视频渲染方式</string>

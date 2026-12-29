@@ -489,7 +489,7 @@ public final class NavLens extends View {
             return;
         }
         if (mNode == null) {
-            mNode = new RenderNode("MeeTube nav lens");
+            mNode = new RenderNode("MeuTube nav lens");
         }
         mNode.setPosition(0, 0, w, h);
         if (w != mEffectW || h != mEffectH || mRefractionDp != mEffectRefractionDp) {

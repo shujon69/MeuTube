@@ -49,8 +49,8 @@
     <string name="setup_blur">Làm mờ kính</string>
     <string name="setup_blur_summary">Nội dung phía sau thanh và nút hiện mờ. Khi tắt: chỉ một lớp màu, nhẹ hơn nhiều trên điện thoại chậm</string>
     <string name="setup_music_title">Trình phát nhạc của bạn</string>
-    <string name="setup_music_text">MeeTune phát nhạc của bạn. Chọn trình phát hiện bao nhiêu và kiểu của nó.</string>
-    <string name="setup_music_note">Mỗi nút và thanh có công tắc riêng trong cài đặt MeeTune.</string>
+    <string name="setup_music_text">MeuTune phát nhạc của bạn. Chọn trình phát hiện bao nhiêu và kiểu của nó.</string>
+    <string name="setup_music_note">Mỗi nút và thanh có công tắc riêng trong cài đặt MeuTune.</string>
     <string name="setup_player_minimal">Tối giản</string>
     <string name="setup_player_minimal_text">Chỉ ảnh bìa, bài hát và nút điều khiển. Không có thanh âm lượng hay chi tiết bài hát</string>
     <string name="setup_player_essentials">Cơ bản</string>

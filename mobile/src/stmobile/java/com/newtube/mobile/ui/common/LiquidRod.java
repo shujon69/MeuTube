@@ -76,7 +76,7 @@ final class LiquidRod {
     private float mY;
 
     LiquidRod(int kind, boolean light, float density) {
-        mNode = new RenderNode(kind == BAR ? "MeeTube liquid bar" : "MeeTube liquid tab");
+        mNode = new RenderNode(kind == BAR ? "MeuTube liquid bar" : "MeuTube liquid tab");
         mKind = kind;
         mLight = light;
         mDp = density;

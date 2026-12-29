@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">Другая длина кода, цифр: %1$s</string>
     <string name="meetune_lock_code_no_recovery">На этом телефоне нет блокировки экрана, поэтому забытый код нельзя восстановить.</string>
     <string name="meetune_lock_code_forgot">Забыли код?</string>
-    <string name="meetune_lock_code_forgot_title">Удаление кода MeeTune</string>
+    <string name="meetune_lock_code_forgot_title">Удаление кода MeuTune</string>
     <string name="meetune_lock_code_forgot_text">Разблокируйте способом, который настроен на телефоне.</string>
     <string name="meetune_lock_code_fingerprint">Использовать отпечаток</string>
-    <string name="meetune_lock_code_fingerprint_title">Разблокировка MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">Разблокировка MeuTune</string>
     <string name="meetune_lock_code_use_code">Ввести код</string>
     <string name="meetune_lock_code_delete">Удалить</string>
     <string name="meetune_lock_code_cancel">Отмена</string>
@@ -131,7 +131,7 @@
     <string name="meetune_lock_set_digits_6">6 цифр</string>
     <string name="meetune_lock_set_fingerprint">Разблокировка отпечатком</string>
     <string name="meetune_lock_set_fingerprint_summary">Код тоже продолжит работать</string>
-    <string name="meetune_lock_set_passcode_note">Это собственный код MeeTune, отдельный от кода телефона. Он блокирует этот экран музыки, а не телефон.</string>
+    <string name="meetune_lock_set_passcode_note">Это собственный код MeuTune, отдельный от кода телефона. Он блокирует этот экран музыки, а не телефон.</string>
     <string name="meetune_lock_set_awake">Не гасить экран</string>
     <string name="meetune_lock_set_awake_summary">Пока на этом экране играет песня</string>
     <string name="meetune_lock_set_over">Показывать поверх блокировки телефона</string>

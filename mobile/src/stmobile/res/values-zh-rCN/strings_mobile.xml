@@ -435,7 +435,7 @@
     <string name="mobile_shorts_unmute">取消静音</string>
     <string name="mobile_mini_needs_keep_activities">迷你播放器需要在开发者选项中关闭“不保留活动”</string>
     <string name="mobile_player_audio_only">仅音频</string>
-    <string name="mobile_player_open_meetune">在 MeeTune 中打开</string>
+    <string name="mobile_player_open_meetune">在 MeuTune 中打开</string>
     <string name="mobile_player_audio_off">视频开</string>
     <string name="mobile_player_hide_actions">隐藏操作</string>
     <string name="mobile_player_show_actions">显示操作</string>
@@ -579,7 +579,7 @@
     <string name="mobile_accounts_sign_in_again">重新登录，即可在各处使用</string>
     <string name="mobile_accounts_sign_in_first">请先登录 %1$s</string>
     <string name="mobile_accounts_sign_in_again_title">重新登录</string>
-    <string name="mobile_accounts_sign_in_again_why">为了更好的体验，MeuTube 现在只需一次登录，不再是两次。重新登录一次，评论、实时聊天和 MeeTune 也会使用你的账号。</string>
+    <string name="mobile_accounts_sign_in_again_why">为了更好的体验，MeuTube 现在只需一次登录，不再是两次。重新登录一次，评论、实时聊天和 MeuTune 也会使用你的账号。</string>
     <string name="mobile_accounts_sign_in_again_button">登录</string>
     <string name="mobile_accounts_close_in">关闭（%1$d）</string>
     <string name="mobile_empty_my_videos">你公开上传的视频会出现在这里。MeuTube 使用的电视端登录方式下，YouTube 不会显示私密和不公开列出的视频。</string>
@@ -592,7 +592,7 @@
     <string name="mobile_settings_double_tap_seek">双击快进/快退</string>
     <string name="mobile_comment_gif">GIF</string>
     <string name="mobile_cast_car">汽车</string>
-    <string name="mobile_cast_car_subtitle">MeeTune 在车内继续播放</string>
+    <string name="mobile_cast_car_subtitle">MeuTune 在车内继续播放</string>
     <string name="mobile_cast_car_playing">正在车内播放</string>
     <string name="mobile_cast_code_youtube">YouTube</string>
     <string name="mobile_cast_code_smarttube">MeuTube TV / SmartTube TV</string>
@@ -703,7 +703,7 @@
     <string name="mobile_about_credit_tr">土耳其语翻译（#569）</string>
     <string name="mobile_about_credit_zh_cn">简体中文翻译（#594）</string>
     <string name="mobile_about_credit_lyrics">歌词按屏幕宽度换行，修复下载菜单（#584、#560）</string>
-    <string name="mobile_about_credit_history">恢复上次会话，并修复历史记录移除、MeeTune 点赞、媒体通知和 Shorts 链接（#693、#691、#690、#688、#716）</string>
+    <string name="mobile_about_credit_history">恢复上次会话，并修复历史记录移除、MeuTune 点赞、媒体通知和 Shorts 链接（#693、#691、#690、#688、#716）</string>
     <string name="mobile_about_credit_vi">越南语翻译和更新日志（#315）</string>
     <string name="mobile_about_credit_signin">修复 YouTube 拒绝地区网页账号登录（#422）</string>
     <string name="mobile_about_credit_storage">在存储或内存不足的手机上减小缓存（#434）</string>

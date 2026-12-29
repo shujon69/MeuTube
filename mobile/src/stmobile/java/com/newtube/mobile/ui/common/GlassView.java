@@ -556,7 +556,7 @@ public class GlassView extends FrameLayout {
     public void setSource(@Nullable GlassSource source) {
         mSource = source;
         if (source != null && source.node != null && mNode == null) {
-            mNode = new RenderNode("MeeTube glass");
+            mNode = new RenderNode("MeuTube glass");
         }
         mRecordedX = Integer.MIN_VALUE;
         invalidate();

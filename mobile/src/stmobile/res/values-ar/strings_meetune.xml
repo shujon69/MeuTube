@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="meetune_try">جرّب MeeTune</string>
+    <string name="meetune_try">جرّب MeuTune</string>
     <string name="meetune_home">الرئيسية</string>
     <string name="meetune_explore">استكشاف</string>
     <string name="meetune_library">المكتبة</string>
     <string name="meetune_search">البحث</string>
     <string name="meetune_search_hint">أغانٍ وألبومات وفنانون</string>
     <string name="meetune_back">رجوع</string>
-    <string name="meetune_settings">إعدادات MeeTune</string>
-    <string name="meetune_stats_hero_label">في MeeTune اليوم</string>
+    <string name="meetune_settings">إعدادات MeuTune</string>
+    <string name="meetune_stats_hero_label">في MeuTune اليوم</string>
     <string name="meetune_stats_listened">مدة الاستماع</string>
-    <string name="meetune_stats_day">%1$s: %2$s في MeeTune، واستماع %3$s، و%4$s أغنية</string>
+    <string name="meetune_stats_day">%1$s: %2$s في MeuTune، واستماع %3$s، و%4$s أغنية</string>
     <string name="meetune_sleep_idle">مؤقّت النوم · %1$d د</string>
     <string name="meetune_sleep_running">مؤقّت النوم · %1$s</string>
     <string name="meetune_account">الحساب والإعدادات</string>
@@ -27,12 +27,12 @@
     <string name="meetune_lyrics_none">لا توجد كلمات لهذه الأغنية</string>
     <string name="meetune_share">مشاركة</string>
     <string name="meetune_shuffle">تشغيل عشوائي</string>
-    <string name="meetune_widget_square">غلاف MeeTune</string>
+    <string name="meetune_widget_square">غلاف MeuTune</string>
     <string name="meetune_widget_square_desc">غلاف الأغنية مع أزرار التحكم</string>
-    <string name="meetune_widget_pill">كبسولة MeeTune</string>
+    <string name="meetune_widget_pill">كبسولة MeuTune</string>
     <string name="meetune_widget_pill_desc">كبسولة رفيعة فيها الأغنية وزر التشغيل العشوائي</string>
     <string name="meetune_set_widgets">الأدوات المصغّرة</string>
-    <string name="meetune_widgets_note">اضغط مطوّلًا على شاشتك الرئيسية، ثم انقر على «الأدوات» واختر MeuTube لإضافة غلاف MeeTune أو كبسولة MeeTune. عندما لا يكون هناك شيء قيد التشغيل، تظهر آخر أغنية متوقفة حيث تركتها.</string>
+    <string name="meetune_widgets_note">اضغط مطوّلًا على شاشتك الرئيسية، ثم انقر على «الأدوات» واختر MeuTube لإضافة غلاف MeuTune أو كبسولة MeuTune. عندما لا يكون هناك شيء قيد التشغيل، تظهر آخر أغنية متوقفة حيث تركتها.</string>
     <string name="meetune_mood">اختر مزاجك</string>
     <string name="meetune_because_played">لأنك استمعت إلى</string>
     <string name="meetune_error">تعذّر الوصول إلى YouTube Music.</string>
@@ -53,11 +53,11 @@
     <string name="meetune_filter_artists">الفنانون</string>
     <string name="meetune_filter_playlists">قوائم التشغيل</string>
     <string name="meetune_set_customize">التخصيص</string>
-    <string name="meetune_set_brand_name">اسم MeeTune بجانب الشعار</string>
+    <string name="meetune_set_brand_name">اسم MeuTune بجانب الشعار</string>
     <string name="meetune_set_brand_name_summary">عند إيقافه، يظهر القلب وحده في زاوية الصفحة الرئيسية</string>
     <string name="meetune_link_meetube">MeuTube ←</string>
-    <string name="meetune_link_meetune">MeeTune ←</string>
-    <string name="meetune_home_hint">انقر على الرمز للانتقال إلى MeeTune</string>
+    <string name="meetune_link_meetune">MeuTune ←</string>
+    <string name="meetune_home_hint">انقر على الرمز للانتقال إلى MeuTune</string>
     <string name="meetune_meetube_hint">انقر على الرمز للانتقال إلى MeuTube</string>
     <string name="meetune_cached">الأغاني المخزّنة مؤقتًا</string>
     <string name="meetune_cached_summary">تعمل بدون شبكة</string>
@@ -66,7 +66,7 @@
     <string name="meetune_local_folders">مجلدات موسيقى الهاتف</string>
     <string name="meetune_local_folders_summary">ألغِ تحديد مجلد، مثل تسجيلات المكالمات أو الصوت، لإبعاد ملفاته عن موسيقى الهاتف</string>
     <string name="meetune_local_folders_none">لم يتم العثور على ملفات موسيقية في هذا الهاتف</string>
-    <string name="meetune_storage_songs">أغاني MeeTune (في ذاكرة التخزين المؤقت)</string>
+    <string name="meetune_storage_songs">أغاني MeuTune (في ذاكرة التخزين المؤقت)</string>
     <plurals name="meetune_storage_songs_value">
         <item quantity="zero">%1$s · لا أغانٍ (%2$d)</item>
         <item quantity="one">%1$s · أغنية واحدة (%2$d)</item>
@@ -142,10 +142,10 @@
     <string name="meetune_unsave">إزالة من المكتبة</string>
     <string name="meetune_save_sign_in">سجّل الدخول لحفظ الموسيقى في مكتبتك</string>
     <string name="meetune_save_failed">تعذّر تغيير مكتبتك</string>
-    <string name="meetune_eq">موازن صوت MeeTune</string>
+    <string name="meetune_eq">موازن صوت MeuTune</string>
     <string name="meetune_eq_sound">الصوت</string>
     <string name="meetune_eq_off">غير مفعّل</string>
-    <string name="meetune_eq_note">يضبط صوت أغاني MeeTune داخل التطبيق قبل وصوله إلى الهاتف. تحتفظ فيديوهات MeuTube بصوتها.</string>
+    <string name="meetune_eq_note">يضبط صوت أغاني MeuTune داخل التطبيق قبل وصوله إلى الهاتف. تحتفظ فيديوهات MeuTube بصوتها.</string>
     <string name="meetune_eq_dynamic">ديناميكي</string>
     <string name="meetune_eq_manual">يدوي</string>
     <string name="meetune_eq_tone">النغمة</string>
@@ -182,7 +182,7 @@
     <string name="meetune_eq_system">موازن صوت النظام</string>
     <string name="meetune_eq_system_summary">اللوحة الخاصة بهاتفك</string>
     <string name="meetune_eq_system_none">لا توجد لوحة موازن صوت في هذا الهاتف</string>
-    <string name="meetune_eq_system_note">يعمل بعد موازن MeeTune على صوت الهاتف. استخدام الاثنين معًا يطبّق كليهما.</string>
+    <string name="meetune_eq_system_note">يعمل بعد موازن MeuTune على صوت الهاتف. استخدام الاثنين معًا يطبّق كليهما.</string>
     <string name="meetune_dislike">عدم إعجاب</string>
     <string name="meetune_liked_done">تمت الإضافة إلى الأغاني التي أعجبتك</string>
     <string name="meetune_unliked">تمت الإزالة من الأغاني التي أعجبتك</string>
@@ -217,7 +217,7 @@
     <string name="meetune_mini_like">زر الإعجاب في المشغّل المصغّر</string>
     <string name="meetune_mini_like_summary">القلب بجانب زر الإيقاف المؤقت في شريط الأغنية. عند إيقافه يبقى زر التشغيل والإيقاف المؤقت فقط</string>
     <string name="meetune_player_style">نمط المشغّل</string>
-    <string name="meetune_player_style_meetune">نمط MeeTune</string>
+    <string name="meetune_player_style_meetune">نمط MeuTune</string>
     <string name="meetune_player_style_glacier">نمط Glacier</string>
     <string name="meetune_player_style_glastic">نمط Glastic Glacier</string>
     <string name="meetune_cust_player">المشغّل</string>
@@ -225,7 +225,7 @@
     <string name="meetune_cust_player_shows">ما يعرضه</string>
     <string name="meetune_cust_player_buttons">الأزرار السفلية</string>
     <string name="meetune_cust_brand">الاسم والخط</string>
-    <string name="meetune_cust_brand_summary">اسم MeeTune في الصفحة الرئيسية وتسميته وخط التطبيق</string>
+    <string name="meetune_cust_brand_summary">اسم MeuTune في الصفحة الرئيسية وتسميته وخط التطبيق</string>
     <string name="meetune_cust_home">الصفحة الرئيسية والمشغّل المصغّر</string>
     <string name="meetune_cust_home_summary">الوصول السريع وقلب شريط الأغنية ورمز الشاشة الرئيسية</string>
     <string name="meetune_cust_effects">المؤثرات</string>
@@ -245,28 +245,28 @@
     <string name="meetune_open_artist">فتح صفحة الفنان</string>
     <string name="meetune_song_info">معلومات الأغنية</string>
     <string name="meetune_karaoke">كاريوكي</string>
-    <string name="meetune_karaoke_name">MeeTune AI Karaoke</string>
-    <string name="meetune_karaoke_beta">MeeTune AI Karaoke (تجريبي)</string>
+    <string name="meetune_karaoke_name">MeuTune AI Karaoke</string>
+    <string name="meetune_karaoke_beta">MeuTune AI Karaoke (تجريبي)</string>
     <string name="meetune_karaoke_beta_detail">%1$s · تجريبي</string>
-    <string name="meetune_karaoke_on_snack">تم تفعيل MeeTune AI Karaoke. جارٍ إزالة صوت المغنّي، وستبدأ الأغنية بعد لحظات</string>
+    <string name="meetune_karaoke_on_snack">تم تفعيل MeuTune AI Karaoke. جارٍ إزالة صوت المغنّي، وستبدأ الأغنية بعد لحظات</string>
     <string name="meetune_karaoke_preparing">جارٍ إزالة صوت المغنّي…</string>
     <string name="meetune_karaoke_off_snack">تم إيقاف الكاريوكي</string>
     <string name="meetune_karaoke_off_title">هل تريد إيقاف الكاريوكي؟</string>
     <string name="meetune_karaoke_off_message">ستعمل الأغنية بصوت المغنّي مجددًا.</string>
     <string name="meetune_karaoke_off_action">إيقاف</string>
     <string name="meetune_karaoke_download">تنزيل، %1$d م.ب</string>
-    <string name="meetune_karaoke_download_message">لإزالة صوت المغنّي، ينزّل MeeTune نموذج YkAI مرة واحدة (%1$d م.ب). يعمل النموذج على هاتفك ولا يتم رفع أي شيء. لا يزال MeeTune AI Karaoke تجريبيًا وقد لا يزيل كل الأصوات.\n\nيمكنك حذف نموذج YkAI في أي وقت من إعدادات MeeTune.</string>
-    <string name="meetune_karaoke_downloading_snack">جارٍ تنزيل MeeTune AI Karaoke</string>
-    <string name="meetune_karaoke_still_downloading">لا يزال تنزيل MeeTune AI Karaoke جاريًا</string>
-    <string name="meetune_karaoke_download_failed">فشل تنزيل MeeTune AI Karaoke. تحقّق من الاتصال وأعِد المحاولة</string>
-    <string name="meetune_karaoke_load_failed">تعذّر بدء MeeTune AI Karaoke. أعِد المحاولة</string>
-    <string name="meetune_karaoke_note">يعمل MeeTune AI Karaoke على هاتفك ولا يتم رفع أي شيء. فعّله من قائمة المشغّل.</string>
+    <string name="meetune_karaoke_download_message">لإزالة صوت المغنّي، ينزّل MeuTune نموذج YkAI مرة واحدة (%1$d م.ب). يعمل النموذج على هاتفك ولا يتم رفع أي شيء. لا يزال MeuTune AI Karaoke تجريبيًا وقد لا يزيل كل الأصوات.\n\nيمكنك حذف نموذج YkAI في أي وقت من إعدادات MeuTune.</string>
+    <string name="meetune_karaoke_downloading_snack">جارٍ تنزيل MeuTune AI Karaoke</string>
+    <string name="meetune_karaoke_still_downloading">لا يزال تنزيل MeuTune AI Karaoke جاريًا</string>
+    <string name="meetune_karaoke_download_failed">فشل تنزيل MeuTune AI Karaoke. تحقّق من الاتصال وأعِد المحاولة</string>
+    <string name="meetune_karaoke_load_failed">تعذّر بدء MeuTune AI Karaoke. أعِد المحاولة</string>
+    <string name="meetune_karaoke_note">يعمل MeuTune AI Karaoke على هاتفك ولا يتم رفع أي شيء. فعّله من قائمة المشغّل.</string>
     <string name="meetune_karaoke_not_downloaded">لم يتم تنزيله، %1$d م.ب</string>
     <string name="meetune_karaoke_model">نموذج YkAI</string>
-    <string name="meetune_karaoke_model_hint">نموذج الذكاء الاصطناعي الذي يزيل صوت المغنّي في MeeTune AI Karaoke. يتم تنزيله مرة واحدة ويعمل على هاتفك، ويمكنك حذفه من هنا في أي وقت.</string>
+    <string name="meetune_karaoke_model_hint">نموذج الذكاء الاصطناعي الذي يزيل صوت المغنّي في MeuTune AI Karaoke. يتم تنزيله مرة واحدة ويعمل على هاتفك، ويمكنك حذفه من هنا في أي وقت.</string>
     <string name="meetune_karaoke_downloaded">تم التنزيل</string>
     <string name="meetune_karaoke_delete_label">حذف نموذج YkAI</string>
-    <string name="meetune_karaoke_delete_message">هل تريد حذف نموذج YkAI؟ سيتوقف MeeTune AI Karaoke حتى تنزّله مجددًا.</string>
+    <string name="meetune_karaoke_delete_message">هل تريد حذف نموذج YkAI؟ سيتوقف MeuTune AI Karaoke حتى تنزّله مجددًا.</string>
     <string name="meetune_karaoke_delete_failed">تعذّر حذف الكاريوكي. أعِد المحاولة</string>
     <string name="meetune_info_title">العنوان</string>
     <string name="meetune_info_artist">الفنان</string>
@@ -339,10 +339,10 @@
         <item>يتوهّج السطر المُغنّى بلون الغلاف</item>
         <item>تتلاشى الأسطر كلما ابتعدت عن السطر المُغنّى</item>
     </string-array>
-    <string name="meetune_smooth_switch_hint">هل يبدو الانتقال بين الأغاني بطيئًا؟ أوقف «انتقال سلس بين الأغاني» في إعدادات MeeTune</string>
+    <string name="meetune_smooth_switch_hint">هل يبدو الانتقال بين الأغاني بطيئًا؟ أوقف «انتقال سلس بين الأغاني» في إعدادات MeuTune</string>
     <string name="meetune_speed_dial_summary">يعرض «استمع مجددًا» في الصفحة الرئيسية كصفحات من المربعات، تسعة في كل نظرة</string>
     <string name="meetune_home_shortcut">إضافة إلى الشاشة الرئيسية</string>
-    <string name="meetune_home_shortcut_summary">رمز MeeTune يفتح MeeTune مباشرةً. يظهر أيضًا في القائمة عند الضغط مطوّلًا على رمز MeuTube.</string>
+    <string name="meetune_home_shortcut_summary">رمز MeuTune يفتح MeuTune مباشرةً. يظهر أيضًا في القائمة عند الضغط مطوّلًا على رمز MeuTube.</string>
     <string name="meetune_set_playback">التشغيل</string>
     <string name="meetune_stream_high">عالية</string>
     <string name="meetune_stream_high_summary">أفضل صوت متوفّر للأغنية، حتى 160 كيلوبت/ث تقريبًا</string>
@@ -453,7 +453,7 @@
     <string name="meetune_exported">تم تصدير المكتبة</string>
     <string name="meetune_export_failed">تعذّرت كتابة الملف</string>
     <string name="meetune_imported">تم استيراد قوائم التشغيل: %1$d والصفحات المحفوظة: %2$d</string>
-    <string name="meetune_import_failed">هذا الملف ليس مكتبة MeeTune</string>
+    <string name="meetune_import_failed">هذا الملف ليس مكتبة MeuTune</string>
     <string name="meetune_spotify_import">الاستيراد من Spotify</string>
     <string name="meetune_spotify_import_summary">ينسخ قوائم تشغيلك من Spotify إلى هنا بعد مطابقتها مع أغاني YouTube Music. يسجّل الدخول إلى Spotify أولًا</string>
     <string name="meetune_spotify_loading">جارٍ قراءة قوائم تشغيلك من Spotify</string>
@@ -483,7 +483,7 @@
     <string name="meetune_spotify_not_linked">غير مرتبط. انقر لتسجيل الدخول</string>
     <string name="meetune_spotify_old_webview">تحتاج صفحة تسجيل الدخول إلى Spotify إلى إصدار أحدث من Android System WebView. الإصدار في هذا الهاتف هو %1$d. حدّثه ثم أعِد المحاولة.</string>
     <string name="meetune_spotify_update_webview">تحديث</string>
-    <string name="meetune_addons_note">تربط الإضافات MeeTune بخدمات أخرى. وهي غير رسمية وللقراءة فقط، وقد تتوقف عن العمل عندما تتغيّر تلك الخدمات.</string>
+    <string name="meetune_addons_note">تربط الإضافات MeuTune بخدمات أخرى. وهي غير رسمية وللقراءة فقط، وقد تتوقف عن العمل عندما تتغيّر تلك الخدمات.</string>
     <string name="meetune_hints">ما الذي يفعله هذا</string>
     <string name="meetune_car_unlike">إزالة من الأغاني التي أعجبتك</string>
     <string name="meetune_car_shuffle_off">إيقاف التشغيل العشوائي</string>
@@ -504,9 +504,9 @@
     <string name="meetune_car_autoplay_summary">عند انتهاء الأغاني التي اخترتها، يستمر تشغيل أغانٍ مشابهة.</string>
     <string name="meetune_car_lyrics">الكلمات على شاشة السيارة</string>
     <string name="meetune_car_lyrics_summary">يظهر السطر الذي يُغنّى مكان عنوان الأغنية. يوجد المفتاح نفسه في مشغّل السيارة.</string>
-    <string name="meetune_car_note">تستخدم السيارة جودة البث التي اخترتها. قل \"Hey Google, play my liked songs on MeeTune\" (أو my downloads أو my recents أو my mix أو اسم أي أغنية أو فنان).</string>
-    <string name="meetune_car_show">إظهار MeeTune في Android Auto</string>
-    <string name="meetune_car_show_summary">يخفي Android Auto التطبيقات التي ليست من متجر Play حتى تسمح بها. انقر هنا لفتح إعداداته، ثم مرّر لأسفل وانقر على «الإصدار» نحو 10 مرات، ثم افتح قائمة النقاط الثلاث واختر «إعدادات المطوّر» وفعّل «مصادر غير معروفة». أعِد الاتصال بالسيارة وسيظهر MeeTune مع تطبيقات الموسيقى الأخرى.</string>
+    <string name="meetune_car_note">تستخدم السيارة جودة البث التي اخترتها. قل \"Hey Google, play my liked songs on MeuTune\" (أو my downloads أو my recents أو my mix أو اسم أي أغنية أو فنان).</string>
+    <string name="meetune_car_show">إظهار MeuTune في Android Auto</string>
+    <string name="meetune_car_show_summary">يخفي Android Auto التطبيقات التي ليست من متجر Play حتى تسمح بها. انقر هنا لفتح إعداداته، ثم مرّر لأسفل وانقر على «الإصدار» نحو 10 مرات، ثم افتح قائمة النقاط الثلاث واختر «إعدادات المطوّر» وفعّل «مصادر غير معروفة». أعِد الاتصال بالسيارة وسيظهر MeuTune مع تطبيقات الموسيقى الأخرى.</string>
     <string name="meetune_download_all_queued">جارٍ تنزيل الأغاني: %1$d. ستجدها في المكتبة &gt; التنزيلات</string>
     <string name="meetune_download_all_skipped">جارٍ تنزيل الأغاني: %1$d. غير المتوفّرة: %2$d.</string>
     <string name="meetune_select">تحديد</string>
@@ -518,7 +518,7 @@
     <string name="meetune_downloads_delete_body">ستُحذف ملفات الأغاني من هذا الهاتف. لا يمكن التراجع عن ذلك.</string>
     <string name="meetune_downloads_deleted">التنزيلات المحذوفة: %1$d</string>
     <string name="meetune_downloads_none_coming">لا يوجد شيء قيد التنزيل</string>
-    <string name="meetune_discover">MeeTune Reels</string>
+    <string name="meetune_discover">MeuTune Reels</string>
     <string name="meetune_discover_summary">مرّر بين أغانٍ مختارة لك</string>
     <string name="meetune_discover_empty">لا يوجد شيء لاكتشافه الآن. تحقّق من الاتصال وأعِد المحاولة.</string>
     <string name="meetune_discover_next">الأغنية التالية</string>
@@ -563,7 +563,7 @@
     <string name="meetune_min_no_handle">إخفاء مقبض المشغّل</string>
     <string name="meetune_filter_addons">الإضافات</string>
     <string name="meetune_sources">مصادر الموسيقى</string>
-    <string name="meetune_sources_note">الصق رابط إضافة لتشغيل الموسيقى من خادمك الخاص أو من مصدر آخر. تعمل هنا الإضافات المصمّمة لتطبيق BitChord. الأغاني المتوفّرة في الإضافة تعمل منها، وكل ما عداها يعمل من YouTube Music. بعض الإضافات توفّر الكلمات أو معلومات الأغنية أيضًا. انقر على أي إضافة لرؤية إعداداتها. لا يأتي MeeTune بأي مصادر، لذا أضِف فقط ما تثق به: فهي ترى ما تبحث عنه وما تشغّله.</string>
+    <string name="meetune_sources_note">الصق رابط إضافة لتشغيل الموسيقى من خادمك الخاص أو من مصدر آخر. تعمل هنا الإضافات المصمّمة لتطبيق BitChord. الأغاني المتوفّرة في الإضافة تعمل منها، وكل ما عداها يعمل من YouTube Music. بعض الإضافات توفّر الكلمات أو معلومات الأغنية أيضًا. انقر على أي إضافة لرؤية إعداداتها. لا يأتي MeuTune بأي مصادر، لذا أضِف فقط ما تثق به: فهي ترى ما تبحث عنه وما تشغّله.</string>
     <string name="meetune_source_add">إضافة مصدر</string>
     <string name="meetune_source_add_summary">الصق رابط إضافة</string>
     <string name="meetune_source_add_button">إضافة</string>

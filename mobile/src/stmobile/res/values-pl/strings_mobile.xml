@@ -662,7 +662,7 @@
     <string name="mobile_playlist_saved">Zapisano w Moim profilu</string>
     <string name="mobile_playlist_unsaved">Usunięto z zapisanych playlist</string>
     <string name="mobile_cast_car">Samochód</string>
-    <string name="mobile_cast_car_subtitle">MeeTune gra dalej w samochodzie</string>
+    <string name="mobile_cast_car_subtitle">MeuTune gra dalej w samochodzie</string>
     <string name="mobile_cast_car_playing">Odtwarzanie w samochodzie</string>
     <string name="mobile_download_part">Pobierz fragment</string>
     <string name="mobile_download_part_description">Wybierz, gdzie się zaczyna i kończy</string>
@@ -793,7 +793,7 @@
     <string name="mobile_notifications_history_empty">Brak pominiętych powiadomień. Nowe filmy, o których MeuTube Cię powiadomił, zostają tu przez dobę.</string>
     <string name="mobile_notifications_history_deleted">Usunięto z historii</string>
     <string name="mobile_mini_needs_keep_activities">Miniodtwarzacz wymaga wyłączenia opcji Nie zachowuj aktywności w Opcjach programisty</string>
-    <string name="mobile_player_open_meetune">Otwórz w MeeTune</string>
+    <string name="mobile_player_open_meetune">Otwórz w MeuTune</string>
     <string name="mobile_player_voice">Tłumaczenie głosowe</string>
     <string name="mobile_voice_translate">Przetłumacz głos</string>
     <string name="mobile_voice_stop">Zatrzymaj tłumaczenie</string>
@@ -838,7 +838,7 @@
     <string name="mobile_accounts_sign_in_again">Zaloguj się ponownie, aby używać go wszędzie</string>
     <string name="mobile_accounts_sign_in_first">Najpierw zaloguj się na konto %1$s</string>
     <string name="mobile_accounts_sign_in_again_title">Zaloguj się ponownie</string>
-    <string name="mobile_accounts_sign_in_again_why">Dla wygody MeuTube ma teraz jedno logowanie zamiast dwóch. Zaloguj się jeszcze raz, a komentarze, czat na żywo i MeeTune też będą korzystać z Twojego konta.</string>
+    <string name="mobile_accounts_sign_in_again_why">Dla wygody MeuTube ma teraz jedno logowanie zamiast dwóch. Zaloguj się jeszcze raz, a komentarze, czat na żywo i MeuTune też będą korzystać z Twojego konta.</string>
     <string name="mobile_accounts_sign_in_again_button">Zaloguj się</string>
     <string name="mobile_accounts_close_in">Zamknij (%1$d)</string>
     <string name="mobile_settings_gesture_hold_speed">Przytrzymaj, aby przyspieszyć 2x</string>
@@ -868,7 +868,7 @@
     <string name="mobile_report_copy">Kopiuj</string>
     <string name="mobile_report_copied">Skopiowano zgłoszenie</string>
     <string name="mobile_report_no_browser">Brak przeglądarki do otwarcia GitHuba</string>
-    <string name="mobile_about_credit_history">Przywracanie ostatniej sesji oraz poprawki usuwania z historii, polubień w MeeTune, powiadomienia multimediów i linków do Shorts (#693, #691, #690, #688, #716)</string>
+    <string name="mobile_about_credit_history">Przywracanie ostatniej sesji oraz poprawki usuwania z historii, polubień w MeuTune, powiadomienia multimediów i linków do Shorts (#693, #691, #690, #688, #716)</string>
     <string name="mobile_about_credit_vi">Tłumaczenie wietnamskie i lista zmian (#315)</string>
     <string name="mobile_about_credit_signin">Poprawka logowania przez przeglądarkę w regionach odrzucanych przez YouTube (#422)</string>
     <string name="mobile_about_credit_storage">Mniejsza pamięć podręczna na telefonach z małą ilością miejsca lub pamięci (#434)</string>

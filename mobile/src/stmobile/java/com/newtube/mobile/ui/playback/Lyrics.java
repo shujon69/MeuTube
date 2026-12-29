@@ -66,7 +66,7 @@ import okhttp3.ResponseBody;
  */
 final class Lyrics {
     private static final String LRCLIB = "https://lrclib.net/api/search?track_name=";
-    static final String AGENT = "MeeTube (https://github.com/yashoncode/meetube)";
+    static final String AGENT = "MeuTube (https://github.com/yashoncode/meetube)";
     /**
      * How far a recording's length may be from the video's for its timing to be this video's: 5 s, as
      * an Official Audio upload often runs a few seconds of silence past the recording, while a music

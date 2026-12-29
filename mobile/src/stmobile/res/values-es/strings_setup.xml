@@ -49,8 +49,8 @@
     <string name="setup_blur">Desenfoque esmerilado</string>
     <string name="setup_blur_summary">Lo que hay detrás de las barras y los botones se ve desenfocado. Desactivado: un tinte liso, mucho más ligero en un teléfono lento</string>
     <string name="setup_music_title">Tu reproductor de música</string>
-    <string name="setup_music_text">MeeTune reproduce tu música. Elige cuánto muestra su reproductor y su estilo.</string>
-    <string name="setup_music_note">Cada botón y barra tiene su propio interruptor en los ajustes de MeeTune.</string>
+    <string name="setup_music_text">MeuTune reproduce tu música. Elige cuánto muestra su reproductor y su estilo.</string>
+    <string name="setup_music_note">Cada botón y barra tiene su propio interruptor en los ajustes de MeuTune.</string>
     <string name="setup_player_minimal">Mínimo</string>
     <string name="setup_player_minimal_text">Solo la portada, la canción y sus controles. Sin barra de volumen ni detalles de la canción</string>
     <string name="setup_player_essentials">Esencial</string>

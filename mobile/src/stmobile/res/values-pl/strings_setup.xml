@@ -49,8 +49,8 @@
     <string name="setup_blur">Matowe rozmycie</string>
     <string name="setup_blur_summary">To, co jest za paskami i przyciskami, prześwituje rozmyte. Po wyłączeniu: zwykły kolor, dużo lżejszy dla wolniejszego telefonu</string>
     <string name="setup_music_title">Twój odtwarzacz muzyki</string>
-    <string name="setup_music_text">MeeTune odtwarza Twoją muzykę. Wybierz, ile pokazuje odtwarzacz, i jego styl.</string>
-    <string name="setup_music_note">Każdy przycisk i pasek ma własny przełącznik w ustawieniach MeeTune.</string>
+    <string name="setup_music_text">MeuTune odtwarza Twoją muzykę. Wybierz, ile pokazuje odtwarzacz, i jego styl.</string>
+    <string name="setup_music_note">Każdy przycisk i pasek ma własny przełącznik w ustawieniach MeuTune.</string>
     <string name="setup_player_minimal">Minimum</string>
     <string name="setup_player_minimal_text">Tylko okładka, utwór i sterowanie. Bez paska głośności i szczegółów utworu</string>
     <string name="setup_player_essentials">Podstawowe</string>

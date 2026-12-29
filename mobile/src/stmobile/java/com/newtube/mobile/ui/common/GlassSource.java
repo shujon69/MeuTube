@@ -21,7 +21,7 @@ public class GlassSource extends FrameLayout {
     static final boolean HARDWARE = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S;
 
     @Nullable
-    final RenderNode node = HARDWARE ? new RenderNode("MeeTube glass source") : null;
+    final RenderNode node = HARDWARE ? new RenderNode("MeuTube glass source") : null;
     /**
      * Off, the children draw straight to the window and every glass on this source shows its tint
      * alone. For a SurfaceView child (the player's HDR output, #35): its hole was punched only where

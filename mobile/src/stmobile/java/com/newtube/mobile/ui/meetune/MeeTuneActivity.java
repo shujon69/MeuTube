@@ -602,7 +602,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
                     ready.run();
                 }, decor.getHandler());
             } catch (IllegalArgumentException e) { // no surface to copy: Back as before
-                android.util.Log.w("MeeTune", "back peek: " + e.getMessage());
+                android.util.Log.w("MeuTune", "back peek: " + e.getMessage());
             }
         }
 
@@ -867,7 +867,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
     private List<MusicApi.Shelf> library() throws Exception {
         List<MusicApi.Shelf> shelves = new ArrayList<>();
         boolean account = MusicApi.signedIn(this);
-        if (!account && !MeeTune.noAccount(this)) android.util.Log.w("MeeTune", "library: no YouTube web session, account playlists left out");
+        if (!account && !MeeTune.noAccount(this)) android.util.Log.w("MeuTune", "library: no YouTube web session, account playlists left out");
         try {
             // Offline: the library as last loaded (#719), or the phone's cards now, not after a 20 s timeout (#526).
             if (account && !mOffline) {
@@ -877,7 +877,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
                 if (last != null) shelves = last;
             }
         } catch (Exception e) { // a weak spot: the cards on this phone still show, Cached songs among them
-            android.util.Log.w("MeeTune", "library landing failed: " + e);
+            android.util.Log.w("MeuTune", "library landing failed: " + e);
             shelves = new ArrayList<>();
         }
         MusicApi.Shelf phone = MeeTuneLibrary.shelf(this); // no account needed
@@ -1866,7 +1866,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
                         if (row.type == MeeTuneAdapter.SONG && row.item.playable()) songs.putIfAbsent(row.item.videoId, row.item);
                     }
                 } catch (Exception e) { // one not reached: the others still go
-                    android.util.Log.w("MeeTune", card.browseId + " not loaded: " + e);
+                    android.util.Log.w("MeuTune", card.browseId + " not loaded: " + e);
                 }
             }
             return new ArrayList<>(songs.values());
@@ -1923,7 +1923,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
                     removeFromAccount(id);
                 } catch (Exception e) {
                     refused++;
-                    android.util.Log.w("MeeTune", id + " not removed: " + e);
+                    android.util.Log.w("MeuTune", id + " not removed: " + e);
                 }
             }
             return refused;
@@ -2052,7 +2052,7 @@ public class MeeTuneActivity extends MobileActivity implements MiniPlayerBridge.
     /** Settings' Export library: a JSON file where the listener picks. */
     void exportLibrary() {
         mExport.launch(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-                .setType("application/json").putExtra(Intent.EXTRA_TITLE, "MeeTune library.json"));
+                .setType("application/json").putExtra(Intent.EXTRA_TITLE, "MeuTune library.json"));
     }
 
     /** Settings' Import library: a file exported before, merged in. */

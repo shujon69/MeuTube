@@ -607,11 +607,11 @@
     <string name="mobile_settings_transfer_share_text">MeuTube ayarlarım. MeuTube’da Ayarlar &gt; Yedekleme ve geri yükleme &gt; Ayarları dosyadan içe aktar yolunu izleyin.</string>
     <string name="mobile_settings_transfer_import">Ayarları dosyadan içe aktar</string>
     <string name="mobile_settings_transfer_import_summary">Kaydettiğiniz veya bir arkadaşınızın gönderdiği ayar dosyasını yükleyin</string>
-    <string name="mobile_settings_transfer_import_confirm">Mevcut ayarlarınızın yerini dosyadaki ayarlar alacak ve MeuTube yeniden başlayacak. Hesaplarınız, izleme geçmişiniz, indirmeleriniz ve şifreleriniz korunacak. Dosyadaki MeeTune çalma listeleri sizinkilere eklenir.</string>
+    <string name="mobile_settings_transfer_import_confirm">Mevcut ayarlarınızın yerini dosyadaki ayarlar alacak ve MeuTube yeniden başlayacak. Hesaplarınız, izleme geçmişiniz, indirmeleriniz ve şifreleriniz korunacak. Dosyadaki MeuTune çalma listeleri sizinkilere eklenir.</string>
     <string name="mobile_settings_transfer_import_button">İçe aktar</string>
     <string name="mobile_settings_transfer_include">Neler dahil edilsin</string>
     <string name="mobile_settings_transfer_meetube">MeuTube ayarları</string>
-    <string name="mobile_settings_transfer_meetune">MeeTune ayarları ve çalma listeleri</string>
+    <string name="mobile_settings_transfer_meetune">MeuTune ayarları ve çalma listeleri</string>
     <string name="mobile_settings_transfer_both">İkisi de</string>
     <string name="mobile_settings_transfer_saved">Ayarlar kaydedildi</string>
     <string name="mobile_settings_transfer_imported">Ayarlar içe aktarıldı. MeuTube yeniden başlatılıyor.</string>
@@ -790,7 +790,7 @@
     <string name="mobile_settings_seek_preview_quality_default">Varsayılan</string>
     <string name="mobile_settings_seek_preview_quality_same">Videoyla aynı</string>
     <string name="mobile_settings_background_play">Arka planda oynatma</string>
-    <string name="mobile_settings_background_play_summary">MeuTube\'dan çıkınca, ekranı kilitleyince veya son uygulamalardan kaldırınca ses çalmaya devam eder. Kapalıysa video duraklar (MeeTune şarkıları çalmaya devam eder)</string>
+    <string name="mobile_settings_background_play_summary">MeuTube\'dan çıkınca, ekranı kilitleyince veya son uygulamalardan kaldırınca ses çalmaya devam eder. Kapalıysa video duraklar (MeuTune şarkıları çalmaya devam eder)</string>
     <string name="mobile_settings_smart_offline">Smart Offline</string>
     <string name="mobile_settings_on">Açık</string>
     <string name="mobile_settings_smart_offline_summary">Ana sayfa, Shorts, abonelikler veya oynatma listelerinden bir grubu bağlantısız izlemek için Wi-Fi ile kaydeder. Sonraki grup, ancak bu gruptaki her videoyu izlediğinizde veya sildiğinizde gelir.</string>
@@ -841,10 +841,10 @@
     <string name="mobile_settings_home_effect_sakura_desc">Kiraz çiçeği yaprakları kartların arkasından savrulur</string>
     <string name="mobile_settings_home_effect_stars">Yıldızlar</string>
     <string name="mobile_settings_home_effect_stars_desc">Parıldayan sakin bir yıldızlı gökyüzü</string>
-    <string name="mobile_settings_home_effect_note">MeuTube ve MeeTune\'da akışlarınızın, Siz sayfasının ve arama sonuçlarının arkasında ya da yalnızca Ana Sayfada görünür. Biraz daha fazla pil kullanır ve eski telefonlarda kaydırma biraz daha az akıcı olabilir. Pil tasarrufunda veya telefonun animasyonları kapalıyken durur, bu sırada MeeTune kapak parıltısı dinlenir.</string>
+    <string name="mobile_settings_home_effect_note">MeuTube ve MeuTune\'da akışlarınızın, Siz sayfasının ve arama sonuçlarının arkasında ya da yalnızca Ana Sayfada görünür. Biraz daha fazla pil kullanır ve eski telefonlarda kaydırma biraz daha az akıcı olabilir. Pil tasarrufunda veya telefonun animasyonları kapalıyken durur, bu sırada MeuTune kapak parıltısı dinlenir.</string>
     <string name="mobile_settings_home_effect_glow_rest">Bir arka plan efekti açıkken kaydırma akıcı kalsın diye duraklatılır</string>
     <string name="mobile_settings_home_effect_home_only">Yalnızca Ana Sayfada</string>
-    <string name="mobile_settings_home_effect_home_only_summary">Yalnızca MeuTube ve MeeTune Ana Sayfasında göster, diğer sayfalarda değil</string>
+    <string name="mobile_settings_home_effect_home_only_summary">Yalnızca MeuTube ve MeuTune Ana Sayfasında göster, diğer sayfalarda değil</string>
     <string name="mobile_effects_hint">Arka plan efektlerini deneyin</string>
     <string name="mobile_settings_shorts_side_place">Yan düğmeler</string>
     <string name="mobile_settings_shorts_side_right">Sağ</string>
@@ -944,7 +944,7 @@
     <string name="mobile_icon_background_red">Kırmızı</string>
     <string name="mobile_icon_background_glass">Cam</string>
     <string name="mobile_settings_bar_stretch">Çubuğu esnet</string>
-    <string name="mobile_settings_bar_stretch_summary">MeuTube ve MeeTune\'da sekme çubuğunu uçlarından dışa doğru ya da yukarı aşağı çektiğinizde lastik gibi esner</string>
+    <string name="mobile_settings_bar_stretch_summary">MeuTube ve MeuTune\'da sekme çubuğunu uçlarından dışa doğru ya da yukarı aşağı çektiğinizde lastik gibi esner</string>
     <string name="mobile_settings_emoji">Emoji</string>
     <string name="mobile_settings_emoji_file">Emoji yazı tipiniz</string>
     <string name="mobile_settings_emoji_file_hint">TTF biçiminde bir emoji yazı tipi seçin (örneğin iPhone emoji yazı tipi)</string>
@@ -957,9 +957,9 @@
     <string name="mobile_settings_message_pills">Açılır mesajlar</string>
     <string name="mobile_settings_message_pills_summary">Bir içeriği beğendiğinizde, kaydettiğinizde veya indirdiğinizde altta kısa bir mesaj görünür. Kapatırsanız bu mesajlar hiçbir yerde görünmez</string>
     <string name="mobile_settings_restore_session">Son oturumu geri yükle</string>
-    <string name="mobile_settings_restore_session_summary">MeuTube veya MeeTune\'u son sekme, oynatma listesi, arama veya duraklatılmış video dahil kaldığın yerden açar</string>
+    <string name="mobile_settings_restore_session_summary">MeuTube veya MeuTune\'u son sekme, oynatma listesi, arama veya duraklatılmış video dahil kaldığın yerden açar</string>
     <string name="mobile_settings_nav_style">Gezinme çubuğu stili</string>
-    <string name="mobile_settings_nav_style_summary">MeeTune gezinme çubuğu için de geçerlidir. Sekme geçişini görmek için önizlemede bir sekmeye dokunun.</string>
+    <string name="mobile_settings_nav_style_summary">MeuTune gezinme çubuğu için de geçerlidir. Sekme geçişini görmek için önizlemede bir sekmeye dokunun.</string>
     <string name="mobile_settings_nav_style_meetube">MeuTube</string>
     <string name="mobile_settings_nav_style_glassy">Parlak cam</string>
     <string name="mobile_settings_nav_style_jelly">Sade jöle</string>
@@ -976,7 +976,7 @@
     <string name="mobile_settings_nav_reset">Varsayılan gezinme çubuğuna dön</string>
     <string name="mobile_settings_nav_reset_summary">MeuTube çubuğunun stili, boyutu, kenar boşlukları, camı, merceği, parıltısı, sekme adları ve gizlenme davranışı sıfırlanır</string>
     <string name="mobile_settings_mini_type_pill">Kapsül</string>
-    <string name="mobile_settings_mini_type_pill_desc">MeeTune\'daki gibi, aşağı kaydırdığınızda küçülüp Arama ve Ana Sayfa düğmelerinin arasına yerleşir</string>
+    <string name="mobile_settings_mini_type_pill_desc">MeuTune\'daki gibi, aşağı kaydırdığınızda küçülüp Arama ve Ana Sayfa düğmelerinin arasına yerleşir</string>
     <string name="mobile_settings_mini_look">Mini oynatıcı görünümü</string>
     <string name="mobile_settings_mini_look_summary">Video köşede oynarken görünen yüzen kart</string>
     <string name="mobile_settings_mini_corners">Köşeler</string>
@@ -1010,7 +1010,7 @@
     <string name="mobile_settings_shorts_sharp_ends">Shorts videolarında belirgin üst ve alt kenarlar</string>
     <string name="mobile_settings_shorts_sharp_ends_summary">Kısa videonun üst ve alt kenarları parıltıya karışmaz. Yan kenarlar gibi belirgin ve yuvarlatılmış görünür</string>
     <string name="mobile_settings_customize_nav">Gezinme çubuğu</string>
-    <string name="mobile_settings_customize_nav_summary">Stil, boyut, cam, sekmeler, parıltı ve sekme adları. MeeTune için de geçerlidir</string>
+    <string name="mobile_settings_customize_nav_summary">Stil, boyut, cam, sekmeler, parıltı ve sekme adları. MeuTune için de geçerlidir</string>
     <string name="mobile_settings_nav_og_note">Orijinal modda gezinme çubuğu düz ve sabittir. Çubuğu özelleştirmek için Orijinal modu kapatın. Gri görünen ayarlar yeniden kullanılabilir.</string>
     <string name="mobile_settings_seek_tap">Dokunarak sarma ve titreşim</string>
     <string name="mobile_settings_seek_tap_summary">İlerleme çubuğuna dokununca video o noktaya atlar. Çubuğa dokunduğunuzda ve çubuğu sürüklerken telefon titrer</string>
@@ -1061,7 +1061,7 @@
     <string name="discord_show_videos">Videoları göster</string>
     <string name="discord_show_videos_summary">MeuTube izliyor</string>
     <string name="discord_show_music">Müziği göster</string>
-    <string name="discord_show_music_summary">MeeTune dinliyor</string>
+    <string name="discord_show_music_summary">MeuTune dinliyor</string>
     <string name="discord_note">Oynatma sırasında Discord durumunuzda başlık, kanal veya sanatçı adı ve oynatma süresi görünür. Duraklattığınızda durum kaldırılır.</string>
     <string name="discord_button_watch">YouTube\'da izle</string>
     <string name="discord_button_listen">YouTube Music\'te dinle</string>
@@ -1071,7 +1071,7 @@
     <string name="mobile_settings_gemini_key_save">Kaydet</string>
     <string name="mobile_settings_gemini_key_clear">Kaldır</string>
     <string name="mobile_settings_parts">Uygulama bölümleri</string>
-    <string name="mobile_settings_meetune_on_summary">Kapalıyken MeuTube\'da MeeTune\'a geçiş seçenekleri gizlenir: üst çubuktaki düğme, oynatıcıdaki \"MeeTune\'da aç\" seçeneği ve MeeTune kısayolu. music.youtube.com bağlantıları MeuTube\'da oynatılır</string>
+    <string name="mobile_settings_meetune_on_summary">Kapalıyken MeuTube\'da MeuTune\'a geçiş seçenekleri gizlenir: üst çubuktaki düğme, oynatıcıdaki \"MeuTune\'da aç\" seçeneği ve MeuTune kısayolu. music.youtube.com bağlantıları MeuTube\'da oynatılır</string>
     <string name="mobile_settings_music_videos">Müzik videoları</string>
     <string name="mobile_settings_music_videos_on_summary">Kapalıyken müzik videoları Ana Sayfada ve arama sonuçlarında görünmez. Müzik filtresi de gizlenir</string>
     <string name="mobile_settings_shorts_on_summary">Kapalıyken Shorts sekmesi, Ana Sayfadaki Shorts bölümü, Shorts filtreleri ve kanalların Shorts sekmesi gizlenir. Listelerde de Shorts videosu görünmez</string>

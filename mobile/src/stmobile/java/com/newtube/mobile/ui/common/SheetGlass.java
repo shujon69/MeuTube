@@ -560,7 +560,7 @@ public final class SheetGlass {
             }
             mCover = cover;
             if (live && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                mBlurNode = new android.graphics.RenderNode("MeeTube sheet glass");
+                mBlurNode = new android.graphics.RenderNode("MeuTube sheet glass");
                 mBlurNode.setRenderEffect(android.graphics.RenderEffect.createBlurEffect(
                         LIVE_BLUR_PX / SCALE, LIVE_BLUR_PX / SCALE, Shader.TileMode.CLAMP));
             } else {

@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">Usar %1$s dígitos</string>
     <string name="meetune_lock_code_no_recovery">Este celular não tem bloqueio de tela, então uma senha esquecida não pode ser recuperada.</string>
     <string name="meetune_lock_code_forgot">Esqueceu a senha?</string>
-    <string name="meetune_lock_code_forgot_title">Remover a senha do MeeTune</string>
+    <string name="meetune_lock_code_forgot_title">Remover a senha do MeuTune</string>
     <string name="meetune_lock_code_forgot_text">Desbloqueie com o bloqueio de tela do celular.</string>
     <string name="meetune_lock_code_fingerprint">Usar impressão digital</string>
-    <string name="meetune_lock_code_fingerprint_title">Desbloquear o MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">Desbloquear o MeuTune</string>
     <string name="meetune_lock_code_use_code">Usar senha</string>
     <string name="meetune_lock_code_delete">Apagar</string>
     <string name="meetune_lock_code_cancel">Cancelar</string>
@@ -130,7 +130,7 @@
     <string name="meetune_lock_set_digits_6">6 dígitos</string>
     <string name="meetune_lock_set_fingerprint">Desbloquear com impressão digital</string>
     <string name="meetune_lock_set_fingerprint_summary">A senha também continua funcionando</string>
-    <string name="meetune_lock_set_passcode_note">Esta é a senha própria do MeeTune, separada da que o celular usa. Ela bloqueia esta tela de música, não o celular.</string>
+    <string name="meetune_lock_set_passcode_note">Esta é a senha própria do MeuTune, separada da que o celular usa. Ela bloqueia esta tela de música, não o celular.</string>
     <string name="meetune_lock_set_awake">Manter a tela ligada</string>
     <string name="meetune_lock_set_awake_summary">Enquanto uma música toca nesta tela</string>
     <string name="meetune_lock_set_over">Mostrar sobre a tela de bloqueio do celular</string>

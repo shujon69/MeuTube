@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">Bunun yerine %1$s hane kullan</string>
     <string name="meetune_lock_code_no_recovery">Bu telefonda ekran kilidi yok, bu yüzden unutulan kod kurtarılamaz.</string>
     <string name="meetune_lock_code_forgot">Kodu mu unuttun?</string>
-    <string name="meetune_lock_code_forgot_title">MeeTune kodunu kaldır</string>
+    <string name="meetune_lock_code_forgot_title">MeuTune kodunu kaldır</string>
     <string name="meetune_lock_code_forgot_text">Telefonunun kendi ekran kilidiyle aç.</string>
     <string name="meetune_lock_code_fingerprint">Parmak izi kullan</string>
-    <string name="meetune_lock_code_fingerprint_title">MeeTune kilidini aç</string>
+    <string name="meetune_lock_code_fingerprint_title">MeuTune kilidini aç</string>
     <string name="meetune_lock_code_use_code">Kod kullan</string>
     <string name="meetune_lock_code_delete">Sil</string>
     <string name="meetune_lock_code_cancel">İptal</string>
@@ -130,7 +130,7 @@
     <string name="meetune_lock_set_digits_6">6 hane</string>
     <string name="meetune_lock_set_fingerprint">Parmak iziyle aç</string>
     <string name="meetune_lock_set_fingerprint_summary">Kod da çalışmaya devam eder</string>
-    <string name="meetune_lock_set_passcode_note">Bu, MeeTune\'un kendi kodudur ve telefonunun kodundan ayrıdır. Telefonunu değil, bu müzik ekranını kilitler.</string>
+    <string name="meetune_lock_set_passcode_note">Bu, MeuTune\'un kendi kodudur ve telefonunun kodundan ayrıdır. Telefonunu değil, bu müzik ekranını kilitler.</string>
     <string name="meetune_lock_set_awake">Ekranı açık tut</string>
     <string name="meetune_lock_set_awake_summary">Bu ekranda şarkı çalarken</string>
     <string name="meetune_lock_set_over">Telefonun kilit ekranının üzerinde göster</string>

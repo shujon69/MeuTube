@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">Usar %1$s dígitos</string>
     <string name="meetune_lock_code_no_recovery">Este teléfono no tiene bloqueo de pantalla, así que un código olvidado no se puede recuperar.</string>
     <string name="meetune_lock_code_forgot">¿Olvidaste el código?</string>
-    <string name="meetune_lock_code_forgot_title">Quitar el código de MeeTune</string>
+    <string name="meetune_lock_code_forgot_title">Quitar el código de MeuTune</string>
     <string name="meetune_lock_code_forgot_text">Desbloquea con el bloqueo de pantalla de tu teléfono.</string>
     <string name="meetune_lock_code_fingerprint">Usar huella</string>
-    <string name="meetune_lock_code_fingerprint_title">Desbloquear MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">Desbloquear MeuTune</string>
     <string name="meetune_lock_code_use_code">Usar código</string>
     <string name="meetune_lock_code_delete">Borrar</string>
     <string name="meetune_lock_code_cancel">Cancelar</string>
@@ -130,7 +130,7 @@
     <string name="meetune_lock_set_digits_6">6 dígitos</string>
     <string name="meetune_lock_set_fingerprint">Desbloquear con huella</string>
     <string name="meetune_lock_set_fingerprint_summary">El código también sigue funcionando</string>
-    <string name="meetune_lock_set_passcode_note">Este es el código propio de MeeTune, distinto del que usa tu teléfono. Bloquea esta pantalla de música, no tu teléfono.</string>
+    <string name="meetune_lock_set_passcode_note">Este es el código propio de MeuTune, distinto del que usa tu teléfono. Bloquea esta pantalla de música, no tu teléfono.</string>
     <string name="meetune_lock_set_awake">Mantener la pantalla encendida</string>
     <string name="meetune_lock_set_awake_summary">Mientras suena una canción en esta pantalla</string>
     <string name="meetune_lock_set_over">Mostrar sobre el bloqueo del teléfono</string>

@@ -229,7 +229,7 @@ public final class GlassDrawable extends Drawable {
         mDensity = host.getResources().getDisplayMetrics().density;
         mLiquid = Glass.isLiquid(host.getContext());
         boolean live = GlassSource.HARDWARE && source != null;
-        mNode = live ? new RenderNode("MeeTube glass button") : null;
+        mNode = live ? new RenderNode("MeuTube glass button") : null;
         mNoise.setShader(new BitmapShader(GlassView.noise(), Shader.TileMode.REPEAT, Shader.TileMode.REPEAT));
         mNoise.setAlpha(NOISE_ALPHA);
         mRim.setStyle(Paint.Style.STROKE);

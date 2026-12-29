@@ -49,8 +49,8 @@
     <string name="setup_blur">ضبابية زجاجية</string>
     <string name="setup_blur_summary">يظهر ما خلف الأشرطة والأزرار ضبابيًا. عند الإيقاف: لون بسيط، أخف بكثير على هاتف أبطأ</string>
     <string name="setup_music_title">مشغّل الموسيقى</string>
-    <string name="setup_music_text">يشغّل MeeTune موسيقاك. اختر مقدار ما يعرضه المشغّل ونمطه.</string>
-    <string name="setup_music_note">لكل زر وشريط مفتاح خاص في إعدادات MeeTune.</string>
+    <string name="setup_music_text">يشغّل MeuTune موسيقاك. اختر مقدار ما يعرضه المشغّل ونمطه.</string>
+    <string name="setup_music_note">لكل زر وشريط مفتاح خاص في إعدادات MeuTune.</string>
     <string name="setup_player_minimal">بسيط</string>
     <string name="setup_player_minimal_text">الغلاف والأغنية وعناصر التحكم فقط، دون شريط الصوت أو تفاصيل الأغنية</string>
     <string name="setup_player_essentials">الأساسيات</string>

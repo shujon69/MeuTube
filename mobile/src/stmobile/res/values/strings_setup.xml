@@ -49,8 +49,8 @@
     <string name="setup_blur">Frosted blur</string>
     <string name="setup_blur_summary">What is behind the bars and buttons shows through blurred. Off: a plain tint, much lighter on a slower phone</string>
     <string name="setup_music_title">Your music player</string>
-    <string name="setup_music_text">MeeTune plays your music. Choose how much its player shows, and its style.</string>
-    <string name="setup_music_note">Each button and bar has its own switch in MeeTune\'s settings.</string>
+    <string name="setup_music_text">MeuTune plays your music. Choose how much its player shows, and its style.</string>
+    <string name="setup_music_note">Each button and bar has its own switch in MeuTune\'s settings.</string>
     <string name="setup_player_minimal">Minimal</string>
     <string name="setup_player_minimal_text">Just the cover, the song and its controls. No volume bar or song details</string>
     <string name="setup_player_essentials">Essentials</string>

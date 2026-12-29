@@ -552,7 +552,7 @@
     <string name="mobile_about_credit_tr">Перевод на турецкий (#569)</string>
     <string name="mobile_about_credit_zh_cn">Перевод на упрощённый китайский (#594)</string>
     <string name="mobile_about_credit_lyrics">Перенос строк текста песен по ширине экрана, исправление меню загрузки (#584, #560)</string>
-    <string name="mobile_about_credit_history">Восстановление последнего сеанса и исправления удаления из истории, лайков в MeeTune, медиауведомления и ссылок на Shorts (#693, #691, #690, #688, #716)</string>
+    <string name="mobile_about_credit_history">Восстановление последнего сеанса и исправления удаления из истории, лайков в MeuTune, медиауведомления и ссылок на Shorts (#693, #691, #690, #688, #716)</string>
     <string name="mobile_about_credit_icons">Значки приложения Red CRT, Chrome Play, Pixel Play, Starry Night и GTA VI (#193)</string>
     <string name="mobile_about_credit_smarttube">SmartTube: плеер и серверная часть YouTube, на которых работает MeuTube</string>
     <string name="mobile_about_credit_newtube">NewTube: мобильное приложение, на основе которого появился MeuTube</string>
@@ -665,7 +665,7 @@
     <string name="mobile_download_subtitles_off">Выкл.</string>
     <string name="mobile_download_subtitles_current">Выбрано</string>
     <string name="mobile_mini_needs_keep_activities">Для мини-плеера отключите «Не сохранять действия» в параметрах разработчика</string>
-    <string name="mobile_player_open_meetune">Открыть в MeeTune</string>
+    <string name="mobile_player_open_meetune">Открыть в MeuTune</string>
     <string name="mobile_player_voice">Перевод голоса</string>
     <string name="mobile_voice_translate">Перевести голос</string>
     <string name="mobile_voice_stop">Остановить перевод</string>
@@ -748,7 +748,7 @@
     <string name="mobile_accounts_sign_in_again">Войдите снова, чтобы аккаунт работал везде</string>
     <string name="mobile_accounts_sign_in_first">Сначала войдите в %1$s</string>
     <string name="mobile_accounts_sign_in_again_title">Войдите снова</string>
-    <string name="mobile_accounts_sign_in_again_why">Для удобства в MeuTube теперь один вход вместо двух. Войдите ещё раз, и комментарии, чат трансляций и MeeTune тоже будут использовать ваш аккаунт.</string>
+    <string name="mobile_accounts_sign_in_again_why">Для удобства в MeuTube теперь один вход вместо двух. Войдите ещё раз, и комментарии, чат трансляций и MeuTune тоже будут использовать ваш аккаунт.</string>
     <string name="mobile_accounts_sign_in_again_button">Войти</string>
     <string name="mobile_accounts_close_in">Закрыть (%1$d)</string>
     <string name="mobile_settings_gesture_hold_speed">Удержание для скорости 2x</string>
@@ -760,7 +760,7 @@
     <string name="mobile_settings_pull_down_fullscreen">На весь экран</string>
     <string name="mobile_settings_pull_down_fullscreen_summary">Широкие видео переходят в горизонтальный режим</string>
     <string name="mobile_cast_car">Автомобиль</string>
-    <string name="mobile_cast_car_subtitle">MeeTune продолжит играть в машине</string>
+    <string name="mobile_cast_car_subtitle">MeuTune продолжит играть в машине</string>
     <string name="mobile_cast_car_playing">Играет в машине</string>
     <string name="mobile_download_error_space">Недостаточно памяти для сохранения. Освободите место и нажмите, чтобы повторить.</string>
     <string name="mobile_download_error_save">Загружено, но сохранить видео не удалось (%1$s). Нажмите, чтобы повторить.</string>

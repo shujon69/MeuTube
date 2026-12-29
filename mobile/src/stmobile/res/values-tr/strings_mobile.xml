@@ -4,7 +4,7 @@
     <string name="mobile_player_back">Geri</string>
     <string name="mobile_player_minimize">Küçült</string>
     <string name="mobile_player_audio_only">Yalnızca ses</string>
-    <string name="mobile_player_open_meetune">MeeTune’da aç</string>
+    <string name="mobile_player_open_meetune">MeuTune’da aç</string>
     <string name="mobile_player_audio_off">Videoyu aç</string>
     <string name="mobile_player_play">Oynat</string>
     <string name="mobile_player_pause">Duraklat</string>
@@ -436,7 +436,7 @@
     <string name="mobile_accounts_sign_in_again">Hesabınızı her yerde kullanmak için yeniden giriş yapın</string>
     <string name="mobile_accounts_sign_in_first">Önce %1$s hesabına giriş yapın</string>
     <string name="mobile_accounts_sign_in_again_title">Yeniden giriş yap</string>
-    <string name="mobile_accounts_sign_in_again_why">MeuTube’da artık iki ayrı giriş yerine tek giriş var. Bir kez daha giriş yapınca yorumlar, canlı sohbet ve MeeTune da hesabınızı kullanır.</string>
+    <string name="mobile_accounts_sign_in_again_why">MeuTube’da artık iki ayrı giriş yerine tek giriş var. Bir kez daha giriş yapınca yorumlar, canlı sohbet ve MeuTune da hesabınızı kullanır.</string>
     <string name="mobile_accounts_sign_in_again_button">Giriş yap</string>
     <string name="mobile_accounts_close_in">Kapat (%1$d)</string>
     <string name="mobile_accounts_sign_out_title">Çıkış yapılsın mı?</string>
@@ -554,7 +554,7 @@
     <string name="mobile_cast_direct_no_wifi">Doğrudan yayın için telefon ve TV aynı Wi-Fi ağına bağlı olmalı</string>
     <string name="mobile_cast_link_code">TV koduyla bağla</string>
     <string name="mobile_cast_car">Araba</string>
-    <string name="mobile_cast_car_subtitle">MeeTune arabada çalmaya devam eder</string>
+    <string name="mobile_cast_car_subtitle">MeuTune arabada çalmaya devam eder</string>
     <string name="mobile_cast_car_playing">Arabada çalıyor</string>
     <string name="mobile_cast_link_code_subtitle">YouTube ve MeuTube TV / SmartTube TV ile çalışır</string>
     <string name="mobile_cast_code_hint">12 haneli kod</string>
@@ -837,7 +837,7 @@
     <string name="mobile_about_credit_tr">Türkçe çeviri (#569)</string>
     <string name="mobile_about_credit_zh_cn">Basitleştirilmiş Çince çevirisi (#594)</string>
     <string name="mobile_about_credit_lyrics">Ekrana sığacak şekilde kaydırılan şarkı sözleri, indirme menüsü düzeltmesi (#584, #560)</string>
-    <string name="mobile_about_credit_history">Son oturumu geri yükleme ile geçmişten kaldırma, MeeTune beğenileri, medya bildirimi ve Shorts bağlantısı düzeltmeleri (#693, #691, #690, #688, #716)</string>
+    <string name="mobile_about_credit_history">Son oturumu geri yükleme ile geçmişten kaldırma, MeuTune beğenileri, medya bildirimi ve Shorts bağlantısı düzeltmeleri (#693, #691, #690, #688, #716)</string>
     <string name="mobile_about_credit_vi">Vietnamca çeviri ve sürüm notları (#315)</string>
     <string name="mobile_about_credit_signin">YouTube’un erişime izin vermediği bölgelerde web hesabı giriş düzeltmesi (#422)</string>
     <string name="mobile_about_credit_storage">Depolama alanı veya belleği az olan telefonlarda daha küçük önbellekler (#434)</string>

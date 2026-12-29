@@ -1,8 +1,8 @@
 <div align="center">
 
-# MeeTube Changelog
+# MeuTube Changelog
 
-Every MeeTube release, newest first.<br>
+Every MeuTube release, newest first.<br>
 ✨ New &nbsp;·&nbsp; 🛠️ Changed &nbsp;·&nbsp; 🐛 Fixed
 
 </div>
@@ -28,7 +28,7 @@ Every MeeTube release, newest first.<br>
 | [**3.5.8** Amber](#358-amber) | 2026-11-21 | Karaoke |
 | [**3.5.5** Hyper](#355-hyper) | 2026-11-17 | Automix |
 | [**3.5.2** Slash](#352-slash) | 2026-11-17 | Spatial |
-| [**3.5.0** Drago](#350-drago) | 2026-11-16 | MeeTune |
+| [**3.5.0** Drago](#350-drago) | 2026-11-16 | MeuTune |
 | [**3.4.2** Severus](#342-severus) | 2026-11-15 | Stable |
 | [**3.4.0** Bleach](#340-bleach) | 2026-11-12 | YouTube mode |
 | [**3.3.7** Melmo](#337-melmo) | 2026-11-12 | Connected |
@@ -39,13 +39,13 @@ Every MeeTube release, newest first.<br>
 | [**3.2.5** Plazma](#325-plazma) | 2026-11-01 | Smoother |
 | [**3.2.3** Mirage](#323-mirage) | 2026-10-31 | Pick your spinner and icon, Shorts autoscroll, a mini player that rides the bottom bar |
 | [**3.2.1** Sublime](#321-sublime) | 2026-10-28 | Shorts open instantly, a SponsorBlock skip pill, transcripts for songs without lyrics |
-| [**3.2.0** Rebirth](#320-rebirth) | 2026-10-28 | MeTube is now MeeTube, downloads up to 4K, GlowFlow everywhere |
+| [**3.2.0** Rebirth](#320-rebirth) | 2026-10-28 | MeTube is now MeuTube, downloads up to 4K, GlowFlow everywhere |
 | [**3.1.8** Lora](#318-lora) | 2026-10-27 | Live rings, a playful Customization page, zoom anywhere |
 | [**3.1.7** Clozone](#317-clozone) | 2026-10-26 | Your bars your way, live chat beside the video, share from the second |
 | [**3.1.5** Orizon](#315-orizon) | 2026-10-25 | A new You page, More videos in fullscreen, HDR video |
-| [**3.1.1** Spectre](#311-spectre) | 2026-10-22 | MeeTube on Android TV, Shorts quality, tablet fixes |
+| [**3.1.1** Spectre](#311-spectre) | 2026-10-22 | MeuTube on Android TV, Shorts quality, tablet fixes |
 | [**3.1.0** DoomsSlay](#310-doomsslay) | 2026-10-22 | Actions in fullscreen, a video box that fits, quicker Shorts |
-| [**3.0.5**](#305) | 2026-10-21 | MeeTube in Traditional Chinese, Shorts on channels, search chips |
+| [**3.0.5**](#305) | 2026-10-21 | MeuTube in Traditional Chinese, Shorts on channels, search chips |
 | [**3.0.1**](#301) | 2026-10-19 | YouTube's search filters, Shorts in search, a real channel page |
 | [**3.0.0**](#300) | 2026-10-19 | Your own bottom bar, three app icons, a truthful quality label |
 | [**2.9.9**](#299) | 2026-10-18 | Shorts in picture-in-picture, channel pictures, a new icon |
@@ -79,22 +79,22 @@ Merry Christmas! 🎄 This one is for watching and listening with the people you
 - **Party chat:** talk while you watch, with reactions, mentions and an unread count. Messages are deleted when the party ends.
 - **Friends pick what's next:** Add to party is in every video's and song's menu. If the host drops out, a friend takes over and the party goes on.
 - **Setup for new users:** the first start checks your phone and picks effects that suit it, then you choose the look, how you watch and your music player. Settings > General > Run setup again opens it any time.
-- **Your music player, your way:** in the setup, pick how much the MeeTune player shows (Minimal, Essentials or Everything) and its style.
+- **Your music player, your way:** in the setup, pick how much the MeuTune player shows (Minimal, Essentials or Everything) and its style.
 - **Lyrics your way:** pick who the lyrics come from, translate them or romanize them.
-- **Better sounding downloads:** MeeTune songs download in Opus, the same sound as streaming. Premium accounts still get AAC at 256 kbps.
+- **Better sounding downloads:** MeuTune songs download in Opus, the same sound as streaming. Premium accounts still get AAC at 256 kbps.
 - **Smoother on slower phones:** new switches for Frosted blur and Disable transparency, and Battery saving mode is now called Lite mode (#740).
 - **Video renderer:** pick Automatic, TextureView or SurfaceView in Settings > Player > Video quality (#740).
-- **Open YouTube links in MeeTube:** Settings > General shows if links open here and takes you to the Android page to turn them on.
+- **Open YouTube links in MeuTube:** Settings > General shows if links open here and takes you to the Android page to turn them on.
 - **Keep search glow on:** the glow around Search stays until your results are in. It's off by default (#611).
-- Swipe down from anywhere on the MeeTune player to minimize it. It's off by default.
-- Choose which buttons show under a video, space the chips equally, and blur the top of the MeeTune lock screen.
+- Swipe down from anywhere on the MeuTune player to minimize it. It's off by default.
+- Choose which buttons show under a video, space the chips equally, and blur the top of the MeuTune lock screen.
 
 ### Changed
 
 - Picking another channel in Subscriptions changes only the videos, the page doesn't reload (#736).
 - Every phone can pick the Liquid nav bar, with a warning on slower ones.
 - Importing a backup asks first, and a broken or wrong file no longer wipes the old backup.
-- The missing Russian translations are in (#740), and people in Russia can support MeeTube on Boosty.
+- The missing Russian translations are in (#740), and people in Russia can support MeuTube on Boosty.
 
 ### Fixed
 
@@ -105,9 +105,9 @@ Merry Christmas! 🎄 This one is for watching and listening with the people you
 - Tapping Playlists or Channels in Settings no longer freezes the app.
 - A song download no longer fails when YouTube stops offering the track it started with.
 - The song page no longer gets squeezed into the floating window.
-- A tap on MeeTune's lyrics leaves full screen again.
-- With Best part off, a wide cover in the MeeTune player sits in the middle, not low over the song's name.
-- With the lyrics line off, the MeeTune player no longer shows the offer to play games.
+- A tap on MeuTune's lyrics leaves full screen again.
+- With Best part off, a wide cover in the MeuTune player sits in the middle, not low over the song's name.
+- With the lyrics line off, the MeuTune player no longer shows the offer to play games.
 
 ### 🧪 Beta builds
 
@@ -115,7 +115,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you to everyone using MeeTube, and to my Community members for every bug report and idea. Special thanks to @ShivamXD6, who sent the swipe down from anywhere on the MeeTune player, and to github reporters @Walidba00, @aq0u0ba, @keithkeithnpo-hub and @nicollasrychard. I'd love your help to keep MeeTube going: send a fix or a translation, share it with a friend, [buy me a coffee](https://buymeacoffee.com/yashwynth), or use [Boosty](https://boosty.to/yashwynth/) if you're in Russia. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you to everyone using MeuTube, and to my Community members for every bug report and idea. Special thanks to @ShivamXD6, who sent the swipe down from anywhere on the MeuTune player, and to github reporters @Walidba00, @aq0u0ba, @keithkeithnpo-hub and @nicollasrychard. I'd love your help to keep MeuTube going: send a fix or a translation, share it with a friend, [buy me a coffee](https://buymeacoffee.com/yashwynth), or use [Boosty](https://boosty.to/yashwynth/) if you're in Russia. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 
 ## 3.8.5 Bacardi
@@ -126,37 +126,37 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 ### ✨ Highlights
 
 - **Incognito for the whole app:** turn it on in Accounts or in Settings > History and privacy, and what you watch, play and search isn't saved, on this phone or on your account, until you turn it off.
-- **Lock screen music:** MeeTune has its own lock screen for the playing song, with a clock, lyrics, wallpapers, your buttons and its own passcode. Open it from the player menu, hold it to change the look, and swipe up to unlock.
-- **Your music offline:** MeeTune's Library works with no internet, and Downloads are sorted by album, artist and playlist. Song files now carry their artist, album, track number, label and year, and you can select several playlists, albums or songs at once (#711, #719).
+- **Lock screen music:** MeuTune has its own lock screen for the playing song, with a clock, lyrics, wallpapers, your buttons and its own passcode. Open it from the player menu, hold it to change the look, and swipe up to unlock.
+- **Your music offline:** MeuTune's Library works with no internet, and Downloads are sorted by album, artist and playlist. Song files now carry their artist, album, track number, label and year, and you can select several playlists, albums or songs at once (#711, #719).
 - **Liquid nav bar:** a new bar style in real liquid glass, for powerful phones.
 - **Restore last session:** a switch in Settings > General brings back what you had open when you start the app again. It's off by default.
 - **Pull down your way:** pick what pulling the video down does: upright full screen, full screen or minimize.
 - **Posts on Subscriptions:** your channels' community posts can show between the videos. It's off by default (#662).
-- **Like from the notification:** the MeeTune media notification has Like and play mode buttons, in step with the player.
-- Tap the artist's name in the MeeTune player to open the artist (#709).
-- Delete several MeeTune downloads at once. Songs whose files are gone drop off the list (#718).
+- **Like from the notification:** the MeuTune media notification has Like and play mode buttons, in step with the player.
+- Tap the artist's name in the MeuTune player to open the artist (#709).
+- Delete several MeuTune downloads at once. Songs whose files are gone drop off the list (#718).
 - New switches for YouTube's Shorts icon (#645), the channel row on top of Subscriptions (#708) and counting numbers.
-- A glow on the tail of MeeTune's seek bar, off by default.
+- A glow on the tail of MeuTune's seek bar, off by default.
 - Arabic and Polish are fully translated, and Arabic reads right to left (#702).
-- MeeTube Desktop is on the About page, for Windows, Linux and Mac.
+- MeuTube Desktop is on the About page, for Windows, Linux and Mac.
 
 ### Changed
 
 - Shorts open from their card and close back into it with a smooth animation.
-- Swiping between songs in MeeTune is smoother, and the covers are bigger.
+- Swiping between songs in MeuTune is smoother, and the covers are bigger.
 - The glass bars look smoother, with less grain.
 - The playlist header is smaller, and Play all glides up beside the name as you scroll.
-- The app icon takes you back to MeeTune and its song if that's where you were (#724).
+- The app icon takes you back to MeuTune and its song if that's where you were (#724).
 - Home and Subscriptions load new videos when you come back after a while.
 - Removing a video from History only hides it there, not on Home too.
-- A new MeeTune add-on starts switched off, and add-on songs that are only a short preview or another recording are passed over.
+- A new MeuTune add-on starts switched off, and add-on songs that are only a short preview or another recording are passed over.
 
 ### Fixed
 
 - Long playlists load every video, not only the first 100 (#695).
 - Play next inside a playlist keeps the playlist's order, and Shuffle stays shuffled (#639).
 - HDR is recognised on more videos.
-- Long MeeTune playlists no longer fill the memory, which could close a video while it played (#699).
+- Long MeuTune playlists no longer fill the memory, which could close a video while it played (#699).
 - Hiding Subscriptions or History from the Library no longer removes its tab (#706).
 - The page under the video no longer stays black after full screen.
 - A song opened from a link shows its title, artist and cover, and the mini player no longer flashes while it opens.
@@ -164,8 +164,8 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - The Shorts tab shows your own picks again, not only the channels you subscribe to.
 - Shorts and videos no longer start with a high pitched sound.
 - A skipped song no longer opens at the last song's position.
-- The media notification shows the new song right after a skip, and the heart on MeeTune's mini player follows your like.
-- MeeTune's seek bar and lyrics keep moving while the song menu is open.
+- The media notification shows the new song right after a skip, and the heart on MeuTune's mini player follows your like.
+- MeuTune's seek bar and lyrics keep moving while the song menu is open.
 - A Shorts link from another app shows the tab bar, and Back opens Home.
 - Live streams that have ended play their preview on the cards too.
 - Shorts have the right spacing from the start on Android 10 and older.
@@ -176,7 +176,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you to everyone using MeeTube, and to my Community members for every bug report and idea. Special thanks to @ShivamXD6, who sent Restore last session, the pull down gesture, the Like and play mode buttons in the notification, and fixes for the black page after full screen, History, Shorts links and MeeTune's heart. Thanks also to @ErrorxCode for sending the playlist and HDR fixes, and to github reporters @niktotch, @Walidba00, @Jashaswee1949, @imonhemayet-design, @MoRDekai1364, @amitrainaOP, @nicollasrychard and @sauravdahalbro-ui for reporting. I'd love your help to keep MeeTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you to everyone using MeuTube, and to my Community members for every bug report and idea. Special thanks to @ShivamXD6, who sent Restore last session, the pull down gesture, the Like and play mode buttons in the notification, and fixes for the black page after full screen, History, Shorts links and MeuTune's heart. Thanks also to @ErrorxCode for sending the playlist and HDR fixes, and to github reporters @niktotch, @Walidba00, @Jashaswee1949, @imonhemayet-design, @MoRDekai1364, @amitrainaOP, @nicollasrychard and @sauravdahalbro-ui for reporting. I'd love your help to keep MeuTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 
 ## 3.8.4 SweetFix
@@ -213,7 +213,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you to everyone using MeeTube, and to my Community members for every bug report and idea. This release thanks @ErrorxCode for sending a fix, and github reporters @pankaj9654, @Sanyam-Singh-SSS and @bin243123-hue for reporting. I'd love your help to keep MeeTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you to everyone using MeuTube, and to my Community members for every bug report and idea. This release thanks @ErrorxCode for sending a fix, and github reporters @pankaj9654, @Sanyam-Singh-SSS and @bin243123-hue for reporting. I'd love your help to keep MeuTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 
 ## 3.8.3 Bytes
@@ -223,10 +223,10 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 
 ### ✨ Highlights
 
-- **Hum to search:** hum, whistle or sing a tune from the search bar and MeeTube finds the song, in MeeTube and MeeTune. An equalizer moves while it listens, and Try again is there when nothing matched (#637).
-- **MeeTune add-ons:** add music add-ons by link, the ones made for BitChord work. They can bring songs, lyrics, song info, album and artist pages, Dolby Atmos and their own settings, and their songs can be downloaded to your Music folder.
-- **A new MeeTune player:** a Minimal player style and a Player appearance page, with the cover as Immersive, Card, Vinyl or Vinyl Legacy in every style. The equalizer bars move with the real music.
-- **Volume boost, your call:** a Volume boost switch in Settings > Audio, and a quick switch in the player menu, the Shorts menu and MeeTune's song menu. It's off by default, so videos play as recorded and the lowest volume steps stay quiet (#653).
+- **Hum to search:** hum, whistle or sing a tune from the search bar and MeuTube finds the song, in MeuTube and MeuTune. An equalizer moves while it listens, and Try again is there when nothing matched (#637).
+- **MeuTune add-ons:** add music add-ons by link, the ones made for BitChord work. They can bring songs, lyrics, song info, album and artist pages, Dolby Atmos and their own settings, and their songs can be downloaded to your Music folder.
+- **A new MeuTune player:** a Minimal player style and a Player appearance page, with the cover as Immersive, Card, Vinyl or Vinyl Legacy in every style. The equalizer bars move with the real music.
+- **Volume boost, your call:** a Volume boost switch in Settings > Audio, and a quick switch in the player menu, the Shorts menu and MeuTune's song menu. It's off by default, so videos play as recorded and the lowest volume steps stay quiet (#653).
 - **MP3 downloads:** audio downloads can be saved as MP3 at 128, 192 or 320 kbps in Settings > Downloads (#665).
 - **Edge to edge Shorts:** a new option lets a Short fill the whole screen, behind the status bar too (#672).
 - **Dim when paused:** after the minutes you pick, a paused video dims the screen. A touch or any key brings it back (#641).
@@ -237,7 +237,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - On and off rows in the player menus are small switches now, and flip without closing the menu.
 - Video details shows the exact view count, not just 738K.
 - DeArrow titles and thumbnails show in Up next too.
-- The app is fully in Turkish, MeeTune included.
+- The app is fully in Turkish, MeuTune included.
 
 ### Changed
 
@@ -249,8 +249,8 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - A quality you pick by hand stays when the same video reloads or the player restarts.
 - Card is the default mini player again. Pill is still in Settings.
 - The small menus are black on AMOLED instead of grey.
-- Snow settles on top of the MeeTube and MeeTune pills when the snow effect is on.
-- MeeTune covers are no longer cropped, and Glacier's cover sits in the center.
+- Snow settles on top of the MeuTube and MeuTune pills when the snow effect is on.
+- MeuTune covers are no longer cropped, and Glacier's cover sits in the center.
 - Karaoke keeps the parts it already did, so going back in a song doesn't process them again.
 
 ### Fixed
@@ -279,7 +279,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - A settings page no longer freezes on screen after a very quick back swipe.
 - A GIF seekbar thumb stops moving when you pause.
 - In Focus the sung line no longer sits on top of the cover.
-- MeeTune's first song no longer lags when it starts, and refreshing Home again and again no longer crashes the app.
+- MeuTune's first song no longer lags when it starts, and refreshing Home again and again no longer crashes the app.
 - Fixes for downloads, Android Auto covers, casting, Discord, sign in, Shorts and lyrics, sent in by @zakmijo2-dotcom (#651).
 
 ### 🧪 Beta builds
@@ -288,7 +288,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you to everyone using MeeTube, and to my Community members for every bug report and idea. This release thanks @zakmijo2-dotcom for sending fixes, and github reporters @bahaeddinelayate-dot, @hassansaruf0-droid, @contaspitwo13-tech, @Sanyam-Singh-SSS, @Venko1970, @MoRDekai1364, @Walidba00, @wkharposh1966, @mujeebchathamangalam-byte, @aq0u0ba and @ntquartex for reporting. I'd love your help to keep MeeTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you to everyone using MeuTube, and to my Community members for every bug report and idea. This release thanks @zakmijo2-dotcom for sending fixes, and github reporters @bahaeddinelayate-dot, @hassansaruf0-droid, @contaspitwo13-tech, @Sanyam-Singh-SSS, @Venko1970, @MoRDekai1364, @Walidba00, @wkharposh1966, @mujeebchathamangalam-byte, @aq0u0ba and @ntquartex for reporting. I'd love your help to keep MeuTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 
 ## 3.8.2 Boop
@@ -301,7 +301,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - **Louder by default:** 100% now plays as loud as 150% did. Already at your phone's max volume? Keep swiping up to boost it (#629, #628).
 - **Voice translation:** the new Y button in the player turns a video's voice into Russian, English or Kazakh and plays it in sync, with its own volume. The voices are by Yandex, so the video's address and sound go to them. It's off until you turn it on in Player buttons.
 - **Subscribe without an account:** channel pages have a Subscribe button when you're signed out. Signed in, you can keep some subscriptions only on this phone, under On phone in Subscriptions.
-- **Swipe back with a preview:** swiping back shows the page you're going back to, in settings, channels, search, notifications and MeeTune.
+- **Swipe back with a preview:** swiping back shows the page you're going back to, in settings, channels, search, notifications and MeuTune.
 - **Smoother Shorts:** swipes follow your finger from the first move and finish at its speed, and fast swiping keeps up (#612, #556).
 - **Play unfinished downloads:** watch the part that's already downloaded. Downloads also keep their progress after the app is closed (#619, #622).
 - **Cover art on audio downloads:** songs and audio carry their cover, title and artist, so other music apps show them (#556).
@@ -345,7 +345,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - Voice search works on phones without Google, as long as a voice typing app is installed (#558).
 - HDR turns on when the TV comes on after the app started (#618).
 - Seeking with a TV remote starts from where the video is now (#561).
-- MeeTune's player fits a short screen held sideways (#610).
+- MeuTune's player fits a short screen held sideways (#610).
 - Dragging the progress on a preview card no longer opens the video.
 - The cover glow works for downloads offline.
 
@@ -355,7 +355,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you to everyone using MeeTube, and to my Community members for every bug report and idea. This release thanks github reporters @kylinzang, @W4RRIORx07, @keyvearay, @mazid5126, @Venko1970, @MoRDekai1364, @FNFGAMESTER, @mixeyosip-cmyk, @SachinDezinr, @HuyNeCon, @Walidba00, @mkhossainx, @yaznhkh12-cloud, @harshXigll, @aq0u0ba, @hkeieidjusu-lang, @whitesic3-maker, @META457, @finniga21, @m0in01, @Kumarkd2x and @y4hya3 for reporting. I'd love your help to keep MeeTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you to everyone using MeuTube, and to my Community members for every bug report and idea. This release thanks github reporters @kylinzang, @W4RRIORx07, @keyvearay, @mazid5126, @Venko1970, @MoRDekai1364, @FNFGAMESTER, @mixeyosip-cmyk, @SachinDezinr, @HuyNeCon, @Walidba00, @mkhossainx, @yaznhkh12-cloud, @harshXigll, @aq0u0ba, @hkeieidjusu-lang, @whitesic3-maker, @META457, @finniga21, @m0in01, @Kumarkd2x and @y4hya3 for reporting. I'd love your help to keep MeuTube going: send a fix or a translation, share it with a friend, or [buy me a coffee](https://buymeacoffee.com/yashwynth). Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 
 ## 3.8.0 Mirror
@@ -365,7 +365,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 
 ### ✨ Highlights
 
-- **Pill mini player:** a new mini player, now the default. It looks like MeeTune's, folds in between the nav bubbles when you scroll and closes with a sideways drag. The old one is called Card (#543).
+- **Pill mini player:** a new mini player, now the default. It looks like MeuTune's, folds in between the nav bubbles when you scroll and closes with a sideways drag. The old one is called Card (#543).
 - **YouTube web Home:** signed in, Home shows YouTube's web suggestions and its chips, without all the Mixes. Settings > Feeds > YouTube web Home switches back to the TV app's suggestions.
 - **Battery Saver:** Settings > Battery Saver shows time watched and battery used today and over the last 7 days, and how much an hour of watching takes. The settings that use the most battery each get a Turn off, and Turn all off does them all.
 - **New videos on Subscriptions:** channels with new videos get a ring and a number on the Subscriptions tab. The ring follows your accent, or pick a Google rainbow (#582).
@@ -374,9 +374,9 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - **Captions your way:** pin captions to one language, and turn them off for Shorts (#596, #572).
 - **Live chat like YouTube's:** Super Chats, gifts, members and the pinned message in colour, a filter for top or all messages, and tap a name to copy it (#576).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
-- MeeTune can keep its own account. Picking one in MeeTune's menu switches only MeeTune.
+- MeuTune can keep its own account. Picking one in MeuTune's menu switches only MeuTune.
 - Lyrics in Tamil, Hindi, Korean and other scripts can show the same words in English letters under each line (#587).
 - The lyrics line can be hidden (#590).
 - Lyrics wrap to the screen at big text sizes, and Lastwave lines stay in order (#549).
@@ -407,7 +407,7 @@ Thank you to everyone using MeeTube, and to my Community members for every bug r
 - Dragging along the nav bar takes the lit tab's border with your finger, also with the tab animation or Liquid glass off (#539).
 - New video alerts sit at the top of notifications in any language (#552).
 - Simplified Chinese is complete, and Turkish uses the formal form again.
-- About has a new MeeTube TV picture and new names on Contributors.
+- About has a new MeuTube TV picture and new names on Contributors.
 
 ### Fixed
 
@@ -428,7 +428,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you first to my Community members for bugs and feature suggestions and all for using MeeTube and for every report and idea, they keep this going. This release thanks @ErrorxCode for the lyrics and download fixes, @a120065232 for Simplified Chinese and @thesmt for Turkish, and github reporters @whitesic3-maker, @Walidba00, @SachinDezinr, @Venko1970, @MoRDekai1364, @Miladamir, @khamazmi, @museoficci-Md, @tonvohoangquan09-pixel, @nori7707, @glitchbpn16-sys, @ngvannin225-crypto, @abdoli73, @aaalthaff, @indonesiaservice137-gif, @aq0u0ba and @nouse8192-tech for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you first to my Community members for bugs and feature suggestions and all for using MeuTube and for every report and idea, they keep this going. This release thanks @ErrorxCode for the lyrics and download fixes, @a120065232 for Simplified Chinese and @thesmt for Turkish, and github reporters @whitesic3-maker, @Walidba00, @SachinDezinr, @Venko1970, @MoRDekai1364, @Miladamir, @khamazmi, @museoficci-Md, @tonvohoangquan09-pixel, @nori7707, @glitchbpn16-sys, @ngvannin225-crypto, @abdoli73, @aaalthaff, @indonesiaservice137-gif, @aq0u0ba and @nouse8192-tech for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 ## 3.7.8 HotCake
 
@@ -442,17 +442,17 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - **Mini player look:** Settings > Customization > Player has a preview with sliders for corners and size, a shadow switch and a reset, so the mini player can have square corners (#528).
 - **Spatial sound for videos:** videos get spatial sound too, Wide by default. Change it in Settings > Player > Audio.
 - **Shorts PiP without background play:** Picture-in-picture and Background play are set for videos and Shorts separately, and locking the screen pauses the small window when background play is off (#499).
-- **Bar that folds:** the bar can fold into Home, Search or both while you scroll, on every page that has it and in MeeTune too. Pick it in Settings under When the bar hides (#511).
+- **Bar that folds:** the bar can fold into Home, Search or both while you scroll, on every page that has it and in MeuTune too. Pick it in Settings under When the bar hides (#511).
 - **Glow in your colour:** Ambient mode's glow can stay in your accent colour, take the cover's colours or any colour you pick (#516).
 - **Channel icons in notifications:** new video notifications and the notifications page show the channel's icon (#531).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
-- MeeTune's Home opens much faster and stays the same when you switch back and forth.
-- Songs can start from the beginning instead of where you left them, in MeeTune settings > Playback (#497).
+- MeuTune's Home opens much faster and stays the same when you switch back and forth.
+- Songs can start from the beginning instead of where you left them, in MeuTune settings > Playback (#497).
 - Shuffle shuffles the album or playlist you're playing, and tapping a song on a page plays that page from there (#518).
-- MeeTune works in countries without YouTube Music, and signed out it keeps one visitor id.
-- Offline MeeTune works again: Play on Downloads plays, Library opens at once and autoplay goes round your downloads (#526).
+- MeuTune works in countries without YouTube Music, and signed out it keeps one visitor id.
+- Offline MeuTune works again: Play on Downloads plays, Library opens at once and autoplay goes round your downloads (#526).
 - A collab song gets its own lyrics, not a solo song's with the same name (#506).
 - The mini player no longer cuts off the play button (#516).
 - The account menu stops jumping on Search, and the sort and page menus open smoothly.
@@ -461,7 +461,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 ### New
 
 - Downloads have a Delete all in a download's menu.
-- Tapping the Home circle opens Home, in MeeTune too (#511).
+- Tapping the Home circle opens Home, in MeuTune too (#511).
 
 ### Changed
 
@@ -489,7 +489,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you first to my Community members for bugs and feature suggestions and all for using MeeTube and for every report and idea, they keep this going. This release thanks github reporters @riosukisan, @ayoubtamelghaghit-cpu, @ra-rear, @dhanunjay333i-cyber, @Miladamir, @hiadrian677-a11y, @maddcutecollapsez-bit, @Walidba00, @yashmakhija230, @SachinDezinr, @sauravdahalbro-ui, @ngvannin2205-sys and @48-dll for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
+Thank you first to my Community members for bugs and feature suggestions and all for using MeuTube and for every report and idea, they keep this going. This release thanks github reporters @riosukisan, @ayoubtamelghaghit-cpu, @ra-rear, @dhanunjay333i-cyber, @Miladamir, @hiadrian677-a11y, @maddcutecollapsez-bit, @Walidba00, @yashmakhija230, @SachinDezinr, @sauravdahalbro-ui, @ngvannin2205-sys and @48-dll for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecom](https://t.me/meetubecom).
 
 ## 3.7.5 Saffron
 
@@ -498,22 +498,22 @@ Thank you first to my Community members for bugs and feature suggestions and all
 
 ### ✨ Highlights
 
-- **Offline mode by itself:** when Wi-Fi and data go off, a red Offline label grows in the logo pill, Home shows your saved videos with Shorts in their own row, the Shorts tab plays your downloaded Shorts and MeeTune Home shows your downloaded songs. It switches back when you're online again (#301).
-- **Smart Offline:** in Settings > Downloads, off by default. It keeps a batch of videos and Shorts from Home, Shorts, Subscriptions or playlists you pick downloaded on Wi-Fi, with a batch size, quality cap and storage limit. MeeTune has its own that keeps Liked music and the playlists and albums you pick (#301).
+- **Offline mode by itself:** when Wi-Fi and data go off, a red Offline label grows in the logo pill, Home shows your saved videos with Shorts in their own row, the Shorts tab plays your downloaded Shorts and MeuTune Home shows your downloaded songs. It switches back when you're online again (#301).
+- **Smart Offline:** in Settings > Downloads, off by default. It keeps a batch of videos and Shorts from Home, Shorts, Subscriptions or playlists you pick downloaded on Wi-Fi, with a batch size, quality cap and storage limit. MeuTune has its own that keeps Liked music and the playlists and albums you pick (#301).
 - **SponsorBlock offline:** downloads save their SponsorBlock times, so skips and the seek bar colors still work in airplane mode (#366).
 - **Your YouTube Recap:** in December the You page has a Recap 2026 pill beside your name that grows into a full screen story of your year with a Share button on every card. Drop the pill on the little dustbin or throw it off a side to hide it for the year, tap your name 3 times to bring it back (#487).
-- **Background effect:** Customize > Effects can drift snow, sakura or stars behind your feeds, the You page and search results, in MeeTube and MeeTune, with a live preview and an Only on Home switch (#471).
+- **Background effect:** Customize > Effects can drift snow, sakura or stars behind your feeds, the You page and search results, in MeuTube and MeuTune, with a live preview and an Only on Home switch (#471).
 - **Sharp seek preview:** dragging the seek bar shows the real video frame instead of the blurry storyboard, at the quality you pick, 720p by default (#491).
-- **Edit your comments and one step sign-in:** Edit sits next to Delete in a comment's ⋮ menu (#483), and Continue with Google signs you in for everything at once, with one account list across MeeTube, MeeTune, live chat and comments.
+- **Edit your comments and one step sign-in:** Edit sits next to Delete in a comment's ⋮ menu (#483), and Continue with Google signs you in for everything at once, with one account list across MeuTube, MeuTune, live chat and comments.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Tap a lyrics line and the song jumps there, and a song paused by another app plays on once that app goes quiet.
 - The big cover follows your finger when you swipe it and changes songs much more reliably.
 - Glacier styles show the cover as a rounded card with a glow, and lyrics get a font choice and Fade, Grow, Glow and Focus animations (#441).
 - After a downloaded song, only your downloaded songs play next (#484).
 - Shuffle on a playlist or album plays the whole list in a random order.
-- Songs saved as audio in MeeTube show up in MeeTune's Downloads, and a deleted download can be downloaded again (#468).
+- Songs saved as audio in MeuTube show up in MeuTune's Downloads, and a deleted download can be downloaded again (#468).
 - The ⋮ menu scrolls smoothly (#488).
 
 ### New
@@ -528,7 +528,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Music videos switch hides music videos on Home and in search (#482).
 - Corners sliders in Customization set how round video cards and Shorts are (#477).
 - Codec and bitrate switch shows each quality's codec and bitrate (#455).
-- Advanced settings can turn off MeeTune or Shorts entirely.
+- Advanced settings can turn off MeuTune or Shorts entirely.
 - Pull the logo on Home and it stretches like rubber, and a Bar stretch switch does the same for the tab bar (#489).
 - Up next cards show the channel's picture beside the title.
 - Shorts get their own Ambient switch (#446).
@@ -542,10 +542,10 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Tabs, Home, Shorts and Up next scroll and switch smoother.
 - Search results no longer blink and old results blur out when you change the pills.
 - The Search settings bar folds into a round search button as you scroll (#476).
-- Backup and restore can hold MeeTube's settings, MeeTune's settings and playlists, or both (#475).
+- Backup and restore can hold MeuTube's settings, MeuTune's settings and playlists, or both (#475).
 - The OG app icons have more room around the logo (#478).
 - The Sign in again card is frosted like the other cards.
-- The You page has a Support MeeTube pill in your accent colour.
+- The You page has a Support MeuTube pill in your accent colour.
 
 ### Fixed
 
@@ -554,14 +554,14 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Fullscreen in a floating window turns sideways instead of leaving black bars (#357).
 - The picture stops jumping after a quality switch on MediaTek phones (#431).
 - No more loud pop in earphones at the start of a video on Xiaomi phones (#485).
-- MeeTube no longer closes by itself when the phone is low on memory (#461).
+- MeuTube no longer closes by itself when the phone is low on memory (#461).
 - Blurry channel avatars load, including Arabic names (#480).
 - Closing a short fades out smoothly (#440), and Shorts look right without a tab bar (#447).
 - Themed icon shows the logo properly (#448), two subtitle lines can show at once (#445), and crossfade no longer jumps at 200% volume (#444).
 - Home cards load sharper thumbnails and Instant glow updates every 0.1 s (#452).
 - No more black dip or flashing cards when Home opens after a cold start.
 - Going back to Home from Search keeps the feed where it was.
-- The arrow next to the MeeTube pill brings Home's chips back again.
+- The arrow next to the MeuTube pill brings Home's chips back again.
 - Settings files can't be left half written and a bad proxy no longer crashes the app.
 - On a TV box the white square on Home is gone (#473).
 
@@ -571,7 +571,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you first to my Community members for bugs and feature suggestions and all for using MeeTube and for every report and idea, they keep this going. This release thanks github reporters @MAKAKAIglitch, @Libmc, @TeChosenOne, @SneednFeed88, @ra-rear, @dhanunjay333i-cyber, @harshXigll, @anes-dz-25, @bBusterScruggs, @Walidba00, @Stil74, @abdullahnaim420, @alemyared92-gif, @anzirofx-design, @riosukisan, @Dooraa121, @W4RRIORx07, @chauhanpavan441-pixel, @Venko1970, @ywsf05, @LorianL98, @ayoubtamelghaghit-cpu, @iraynasty, @dissmeudie-eng, @its-ryuzz and @Rayet63 for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+Thank you first to my Community members for bugs and feature suggestions and all for using MeuTube and for every report and idea, they keep this going. This release thanks github reporters @MAKAKAIglitch, @Libmc, @TeChosenOne, @SneednFeed88, @ra-rear, @dhanunjay333i-cyber, @harshXigll, @anes-dz-25, @bBusterScruggs, @Walidba00, @Stil74, @abdullahnaim420, @alemyared92-gif, @anzirofx-design, @riosukisan, @Dooraa121, @W4RRIORx07, @chauhanpavan441-pixel, @Venko1970, @ywsf05, @LorianL98, @ayoubtamelghaghit-cpu, @iraynasty, @dissmeudie-eng, @its-ryuzz and @Rayet63 for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.7.2 Snow
 
@@ -581,14 +581,14 @@ Thank you first to my Community members for bugs and feature suggestions and all
 ### ✨ Highlights
 
 - **Shorts with the nav bar:** the same bar as Home sits right under the short and stays put while you swipe. New rail icons, a frosted play button when you pause, a light tap on every swipe, and a Navigation bar on Shorts switch in Customize for the old full screen look.
-- **MeeTune Reels:** a swipe feed of songs picked for you in Explore. Like a song, add it to a playlist, flip the card to see the lyrics, or carry on in the full player. It keeps playing when you leave the app (#410, #432).
-- **Open in MeeTune:** music videos get a button at the top of the player that carries on the song in MeeTune from the same spot (#417).
+- **MeuTune Reels:** a swipe feed of songs picked for you in Explore. Like a song, add it to a playlist, flip the card to see the lyrics, or carry on in the full player. It keeps playing when you leave the app (#410, #432).
+- **Open in MeuTune:** music videos get a button at the top of the player that carries on the song in MeuTune from the same spot (#417).
 - **Report a bug or an idea from the app:** Send log opens a form that fills in the GitHub issue for you, with your phone details if you leave them ticked, and shares the log file to attach or send anywhere. Shake the phone a couple of times on any screen to open it.
 - **Word by word lyrics:** lyrics come from Lastwave first, with synced lines for a lot more songs, and the words light up as they're sung. They also show up faster on music videos.
 - **Slowed + reverb:** pick Slowed or Nightcore in the song menu, or set the speed, reverb and bass yourself.
-- **Glacier and Glastic Glacier:** two new MeeTune player styles, picked with a preview in Customization.
+- **Glacier and Glastic Glacier:** two new MeuTune player styles, picked with a preview in Customization.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Swipe the cover left for the next song and right for the previous one, long press it for the song's audio quality and format (#413).
 - The Library is sorted into small tiles on top, then Playlists, Albums, Artists and Podcasts, with line icons, and it shows all your saved items, not just the first page (#411, #424).
@@ -598,9 +598,9 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - The player grows out of the mini player's cover when you open it, and pages pop in as they load.
 - Search puts the song on top when YouTube Music tops it with the music video.
 - Playing a song from a playlist goes on to the next songs in that playlist.
-- The seek bar can use a picture as its thumb, like MeeTube's.
+- The seek bar can use a picture as its thumb, like MeuTube's.
 - The Lyrics available pill goes away after 5 seconds and can be turned off.
-- MeeTune settings in the long press greeting opens the settings page (#412).
+- MeuTune settings in the long press greeting opens the settings page (#412).
 - Home loads faster.
 
 ### New
@@ -626,11 +626,11 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Pop up messages show for about a second and can be turned off (#426).
 - Budget and low end phones open Shorts full screen and get plain tinted top bars, so scrolling stays smooth.
 - The video cache gets smaller when the phone is low on storage, and thumbnails on disk are capped at 100 MB (#434).
-- Polish is complete across the whole app and MeeTune.
+- Polish is complete across the whole app and MeuTune.
 
 ### Fixed
 
-- MeeTube opens on Android 7 again (#419).
+- MeuTube opens on Android 7 again (#419).
 - Swiping the player down with Don't keep activities on no longer flashes a dying mini player (#421).
 - A video no longer starts very loud for a moment (#435).
 - Web sign-in works in regions YouTube refuses, like Myanmar (#399).
@@ -641,7 +641,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - A new post notification opens the post when tapped.
 - Ambient glow stays still when a video is paused.
 - Glass bars no longer redraw the screen nonstop while idle.
-- The status and gesture bars no longer disappear after swiping the MeeTune player down.
+- The status and gesture bars no longer disappear after swiping the MeuTune player down.
 - A preview on Home no longer keeps playing its sound after you switch to the You tab.
 
 ### 🧪 Beta builds
@@ -650,7 +650,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you first to my Community members for bugs and feature suggestions and all for using MeeTube and for every report and idea, they keep this going. This release thanks @itzHamza and @CaLeb-Nguy3n for their fixes, and github reporters @Ishaanj2007, @Evergreenpro, @LorianL98, @aanneion, @trisdo, @sauravdahalbro-ui, @Walidba00, @ra-rear, @Rex000 and @rafipasya for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+Thank you first to my Community members for bugs and feature suggestions and all for using MeuTube and for every report and idea, they keep this going. This release thanks @itzHamza and @CaLeb-Nguy3n for their fixes, and github reporters @Ishaanj2007, @Evergreenpro, @LorianL98, @aanneion, @trisdo, @sauravdahalbro-ui, @Walidba00, @ra-rear, @Rex000 and @rafipasya for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.7.0 Fuego
 
@@ -660,23 +660,23 @@ Thank you first to my Community members for bugs and feature suggestions and all
 ### ✨ Highlights
 
 - **Sheet style:** Customize > Effects can turn comments, description, lyrics, transcript, the video menu and settings, Shorts sheets and dialogs into AMOLED (pure black in dark mode, plain white in light) or Mist, a misty grainy sheet over a softly blurred page. Glass stays the default.
-- **A new nav bar page:** all the bar settings in one place, three bar styles (MeeTube, Glassy glass, Minimal jelly) with their own transparency and blur, the selection lens's size, zoom, refraction and frost, and a Reset nav bar to default row.
+- **A new nav bar page:** all the bar settings in one place, three bar styles (MeuTube, Glassy glass, Minimal jelly) with their own transparency and blur, the selection lens's size, zoom, refraction and frost, and a Reset nav bar to default row.
 - **Your face on the You tab:** the bottom bar shows your account picture with a ring when it's open, and Settings > Tabs can turn it off.
 - **Glow speed:** pick how fast Ambient mode follows the video, Instant, Fast, Normal or Slow. Hold any Ambient switch to change it (#367).
 - **Downloads work offline again:** downloaded videos play, the next one starts right away, and offline the next video or song comes from your downloads instead of waiting on YouTube (#353).
 - **Tap the seekbar to jump** there, with a light vibration as you touch and drag. It can be turned off in Settings.
 - **Frosted glass captions** as a new caption style.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - "Because you played" rows on Home built from your History, and plays are reported to YouTube Music so its Home learns from them (#372).
 - A Comments button in the player's bottom row, and Customize can turn each bottom row button on or off.
 - Songs with only plain lyrics get a "Lyrics available" pill that opens them right there.
 - Playing a downloaded song queues the other downloaded songs, and song downloads keep a big cover so it's sharp offline.
-- Glow speed for songs playing as video, under Beat pulse strength in MeeTune settings.
+- Glow speed for songs playing as video, under Beat pulse strength in MeuTune settings.
 - Open artist or album from the player brings the page up, and the artist page has section chips and a find box.
 - Songs opened from a music.youtube.com link get their canvas (#395).
-- Settings pages get the same top bar as MeeTube Settings.
+- Settings pages get the same top bar as MeuTube Settings.
 
 ### New
 
@@ -691,7 +691,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - The tab glow leaves with the lens when you switch tabs and glides quicker.
 - Settings pages run edge to edge under the gesture bar and vibrate softly when you pull past the ends.
 - The History row on the You tab shows right away and updates in place instead of blinking.
-- Android 11 to 15 draw under the status and nav bars like Android 16, so OG Mode and the MeeTune player lose the black bands (#402).
+- Android 11 to 15 draw under the status and nav bars like Android 16, so OG Mode and the MeuTune player lose the black bands (#402).
 - Autoplay plays the first video shown in Up next.
 
 ### Fixed
@@ -702,7 +702,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Web sign-in waits for a slow YouTube instead of giving up (#399).
 - Buttons hidden in Player buttons stay hidden, Ask kept showing (#400).
 - Hyped's rank numbers no longer stick on Home and Subscriptions cards (#401).
-- The MeeTube pill widget no longer cuts off its buttons on a one row home screen.
+- The MeuTube pill widget no longer cuts off its buttons on a one row home screen.
 
 ### 🧪 Beta builds
 
@@ -710,7 +710,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you first to my Community members for bugs and feature suggestions and all for using MeeTube and for every report and idea, they keep this going. This release thanks for github reporters @Rex000, @AbhishekGanvir, @m0in01, @damhqervwe, @SachinDezinr, @aaalthaff, @MoRDekai1364, @itzHamza, @Hrcosmos and @keyvearay for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+Thank you first to my Community members for bugs and feature suggestions and all for using MeuTube and for every report and idea, they keep this going. This release thanks for github reporters @Rex000, @AbhishekGanvir, @m0in01, @damhqervwe, @SachinDezinr, @aaalthaff, @MoRDekai1364, @itzHamza, @Hrcosmos and @keyvearay for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.6.8 Siuu
 
@@ -724,17 +724,17 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - **Timed comments like YouTube:** each one shows up when the video reaches its moment, newest on top, and seeking back takes them away.
 - **No more missed uploads:** every new video from your subscriptions lands in the notification history, up to 20 at a time get their own notification under one summary, and none get dropped by Android anymore.
 - **Your icon everywhere:** notifications use the app icon you picked, and a new icon background picker puts Black, White, Red or Glass behind the logo.
-- **music.youtube.com links open in MeeTube:** a song plays, a playlist, album or artist opens its page.
+- **music.youtube.com links open in MeuTube:** a song plays, a playlist, album or artist opens its page.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Comments in the player's More menu, sliding up over the song like on a video (#391).
 - Playing a song from a playlist or album queues the rest of it in order (#394).
 - Albums from search can be saved and pinned without signing in (#331).
 - Downloads, Cached songs and Phone music play on into the next song, and Play all keeps its order.
 - Mini player: swipe left for the next song and right for the one before. Next is now a heart to like the song, with a switch to leave only play and pause.
-- Switches in MeeTune settings to hide Comments in the player menu and the Best part pill.
-- Customization rows have preview pictures, and the app name takes up to 15 characters with a font style and an opacity, in MeeTube too.
+- Switches in MeuTune settings to hide Comments in the player menu and the Best part pill.
+- Customization rows have preview pictures, and the app name takes up to 15 characters with a font style and an opacity, in MeuTube too.
 
 ### New
 
@@ -757,7 +757,7 @@ Thank you first to my Community members for bugs and feature suggestions and all
 - Card titles no longer peek through the Home skeleton before the pictures load.
 - Reopening the app while Home floats in PiP brings that Home back instead of a second one.
 - Ask's bullet lists line up, and the fullscreen button hides while Ask is open.
-- Opening a MeeTune page while Home is still loading no longer shows Home's songs under it.
+- Opening a MeuTune page while Home is still loading no longer shows Home's songs under it.
 
 ### 🧪 Beta builds
 
@@ -765,7 +765,7 @@ Want the new stuff before it ships? I post beta builds between releases on Teleg
 
 ### Thanks
 
-Thank you all for using MeeTube and for every report and idea, they keep this going. This release thanks @beldimohamedlamine-ux, @SneednFeed88, @pranay-shah-live, @lynolynx and @xprsaip for reporting. If MeeTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+Thank you all for using MeuTube and for every report and idea, they keep this going. This release thanks @beldimohamedlamine-ux, @SneednFeed88, @pranay-shah-live, @lynolynx and @xprsaip for reporting. If MeuTube makes your day a bit better, you can [buy me a coffee](https://buymeacoffee.com/yashwynth), every bit of support helps me keep the updates coming. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.6.5 Vega
 
@@ -776,12 +776,12 @@ Thank you all for using MeeTube and for every report and idea, they keep this go
 
 - **Gemini AI - Ask anything on videos:** a sparkle button next to Share, in fullscreen and in the Shorts menu. Gemini answers with your own key and cites times you can tap to jump to, the chat stays while the video is open and can be saved with it. A switch in Settings hides the button.
 - **Notifications page:** the bell opens your YouTube inbox with All, Comments and Mentions, a web account picker, and the new-upload alerts you missed kept for a day. The bell is on by default.
-- **Home screen widgets:** two MeeTune widgets with glass controls, plus Quick actions and Now playing widgets, with a transparency slider in Settings > Theme and colours. Hold the app icon for MeeTune, Shorts, Search and Subscriptions (#378).
+- **Home screen widgets:** two MeuTune widgets with glass controls, plus Quick actions and Now playing widgets, with a transparency slider in Settings > Theme and colours. Hold the app icon for MeuTune, Shorts, Search and Subscriptions (#378).
 - **Dual captions:** a second caption line in another language. Set it in Settings > Captions or pick a translated track.
 - **A transcript you can learn from:** tap a word to see its translation, replay a line, and the spoken word lights up. Each line gets a translated line under it in the dual captions language, and copy.
 - **Tablet layout:** comments and live chat open on the right with Up next under the video, and page corners are rounded.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Video songs and a Best part pill. Canvas loops show whole, full screen when they are tall.
 - Beat pulse: the backdrop of cover songs pulses to the beat. Off by default, with Soft, Medium and Strong on the Canvas page.
@@ -791,12 +791,12 @@ Thank you all for using MeeTube and for every report and idea, they keep this go
 - The last song stays paused where you left it, even after a restart.
 - A song tapped in Downloads plays on into the songs after it instead of stopping.
 - Shelves fade out at the screen edge, the top pills sit on the frost and scrolling is smoother.
-- Swiping the player down shows MeeTune behind it instead of fading to black.
+- Swiping the player down shows MeuTune behind it instead of fading to black.
 
 ### New
 
 - A Timed filter in comments next to Top and Newest shows only comments with timestamps.
-- Bass boost preset in the Equalizer, the same curve as MeeTune's (#377).
+- Bass boost preset in the Equalizer, the same curve as MeuTune's (#377).
 - Downloaded videos keep their description, shown on the watch page even offline (#371).
 - Hide email in Settings > Tabs, the You page shows only your name.
 
@@ -817,13 +817,13 @@ Thank you all for using MeeTube and for every report and idea, they keep this go
 - Channel videos no longer go black after minimizing a video, and a channel opened from search no longer comes back with only its header.
 - Swiping the player down on Home no longer lands below the mini card and jumps up.
 - The duration pill on Home no longer blinks when the preview starts.
-- Tapping the MeeTune widget opens MeeTune again, a new Now playing widget no longer stays blank, and a new video no longer plays over the old one's sound.
+- Tapping the MeuTune widget opens MeuTune again, a new Now playing widget no longer stays blank, and a new video no longer plays over the old one's sound.
 - Lock screen controls work on vivo phones, and tapping the card opens the player.
 - The default heart icon is no longer squashed flat, Arabic titles start next to the avatar, and the History row on the You page loads past the first video.
 
 ### Thanks
 
-A big thank you to the MeeTube Community. Your reports, ideas and kind words shape every update, and this one is for you. In this release thanks to @damhqervwe, @SachinDezinr, @karthick4568, @ra-rear, @memesflawless-sudo, @ILTT219, @MohitEvil and @kayronnBR for reporting, and @socsieuquaypro-sketch for the Vietnamese translation. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+A big thank you to the MeuTube Community. Your reports, ideas and kind words shape every update, and this one is for you. In this release thanks to @damhqervwe, @SachinDezinr, @karthick4568, @ra-rear, @memesflawless-sudo, @ILTT219, @MohitEvil and @kayronnBR for reporting, and @socsieuquaypro-sketch for the Vietnamese translation. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.6.4 Swag
 
@@ -833,13 +833,13 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 ### ✨ Highlights
 
 - **Downloads are way faster:** videos and songs download over several connections at once, up to 3 downloads run together, and joining the video and audio after 100% takes a second instead of most of a minute, 2K and 4K too.
-- **Pick what to download from a playlist:** Download ticks every video or song, untick the ones you don't want. MeeTune's Downloads can pause, resume or cancel the songs you pick, or cancel all.
+- **Pick what to download from a playlist:** Download ticks every video or song, untick the ones you don't want. MeuTune's Downloads can pause, resume or cancel the songs you pick, or cancel all.
 - **Games in the song player:** eight small games to play while a song runs, opened from the song menu, tinted with the cover's color, with the synced lyric line still under the board.
-- **Show what you play on Discord:** your Discord status can show what you watch on MeeTube and listen to on MeeTune, with the title, the time and a button that opens it. An optional add-on in Settings > Discord status, downloaded only when you turn it on.
+- **Show what you play on Discord:** your Discord status can show what you watch on MeuTube and listen to on MeuTune, with the title, the time and a button that opens it. An optional add-on in Settings > Discord status, downloaded only when you turn it on.
 - **Search inside a channel:** tap the magnifier next to Posts and type a video name, the results show on the Videos tab.
 - **New launch animations:** a glass tile now plays as the app opens. Pick Glass shadow, Trace, Pill, Ripple or Off in Settings > Customize theme > Launch animation, each tile shows its animation.
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - The song player works sideways, with the cover on the left and the song and controls on the right. On tablets the playlist cover no longer fills the whole screen.
 - Long playlists open again. A big playlist used to spin forever and then close the app.
@@ -863,7 +863,7 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 - Up to 4K plays 4K now. Auto was stuck at the screen's size, so a 1080p phone never went past 1080p.
 - Shorts stay on what you like. After the Shorts from your Home run out, the feed goes on from them instead of switching to random ones (#359).
 - Home opens clean after a restart, with thumbnails and final titles from the start and a quicker loading shimmer.
-- Home, MeeTune and the MeeTune player run all the way down behind the gesture bar, with no black strip under the bottom bar.
+- Home, MeuTune and the MeuTune player run all the way down behind the gesture bar, with no black strip under the bottom bar.
 - The +10 pill on double tap matches the time pill and sits at the edge, so they don't overlap.
 - Downloading a part of a video finishes as fast as a whole one, and its sound no longer starts a moment late.
 
@@ -878,7 +878,7 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 
 ### Thanks
 
-A big thank you to the MeeTube Community. Your reports, ideas and kind words shape every update, and this one is for you. In this release thanks to @AbhishekGanvir, @memesflawless-sudo and @aaalthaff for reporting. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+A big thank you to the MeuTube Community. Your reports, ideas and kind words shape every update, and this one is for you. In this release thanks to @AbhishekGanvir, @memesflawless-sudo and @aaalthaff for reporting. Come say hi at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 
 ## 3.6.1 Fury
 
@@ -888,14 +888,14 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 ### ✨ Highlights
 
 - **Force quality:** a new switch on Video quality, on by default. The player stays on the quality you picked, or the highest the video has under it, instead of dropping with the connection.
-- **MeeTune flows song to song:** songs fade out and back in when you skip, pause or play, on by default, with a hint the first time on where to turn it off. A new switch turns off loudness normalization, Wide no longer distorts loud peaks, and Automix no longer clicks or jumps in volume.
+- **MeuTune flows song to song:** songs fade out and back in when you skip, pause or play, on by default, with a hint the first time on where to turn it off. A new switch turns off loudness normalization, Wide no longer distorts loud peaks, and Automix no longer clicks or jumps in volume.
 - **Pause watch history for real:** Don't save adds nothing now, signed in or out. A new Don't save, keep showing option pauses history and keeps the old list visible (#340).
 - **Mute every channel in one tap:** the new Channel notifications switch on the Notifications page turns every channel off at once and keeps each channel's bell for later. The channel picker has a Select all row (#333).
 - **Brightness and volume swipes, your call:** each has its own switch in Settings > Player, both on by default (#333).
-- **Join the MeeTube Community on Telegram:** get help, share ideas and hear about new releases first at [t.me/meetubecommunity](https://t.me/meetubecommunity).
+- **Join the MeuTube Community on Telegram:** get help, share ideas and hear about new releases first at [t.me/meetubecommunity](https://t.me/meetubecommunity).
 - **What's new, in your language:** release notes come translated into every language the app has (#324).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Play all on Quick picks plays the whole shelf, then keeps going with similar songs (#329).
 - Player buttons no longer wash out on bright covers (#323).
@@ -911,7 +911,7 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 
 - Optional notifications button in the top bar, off by default. Top bar buttons live on the Tabs page, and a long press on them opens it (#328).
 - Not interested in the menu of related videos on the watch page (#316).
-- Volume boost in the player menu: Player volume in MeeTube's gear and Volume in MeeTune's More.
+- Volume boost in the player menu: Player volume in MeuTube's gear and Volume in MeuTune's More.
 - Settings in Turkish (#332), and Vietnamese is complete (#321, #325).
 
 ### Changed
@@ -920,8 +920,8 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 - Landscape player controls sit evenly on both sides (#339).
 - Shorts button labels can take two lines, so long words like the Russian Dislike show in full (#342).
 - The Up next pill on the watch page is more see-through, so the ambient glow shows behind it.
-- The About screen drops the old donate, feedback and links sections, Telegram links go to the MeeTube Community, and the UPI QR is new.
-- MeeTube is now GPLv3.
+- The About screen drops the old donate, feedback and links sections, Telegram links go to the MeuTube Community, and the UPI QR is new.
+- MeuTube is now GPLv3.
 
 ### Fixed
 
@@ -934,7 +934,7 @@ A big thank you to the MeeTube Community. Your reports, ideas and kind words sha
 
 ### Thanks
 
-Thanks to the MeeTube Community for every report, it shapes each update. In this release thanks to @lqchibl-creator, @AbhishekGanvir, @Ishaanj2007, @kylinzang, @SneednFeed88, @vdevloper, @murat0252, @kayronnBR, @zine3064-del and @TimurNTa for reporting, and @socsieuquaypro-sketch for the Vietnamese translation and reports.
+Thanks to the MeuTube Community for every report, it shapes each update. In this release thanks to @lqchibl-creator, @AbhishekGanvir, @Ishaanj2007, @kylinzang, @SneednFeed88, @vdevloper, @murat0252, @kayronnBR, @zine3064-del and @TimurNTa for reporting, and @socsieuquaypro-sketch for the Vietnamese translation and reports.
 
 ## 3.6.0 Sakura
 
@@ -943,32 +943,32 @@ Thanks to the MeeTube Community for every report, it shapes each update. In this
 
 ### ✨ Highlights
 
-- **MeeTune in your car with Android Auto:** Home, Made for you, Recents and Library tabs with rounded covers, your liked songs, downloads and cached songs offline, voice search and lyrics. The car player has a heart, shuffle, repeat, radio and close. Connect to car in the MeeTune player's menu moves the song you're playing to the car, and Settings > Car has a Show MeeTune in Android Auto row with the steps to turn it on (#253).
-- **MeeTune Home like YouTube Music:** every shelf loads now (Trending, New releases, Mixed for you and more) with its chips on top, and more come as you scroll (#304).
-- **History syncs with YouTube Music** both ways, with a switch in MeeTune settings to pause it (#305).
+- **MeuTune in your car with Android Auto:** Home, Made for you, Recents and Library tabs with rounded covers, your liked songs, downloads and cached songs offline, voice search and lyrics. The car player has a heart, shuffle, repeat, radio and close. Connect to car in the MeuTune player's menu moves the song you're playing to the car, and Settings > Car has a Show MeuTune in Android Auto row with the steps to turn it on (#253).
+- **MeuTune Home like YouTube Music:** every shelf loads now (Trending, New releases, Mixed for you and more) with its chips on top, and more come as you scroll (#304).
+- **History syncs with YouTube Music** both ways, with a switch in MeuTune settings to pause it (#305).
 - **A real Up next queue:** a full page with a search box, Now playing, your Play next songs and AutoPlay's radio. Drag a song to move it, tap X to drop it.
-- **MeeTune keeps playing in MeeTube:** switch apps and the song stays on in a frosted pill you can drag anywhere and swipe off any edge to close.
+- **MeuTune keeps playing in MeuTube:** switch apps and the song stays on in a frosted pill you can drag anywhere and swipe off any edge to close.
 - **Continue from the Home preview:** tapping a Home video while its preview plays picks up where the preview was. Turn it off in Settings > Player (#320).
 - **Download on Wi-Fi only** in Settings > Downloads. On mobile data downloads wait, and one that's running pauses and resumes on Wi-Fi (#318).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
-- Hold MeeTune's logo for a greeting with your listening stats, a sleep timer and a settings shortcut. MeeTube and MeeTune time are counted separately.
+- Hold MeuTune's logo for a greeting with your listening stats, a sleep timer and a settings shortcut. MeuTube and MeuTune time are counted separately.
 - Covers load about 4x faster, and shelves scroll smoother.
 - Spatial sound has a Wide mode, now the default, for a crisper and wider sound on headphones.
 - Big playlists show every track, not just the first 100, and search inside them finds them all (#308).
 - Karaoke keeps removing vocals after the phone falls behind once, and no longer runs the phone hot (#314).
-- Settings open as a list of sections like MeeTube's, each on its own page.
-- Home's chips slide away on scroll and come back from a little arrow by the heart, and the top bar matches MeeTube Home in YouTube mode.
+- Settings open as a list of sections like MeuTube's, each on its own page.
+- Home's chips slide away on scroll and come back from a little arrow by the heart, and the top bar matches MeuTube Home in YouTube mode.
 
 ### New
 
-- Custom app name in Settings > Customization > Tabs and bars, up to 10 characters, in MeeTube and MeeTune.
+- Custom app name in Settings > Customization > Tabs and bars, up to 10 characters, in MeuTube and MeuTune.
 - Your font file in Font settings: pick any TTF or OTF from your phone for the whole app.
 - Landscape player controls at the screen corners over the black bars, like YouTube (#303).
 - Ambient mode covers the whole tablet watch page.
 - Channels mentioned in a description open in the app when you tap an @name or a channel link (#310).
-- MeeTube in Vietnamese.
+- MeuTube in Vietnamese.
 
 ### Changed
 
@@ -981,12 +981,12 @@ Thanks to the MeeTube Community for every report, it shapes each update. In this
 
 - Shorts on Subs is no longer empty (#309).
 - Channel sort no longer does nothing sometimes, and it's hidden on the Shorts tab where sorting emptied it.
-- Unmuting a feed preview pauses MeeTune instead of playing over it.
+- Unmuting a feed preview pauses MeuTune instead of playing over it.
 - The mini player no longer jumps after a swipe down in YouTube mode.
 
 ### 💬 Community
 
-MeeTube has a Telegram group now. Come say hi, get help, share ideas and hear about new releases first: [MeeTube Community](https://t.me/meetubecommunity) (#313).
+MeuTube has a Telegram group now. Come say hi, get help, share ideas and hear about new releases first: [MeuTube Community](https://t.me/meetubecommunity) (#313).
 
 ### Thanks
 
@@ -999,20 +999,20 @@ Thanks to everyone who reports issues, and in this release to @PravinGavand, @MA
 
 ### ✨ Highlights
 
-- **MeeTune AI Karaoke (beta):** removes the vocals from the playing song right on your phone with the YkAI Model, a one time 39 MB download after asking, so the APK stays the same size. Turn it on in the MeeTune player menu and delete the model anytime in MeeTune settings (#281).
+- **MeuTune AI Karaoke (beta):** removes the vocals from the playing song right on your phone with the YkAI Model, a one time 39 MB download after asking, so the APK stays the same size. Turn it on in the MeuTune player menu and delete the model anytime in MeuTune settings (#281).
 - **MeeTuneMix:** Automix is now MeeTuneMix. The ending song fades out where its music ends and the next one fades in slowly, with no volume jumps, cut vocals or long wait before the switch. The Beat This model is gone, so the APK is back to its old size.
-- **Spotify in MeeTune:** sign in to Spotify for its Canvas loops behind the player and import your Spotify playlists. Spotify sits under Add-ons in MeeTune settings.
+- **Spotify in MeuTune:** sign in to Spotify for its Canvas loops behind the player and import your Spotify playlists. Spotify sits under Add-ons in MeuTune settings.
 - **A library with no account:** make playlists, save and pin albums and playlists, and export or import them as a file, so songs go into playlists without signing in (#280).
-- **Your phone's Dolby Atmos:** MeeTube hands its audio to the phone's own sound engine, so Dolby Atmos and sound effects from the phone's settings work on songs and videos, through crossfades too. Dolby tracks play on phones without a Dolby decoder, and MeeTune shows DOLBY or DOLBY ATMOS while one plays (#284).
+- **Your phone's Dolby Atmos:** MeuTube hands its audio to the phone's own sound engine, so Dolby Atmos and sound effects from the phone's settings work on songs and videos, through crossfades too. Dolby tracks play on phones without a Dolby decoder, and MeuTune shows DOLBY or DOLBY ATMOS while one plays (#284).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Canvas also plays animated covers from Apple Music and Tidal, and short silent loops from a song's official music video, fetched once and played from the phone.
-- A play mode button (Autoplay, Shuffle, Repeat one, Off) that songs follow instead of MeeTube's Autoplay.
+- A play mode button (Autoplay, Shuffle, Repeat one, Off) that songs follow instead of MeuTube's Autoplay.
 - The focus arrow under the controls hides the volume and song pill and makes the sung line big.
 - A search next to the Library heading finds playlists by name, and YouTube Music playlists in the Library can be renamed or deleted with a long press.
-- New playlist and Rename open on blur glass like the other MeeTune popups, and Create waits for a name.
-- Tapping the ticked account in MeeTune's menu unticks it, so MeeTune runs without an account.
+- New playlist and Rename open on blur glass like the other MeuTune popups, and Create waits for a name.
+- Tapping the ticked account in MeuTune's menu unticks it, so MeuTune runs without an account.
 - Settings are regrouped, and every setting has a small i that explains what it does.
 - Smoother volume slider, sliders pop while you drag them, and Lyrics are coming shows while lyrics load.
 - The 256 kbps AAC track (Premium accounts) plays instead of Opus when YouTube sends it.
@@ -1029,13 +1029,13 @@ Thanks to everyone who reports issues, and in this release to @PravinGavand, @MA
 - The Add a comment bar stays at the bottom of the comments while you scroll, and the comment box opens on frosted glass and glides up with the keyboard.
 - Shorts show whole by default instead of zoomed in, and pinch or the Zoom setting works on them.
 - Confirm and Cancel in popups like Remove playlist are plain rows again instead of checkboxes.
-- The Dolby switch is gone from MeeTune settings, since YouTube Music songs are stereo only.
+- The Dolby switch is gone from MeuTune settings, since YouTube Music songs are stereo only.
 
 ### Fixed
 
 - Live streams no longer freeze the app and load forever when the stream buffer setting is off (#292).
 - Songs no longer go silent in the background after a crossfade or MeeTuneMix switch on Android 17 (#285).
-- MeeTune no longer says Could not reach YouTube Music, or fails to sign in, when the phone's language is set to a region YouTube doesn't support, like English (Saudi Arabia) (#263).
+- MeuTune no longer says Could not reach YouTube Music, or fails to sign in, when the phone's language is set to a region YouTube doesn't support, like English (Saudi Arabia) (#263).
 - Ambient mode works again on live streams and other 60 fps or HDR videos.
 - Chips style and Tab glow no longer snap back when OG Mode is on. OG Mode only sets them until you pick your own (#287).
 - Long press on phone playlists works again in the Library grid.
@@ -1053,13 +1053,13 @@ Thanks to everyone who reports issues, and in this release to @mohamedalim26, @k
 
 ### ✨ Highlights
 
-- **Automix (beta) in MeeTune:** songs mix like a DJ. The next one comes in on the beat with its tempo matched, past its silent intro, and the two swap bass on a bar line. Turn it on under Crossfade in MeeTune settings (#279).
+- **Automix (beta) in MeuTune:** songs mix like a DJ. The next one comes in on the beat with its tempo matched, past its silent intro, and the two swap bass on a bar line. Turn it on under Crossfade in MeuTune settings (#279).
 - **Speed and quality in fullscreen:** two buttons beside the fullscreen button show the speed and the quality playing and open their menus on tap. Turn them off in Customize > Player buttons (#271).
-- **Dubs in your language:** Settings > Audio preferences > Audio language plays a video's dub in MeeTube's or Android's language, and the original when there is none (#256).
+- **Dubs in your language:** Settings > Audio preferences > Audio language plays a video's dub in MeuTube's or Android's language, and the original when there is none (#256).
 - **Volume boost you can hear:** each doubling of Player volume adds +10 dB, with a speaker icon whose waves light up as you slide (#272).
 - **Pick a font:** Customization > Font sets Google Sans, Minecraft or Vazirmatn across the whole app (Android 8 and up).
 
-### 🎵 MeeTune
+### 🎵 MeuTune
 
 - Its own Volume, a crossfade slider that shows the two songs' waves overlapping, and a Bit-perfect USB DAC switch (Android 14 and up).
 - The next song starts the moment a song ends, so crossfade blends the two songs again instead of fading into a gap.
@@ -1076,7 +1076,7 @@ Thanks to everyone who reports issues, and in this release to @mohamedalim26, @k
 
 ### Changed
 
-- Play, pause, next and previous have rounded corners like MeeTune's controls.
+- Play, pause, next and previous have rounded corners like MeuTune's controls.
 - Player volume has its own card in Settings, and Audio quality is now Audio preferences.
 - The mini player's buttons fade in out of a light blur once it lands.
 - A short with its comments open loops instead of scrolling away, and a tap shows only play, the time and the seek bar.
@@ -1087,9 +1087,9 @@ Thanks to everyone who reports issues, and in this release to @mohamedalim26, @k
 - Playing a video no longer crashes on some phones (#275).
 - Shorts no longer pause on their own while scrolling fast (#278).
 - Minimizing lands the mini player exactly in its corner, and a card dragged to another corner stays there after picture-in-picture (#273).
-- MeeTune songs no longer show up in MeeTube's History and mini player.
+- MeuTune songs no longer show up in MeuTube's History and mini player.
 - The page under the video no longer stays blank after leaving fullscreen.
-- Swiping away a song's mini player just closes it instead of opening MeeTube Home.
+- Swiping away a song's mini player just closes it instead of opening MeuTube Home.
 - The lyric line above the bar no longer flashes when switching songs.
 
 ### Thanks
@@ -1103,8 +1103,8 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 
 ### ✨ Highlights
 
-- **MeeTune sounds bigger:** Spatial sound with a real head model (MIT KEMAR), a Cinema level with deeper bass, and Head tracking on Android 13+ through your phone's own spatial audio.
-- **More from MeeTune's sound:** Dolby, headphone correction, crossfade between songs, quality per Wi-Fi and mobile data, and covers that glow (#262, #264).
+- **MeuTune sounds bigger:** Spatial sound with a real head model (MIT KEMAR), a Cinema level with deeper bass, and Head tracking on Android 13+ through your phone's own spatial audio.
+- **More from MeuTune's sound:** Dolby, headphone correction, crossfade between songs, quality per Wi-Fi and mobile data, and covers that glow (#262, #264).
 - **Speed to the hundredth:** Playback speed has a slider and - / + for any speed from 0.25x to 4x in 0.01 steps, and songs keep their own speed (1x unless you pick one), whatever a video plays at.
 - **Smoother 60 fps:** 60 fps videos no longer stutter in the watch page and fullscreen (#259).
 
@@ -1114,12 +1114,12 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 - A Short turned sideways shows whole at 9:16, with sharp edges over the blurred sides.
 - Double tap a Short to like it with a white thumb that springs in over a glow, and double tap again to unlike it.
 - On a tablet, Home and the other feeds show 4 videos a row sideways, and the watch page keeps Up next beside the video instead of going fullscreen (#254).
-- MeeTune's player menu has Playback speed.
+- MeuTune's player menu has Playback speed.
 
 ### Changed
 
-- Every back button in MeeTube and MeeTune is a thin chevron.
-- MeeTune pages and its player run up under the status bar, frosted there like MeeTube's.
+- Every back button in MeuTube and MeuTune is a thin chevron.
+- MeuTune pages and its player run up under the status bar, frosted there like MeuTube's.
 - The mini player's play and pause bloom a glow in the cover's colour.
 - More > Zoom shows the zoom mode in use (Stretch, Fit width and others).
 - In a grid of 3 or more columns, search shows Shorts as one row of tall cards.
@@ -1133,32 +1133,32 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 
 ## 3.5.0 Drago
 
-> **MeeTune**<br>
+> **MeuTune**<br>
 > 📅 2026-11-16 · closes #239, #247 and #250
 
 ### ✨ Highlights
 
-- **MeeTune, a big update (beta, still in development):** MeeTube now has a music side of its own. Tap the logo on Home to switch: YouTube Music's Home, Explore, Library and Search, with albums, artists, playlists and moods, a full player with synced lyrics, and settings of its own.
+- **MeuTune, a big update (beta, still in development):** MeuTube now has a music side of its own. Tap the logo on Home to switch: YouTube Music's Home, Explore, Library and Search, with albums, artists, playlists and moods, a full player with synced lyrics, and settings of its own.
 - **Smoother all round:** the mini player folds without a stutter, switching the equalizer on or off no longer drops the sound, glass frosts whatever scrolls under it, and picture-in-picture from the mini player works again on Android 17.
 - **A bell on every channel:** turn new-upload notifications on or off per channel, right beside Subscribed. It rings with a little swing and chime, quiet on silent (#239).
 - **Bars that stay put:** Fixed Top Bar and Fixed Nav Bar in Customization > Bars keep the bars on screen while you scroll, off by default.
 
-### 🎵 MeeTune (beta)
+### 🎵 MeuTune (beta)
 
 - Plays like a music app: the next song and Up next come from the YouTube Music radio, your Play next and queue come first, and the radio never bounces back to a song it just played.
 - Skips are instant: the next song is saved to your phone while the current one plays, and Library > Cached songs plays every cached song with no network.
-- Downloaded songs and their lyrics play offline, from MeeTune's own Downloads page in Library.
-- A History of its own, kept on your phone, and your songs no longer fill MeeTube's watch history.
+- Downloaded songs and their lyrics play offline, from MeuTune's own Downloads page in Library.
+- A History of its own, kept on your phone, and your songs no longer fill MeuTube's watch history.
 - One frosted song menu everywhere: Like, Dislike, Share, Start radio, Play next, Add to queue, Download, Open album or artist, Song info and more.
 - The player: a heart that likes the song on YouTube Music, big glowing controls, a cover that melts into the background, moving covers for some songs, and a pill with the format and your headset's name.
 - Search looks like YouTube Music's, with Songs, Videos, Albums, Artists and Playlists chips, a Top result and the E badge.
-- The MeeTune Equalizer shapes only your songs: a Dynamic tone pad or Manual bands, balance, and the phone's system equalizer.
-- MeeTube and MeeTune keep separate players: switching pauses the other side, and each one waits where you left it.
+- The MeuTune Equalizer shapes only your songs: a Dynamic tone pad or Manual bands, balance, and the phone's system equalizer.
+- MeuTube and MeuTune keep separate players: switching pauses the other side, and each one waits where you left it.
 - It's a beta, so some things may still change or break. Tell me in Issues and I'll fix them fast.
 
 ### 📣 A note from me
 
-- **If MeeTune made your playlist sing, maybe treat me to a coffee? ☕** Totally optional and always appreciated: sudo brew coffee in About, [Buy me a coffee](https://buymeacoffee.com/yashwynth), or UPI `yashwynth@slc` in India. Every star, issue and kind word keeps the late nights going. Thank you for being here. ❤️
+- **If MeuTune made your playlist sing, maybe treat me to a coffee? ☕** Totally optional and always appreciated: sudo brew coffee in About, [Buy me a coffee](https://buymeacoffee.com/yashwynth), or UPI `yashwynth@slc` in India. Every star, issue and kind word keeps the late nights going. Thank you for being here. ❤️
 
 ### New
 
@@ -1189,15 +1189,15 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 
 ### ✨ Highlights
 
-- **Stable build:** after Android clears MeeTube in the background, the player comes back right where you left off instead of a blank video or 0:00, and the mini player and picture-in-picture behave on return.
-- **Timer:** hold the logo for a small frosted Timer (15, 25, 45, 60 min, or hold it to type any length). When it runs out MeeTube asks "Are ya winning, son?" and sends you back to focus, or gives you 5 more min.
-- **Battery Saver:** with the phone's Battery Saver on, MeeTube offers once to turn off animations and frosted glass, and Settings > Battery Saver has a switch to turn them off any time (#93).
-- **Your stats:** holding the logo also shows today's time in MeeTube, watch time, videos and the last 7 days as bars, kept only on your phone.
+- **Stable build:** after Android clears MeuTube in the background, the player comes back right where you left off instead of a blank video or 0:00, and the mini player and picture-in-picture behave on return.
+- **Timer:** hold the logo for a small frosted Timer (15, 25, 45, 60 min, or hold it to type any length). When it runs out MeuTube asks "Are ya winning, son?" and sends you back to focus, or gives you 5 more min.
+- **Battery Saver:** with the phone's Battery Saver on, MeuTube offers once to turn off animations and frosted glass, and Settings > Battery Saver has a switch to turn them off any time (#93).
+- **Your stats:** holding the logo also shows today's time in MeuTube, watch time, videos and the last 7 days as bars, kept only on your phone.
 
 ### 📣 A note from me
 
-- **MeeTube TV now lives in its own repo, give it a try on your TV whenever you like:** [yashoncode/meetube-tv](https://github.com/yashoncode/meetube-tv) has its downloads, changelog and issues. Settings > About > Install on my TV sends it over from your phone. No rush at all, only if you feel like it.
-- **Love MeeTube? A coffee keeps the late nights going, totally optional:** sudo brew coffee in About, [Buy me a coffee](https://buymeacoffee.com/yashwynth), or UPI `yashwynth@slc` in India. Thank you for every star, issue and kind word.
+- **MeuTube TV now lives in its own repo, give it a try on your TV whenever you like:** [yashoncode/meetube-tv](https://github.com/yashoncode/meetube-tv) has its downloads, changelog and issues. Settings > About > Install on my TV sends it over from your phone. No rush at all, only if you feel like it.
+- **Love MeuTube? A coffee keeps the late nights going, totally optional:** sudo brew coffee in About, [Buy me a coffee](https://buymeacoffee.com/yashwynth), or UPI `yashwynth@slc` in India. Thank you for every star, issue and kind word.
 
 ### New
 
@@ -1205,12 +1205,12 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 - A layout for every page: pick the video layout for Home, Subscriptions, playlists, channels, search and Up next, with Customization split into five pages (#92).
 - Save other people's playlists to You (and your account's library when signed in), with Saved playlists and Pinned channels on glass cards under History (#242).
 - 240p and 144p join the default quality choices for Wi-Fi, mobile data and Shorts, for limited data plans (#244).
-- About ends with a MeeTube TV card that leans with your phone, with Install on my TV and a link to its repo.
+- About ends with a MeuTube TV card that leans with your phone, with Install on my TV and a link to its repo.
 - Home's chip segments are jelly: they swell under your finger, stretch toward a new pick and wobble back. Hold and drag the lens, and the row glides along at either end.
 
 ### Changed
 
-- Install on TV downloads MeeTube TV from its own repo, and the steps name the right TV menus.
+- Install on TV downloads MeuTube TV from its own repo, and the steps name the right TV menus.
 - Up next rows match the other lists: a three-line title, two lines of details and the overflow button (#131).
 - Chapters upright open in the panel under the video, like the transcript, and the video still takes taps (#238).
 - Menus follow a finger dragged down and close or spring back on release.
@@ -1225,7 +1225,7 @@ Thanks to everyone who reports issues, and in this release to @y4hya3, @Muntasir
 
 ### Thanks
 
-Thanks to everyone who reports issues, tests builds and shares MeeTube with friends.
+Thanks to everyone who reports issues, tests builds and shares MeuTube with friends.
 
 ## 3.4.0 Bleach
 
@@ -1234,12 +1234,12 @@ Thanks to everyone who reports issues, tests builds and shares MeeTube with frie
 
 ### ✨ Highlights
 
-- **YouTube mode:** one switch in Settings > Customization > Look makes MeeTube feel like YouTube. The bottom bar sits flat on the bottom edge on frosted glass, Search moves up to the top bar, Home's chips become text tabs and every video card gets sharp corners.
+- **YouTube mode:** one switch in Settings > Customization > Look makes MeuTube feel like YouTube. The bottom bar sits flat on the bottom edge on frosted glass, Search moves up to the top bar, Home's chips become text tabs and every video card gets sharp corners.
 - **Any accent colour:** pick a Custom colour with a full colour picker (hue, saturation, brightness, 16 quick picks or a hex code), and the whole app follows it.
 - **Settings revamp:** Settings sit on grouped glass cards with seven card styles to choose from, pages frost in and out, and Customization shows a picture for more of its options.
 - **Hyped:** YouTube's Charts in Explore (or as a bottom bar tab), every video ranked on its thumbnail, and a Hype this video card beside the comments on the watch page.
 - **New uploads in your notifications:** new videos from your subscriptions show up in the notification shade, with or without an account. Settings > General > Notify about new uploads turns it off (#220).
-- **Polish and Brazilian Portuguese:** MeeTube now speaks both in full, every screen and setting translated.
+- **Polish and Brazilian Portuguese:** MeuTube now speaks both in full, every screen and setting translated.
 - **Magic under the hood:** seeking shows the real frame in the video's own quality, a Most replayed graph rises over the seek bar, and taps on the bottom bar buzz so you feel them.
 
 ### New
@@ -1275,17 +1275,17 @@ Thanks to everyone who reports issues, and in this release to @m0in01, @sirpaart
 
 ### ✨ Highlights
 
-- **Community posts:** channels have a Posts tab. Like posts, comment and reply right in MeeTube, with counts that update at once and a little pop on every like.
+- **Community posts:** channels have a Posts tab. Like posts, comment and reply right in MeuTube, with counts that update at once and a little pop on every like.
 - **Live chat on live videos:** chat along with the stream from a real comment box, pick which Google account to chat as (with avatars), and see the full Live chat feed with its history the moment it opens.
-- **AutoEq headphone correction:** search about 9,000 headphone profiles from AutoEq in the Equalizer and MeeTube tunes the sound for your exact pair, exact on every phone and kept for offline use.
-- **Update notifications:** a new MeeTube version now shows up in your notification shade, even with the app closed. Settings > About > Notify about updates turns it off.
+- **AutoEq headphone correction:** search about 9,000 headphone profiles from AutoEq in the Equalizer and MeuTube tunes the sound for your exact pair, exact on every phone and kept for offline use.
+- **Update notifications:** a new MeuTube version now shows up in your notification shade, even with the app closed. Settings > About > Notify about updates turns it off.
 
 ### New
 
 - Web accounts for chatting and posts sit in their own tab in the Accounts sheet, separate from your main account, and Sign in is now Add account.
 - Accent colour palette: pick the app's accent from eight gradient palettes in Customization, and the Player and Shorts progress line colours with it.
 - Double tap to skip shows a springy glass seek pill that counts up +10, +20, +30 as you tap. Customization > Seek pill brings back the classic ripple.
-- Settings > Storage shows how full your phone is, what MeeTube takes, and clears the cache in one tap while your downloads stay.
+- Settings > Storage shows how full your phone is, what MeuTube takes, and clears the cache in one tap while your downloads stay.
 - Mix and playlist cards are a stack, with two cards peeking above the thumbnail.
 - Time pills show radio waves before a Mix and a music note before a music video. Customization > Icons on time pills turns them off.
 - Ambient mode in landscape: the bands beside a video that doesn't fill the screen glow with its colours.
@@ -1301,7 +1301,7 @@ Thanks to everyone who reports issues, and in this release to @m0in01, @sirpaart
 - Chapter titles show as a frosted pill above the seek bar instead of a pop-up that stuck over the video (#223).
 - The Storage page is all glass: a frosted Clear cache button and a glowing storage line in your accent.
 - Back from a channel's Posts returns to the channel.
-- More of MeeTube speaks Russian, thanks to @MAKAKAIglitch (#221).
+- More of MeuTube speaks Russian, thanks to @MAKAKAIglitch (#221).
 
 ### Fixed
 
@@ -1326,7 +1326,7 @@ Thanks to everyone who reports issues, and in this release to @Ishaanj2007, @dha
 
 - **Home autoplay:** the card in the middle of your feed plays muted right in its thumbnail, with mute and captions buttons and a countdown. Pick Wi-Fi only, always or off in Settings > Playback.
 - **Smart downloads:** a new Settings > Downloads page. Pick the folder and a default quality so one tap downloads, or turn on auto download for new uploads from the channels and playlists you choose (#202, #203).
-- **Dolby Atmos:** when a video has a Dolby Atmos or 5.1 track and your phone can decode it, MeeTube plays it instead of stereo. It's on by default, and you can turn it off in Settings > Audio.
+- **Dolby Atmos:** when a video has a Dolby Atmos or 5.1 track and your phone can decode it, MeuTube plays it instead of stereo. It's on by default, and you can turn it off in Settings > Audio.
 - **Your own seek bar thumb:** swap the player's dot for any picture from your phone in Customization > Seek bar thumb. GIFs and animated WebP move too.
 - **iOS-style segment pills:** Home chips, search filters and Up next sit in a glass segment bar with a springy pill you can drag. Customization > Chips style brings the old pills back.
 
@@ -1336,11 +1336,11 @@ Thanks to everyone who reports issues, and in this release to @Ishaanj2007, @dha
 - A More videos button in the fullscreen controls (#196).
 - Mini player styles in Customization: Default (pinch to resize), Minimal, Minimal 2 or Disabled. It also stays wherever you let it go (#188).
 - Home can be removed from the bottom bar (#213).
-- Settings > Install on TV puts MeeTube TV on your Android TV, Google TV or Fire TV straight from your phone, with a step-by-step guide.
+- Settings > Install on TV puts MeuTube TV on your Android TV, Google TV or Fire TV straight from your phone, with a step-by-step guide.
 - A Haptics toggle in Settings > App turns off every vibration.
 - Customization toggles to hide the Cast button and Home's topic chips.
 - Sudo brew coffee in About now asks where you are: UPI for India, Buy Me a Coffee everywhere else.
-- MeeTube speaks Russian, thanks to @MAKAKAIglitch (#194).
+- MeuTube speaks Russian, thanks to @MAKAKAIglitch (#194).
 
 ### Changed
 
@@ -1376,9 +1376,9 @@ Thanks to everyone who reports issues, and in this release to @KrishnakantShedge
 - Stable volume is off by default, so you hear YouTube's original audio instead of its compressed track.
 - Player volume goes up to 200%.
 
-### 📺 Try MeeTube TV
+### 📺 Try MeuTube TV
 
-MeeTube's glass design is on Android TV and Google TV, in beta. Get [MeeTube TV 0.0.1 Beta](https://github.com/yashoncode/meetube/releases/tag/tv-v0.0.1-beta), try it on your TV and tell me what you think: [open an issue](https://github.com/yashoncode/meetube/issues/new/choose) and pick MeeTube TV, or say it in [Discussions](https://github.com/yashoncode/meetube/discussions).
+MeuTube's glass design is on Android TV and Google TV, in beta. Get [MeuTube TV 0.0.1 Beta](https://github.com/yashoncode/meetube/releases/tag/tv-v0.0.1-beta), try it on your TV and tell me what you think: [open an issue](https://github.com/yashoncode/meetube/issues/new/choose) and pick MeuTube TV, or say it in [Discussions](https://github.com/yashoncode/meetube/discussions).
 
 ### New
 
@@ -1387,7 +1387,7 @@ MeeTube's glass design is on Android TV and Google TV, in beta. Get [MeeTube TV 
 - Hold a channel in the Subscriptions strip to open its menu, and tap it again to go back to All (#87).
 - Player button style in Customization: See-through, Frosted, or Minimal with bare icons like YouTube.
 - App name in the top bar in Customization: turn it off and only the icon shows.
-- MeeTube speaks Arabic on every phone screen and setting, with fixes to the existing Arabic text (#69).
+- MeuTube speaks Arabic on every phone screen and setting, with fixes to the existing Arabic text (#69).
 
 ### Changed
 
@@ -1421,7 +1421,7 @@ Thanks to everyone who reports issues, and in this release to @Hammoudi99, @Kris
 
 ### New
 
-- Try [MeeTube TV](https://github.com/yashoncode/meetube/releases/tag/tv-v0.0.1-beta) on your TV now, in beta on Releases.
+- Try [MeuTube TV](https://github.com/yashoncode/meetube/releases/tag/tv-v0.0.1-beta) on your TV now, in beta on Releases.
 - Held sideways, the description opens as a card beside the video, which keeps playing.
 - Tap the video title in fullscreen to open the description (#164).
 - Tap the channel name in the description to open the channel, so the Videos button is gone (#160).
@@ -1439,7 +1439,7 @@ Thanks to everyone who reports issues, and in this release to @Hammoudi99, @Kris
 - Customization shows its choices and switches as pictures.
 - Shorts tiles have rounded corners everywhere.
 - Light theme: a red tab glow and launch animation, brighter Accounts and Settings buttons, a see-through Comments card, and Ambient mode off unless you turn it on.
-- The cast screens name MeeTube TV / SmartTube TV wherever they said SmartTube.
+- The cast screens name MeuTube TV / SmartTube TV wherever they said SmartTube.
 - No shadow under the Up next chips.
 
 ### Fixed
@@ -1519,7 +1519,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ### Coming soon
 
-**MeeTube for TV.**
+**MeuTube for TV.**
 
 ## 3.2.3 Mirage
 
@@ -1594,7 +1594,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 - **New to you and Continue watching.** Up next chips that split the related videos into ones you haven't seen and ones you started (#104, #105).
 - **Picture-in-picture when you leave, your choice.** Settings > Playback > Picture-in-picture: off, leaving the app with a video playing goes on as audio. The player menu still opens picture-in-picture (#103).
 - **Shorts in History.** History lists the Shorts you watched, and a tapped one plays in the Shorts player with your other watched Shorts.
-- **A rest nudge.** After half an hour of swiping Shorts, MeeTube suggests a break.
+- **A rest nudge.** After half an hour of swiping Shorts, MeuTube suggests a break.
 - **Built in public.** About and the README link to the workflow that builds every release.
 
 ### 🛠️ Changed
@@ -1614,23 +1614,23 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ## 3.2.0 Rebirth
 
-> **MeTube is now MeeTube: downloads up to 4K, GlowFlow everywhere**<br>
+> **MeTube is now MeuTube: downloads up to 4K, GlowFlow everywhere**<br>
 > 📅 2026-10-28 · closes #47, #71, #74, #75, #76, #77, #90, #91, #94, #98, #99 and #101
 
-### 📣 MeTube is now MeeTube
+### 📣 MeTube is now MeuTube
 
-- **A new name, a new app.** MeTube is reborn as MeeTube, with a new app id (`io.yash.meetube`). Android sees it as a different app, so **MeeTube installs as a separate app next to MeTube** instead of updating it.
-- **Install MeeTube, then uninstall the old MeTube.** Sign in again in MeeTube and set your settings once; the old app keeps its own and gets no more updates.
-- **Your old downloads stay where they were,** in Movies/MeTube and Music/MeTube. New ones go to Movies/MeeTube and Music/MeeTube.
-- **A new default icon.** The red heart on a white tile is MeeTube's icon now. The painted heart is still there as Fantasy, and Classic too, in Settings > Customization > App icon.
+- **A new name, a new app.** MeTube is reborn as MeuTube, with a new app id (`io.yash.meetube`). Android sees it as a different app, so **MeuTube installs as a separate app next to MeTube** instead of updating it.
+- **Install MeuTube, then uninstall the old MeTube.** Sign in again in MeuTube and set your settings once; the old app keeps its own and gets no more updates.
+- **Your old downloads stay where they were,** in Movies/MeTube and Music/MeTube. New ones go to Movies/MeuTube and Music/MeuTube.
+- **A new default icon.** The red heart on a white tile is MeuTube's icon now. The painted heart is still there as Fantasy, and Classic too, in Settings > Customization > App icon.
 
 ### ✨ New
 
-- **Downloads up to 4K.** Save videos in 1440p and 4K as well as up to 1080p. YouTube serves those only as VP9, so MeeTube fetches the best VP9 video and Opus audio and joins them into one WebM file on your phone. Up to 1080p stays MP4 (#94).
+- **Downloads up to 4K.** Save videos in 1440p and 4K as well as up to 1080p. YouTube serves those only as VP9, so MeuTube fetches the best VP9 video and Opus audio and joins them into one WebM file on your phone. Up to 1080p stays MP4 (#94).
 - **Save downloads where you like.** Pick any folder on your phone in Settings, or long press Download on the watch page. If the folder stops being writable, downloads go to the default one again (#75).
 - **Open in folder.** A download's menu opens its folder in your file manager.
 - **GlowFlow, a glow that moves with you.** Light now flows through the whole app:
-  - **Tab glow.** A soft glow sits behind the lit tab and slides to the next one as you switch, changing colour on the way. Pick White, Tab colors (each tab its own colour) or Accent (MeeTube red) in Settings > Customization > Tab glow, or turn it off (#47).
+  - **Tab glow.** A soft glow sits behind the lit tab and slides to the next one as you switch, changing colour on the way. Pick White, Tab colors (each tab its own colour) or Accent (MeuTube red) in Settings > Customization > Tab glow, or turn it off (#47).
   - **Progress glow.** The played part of every progress line glows at its head and ends round: the player's seek bar, the cards' watched line, the mini player and Shorts. Settings > Customization > Progress glow turns it off.
   - **Counts that run up.** A short's counts run up from zero the first time it shows.
 - **Drag along the bottom bar.** Slide your finger along the bar: the glass lens follows it with a tick per tab, and the tab you let go on opens (#90).
@@ -1735,16 +1735,16 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 > **Your bars your way, live chat beside the video, share from the second**<br>
 > 📅 2026-10-26 · closes #31, #32, #33, #37, #42, #54, #63, #65, #66, #67 and #68
 
-### 💌 Love MeeTube? Your friends might too
+### 💌 Love MeuTube? Your friends might too
 
-- **Know someone still sitting through ads?** If MeeTube spared you even one unskippable ad this week, there is probably a friend, a cousin or a mum out there still watching all of them like it is 2015. Send them [the download link](https://github.com/yashoncode/meetube/releases/latest). Or don't, and keep the ad free life to yourself. We will just be here, refreshing the download count every five minutes, totally fine about it.
+- **Know someone still sitting through ads?** If MeuTube spared you even one unskippable ad this week, there is probably a friend, a cousin or a mum out there still watching all of them like it is 2015. Send them [the download link](https://github.com/yashoncode/meetube/releases/latest). Or don't, and keep the ad free life to yourself. We will just be here, refreshing the download count every five minutes, totally fine about it.
 
 ### ✨ New
 
 - **Arrange your bars by dragging.** Settings > Customization > Tabs now shows your bars as a stack of tiles with a small preview above them. Hold a tile, or grab its grip, and slide it: Search and your two tabs move between Home and You, and the preview follows along. Drag Search up and it moves to the top bar next to Cast, like on YouTube. Tap a tab to change what it shows (#31).
 - **Live chat beside the video.** Upright, the chat sits under the video instead of covering it. Sideways, a chat button on the fullscreen pill opens it as a card on the right, and the video slides over to make room. Comments in landscape open in the same card (#32).
 - **Share from the second you are on.** A tap on Share sends the link as before. Hold it to send the link from where you are now, so your friend lands right on the good part (#68).
-- **Tap the time to see what is left.** The time on the player flips to the time remaining and back, and MeeTube remembers your pick (#67).
+- **Tap the time to see what is left.** The time on the player flips to the time remaining and back, and MeuTube remembers your pick (#67).
 - **Hold a video in Up next for its menu.** The same menu as on Home: queue, save to a playlist, share and the rest (#66).
 - **Swipe a video out of your own playlists.** Watch later too. Changed your mind? Undo puts it back (#65).
 - **Mute, search and download on Shorts,** small at the top right like YouTube's. Mute stays on from short to short until you tap it again.
@@ -1766,7 +1766,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 - **Your History shows the Shorts you watched.** If you mostly watched Shorts lately, History looked empty.
 - **A tab you put on the bar shows up.** Turning it off under You used to hide it from the bar too. Putting it on the bar now turns it back on (#54).
-- **One decoder hiccup no longer lowers your quality for good.** When the phone could not start a video, MeeTube dropped to 1080p and kept it for every video after. Now only that one video falls back. Thanks to NewTube for this fix.
+- **One decoder hiccup no longer lowers your quality for good.** When the phone could not start a video, MeuTube dropped to 1080p and kept it for every video after. Now only that one video falls back. Thanks to NewTube for this fix.
 - **Swiping the player down from Search** no longer slips under the bottom bar and jumps.
 
 ### ✅ Issues resolved
@@ -1835,12 +1835,12 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ## 3.1.1 Spectre
 
-> **MeeTube on Android TV, Shorts quality, tablet fixes**<br>
+> **MeuTube on Android TV, Shorts quality, tablet fixes**<br>
 > 📅 2026-10-22 · closes #21, #25, #26, #27, #28, #29 and #30
 
 ### ✨ New
 
-- **MeeTube on Android TV and TV boxes.** Install it on a TV, open it from the TV home screen and use it with just the remote. A white ring shows what you are on, everywhere. On Home, press Up from the first row for the topic chips and Back for the bottom bar. In the player, OK plays or pauses, Left and Right seek, Up and Down bring up the controls, and Back hides them before it leaves the video. In Shorts, Up and Down move between shorts. It is the same MeeTube you know from your phone, not SmartTube's TV look (#21).
+- **MeuTube on Android TV and TV boxes.** Install it on a TV, open it from the TV home screen and use it with just the remote. A white ring shows what you are on, everywhere. On Home, press Up from the first row for the topic chips and Back for the bottom bar. In the player, OK plays or pauses, Left and Right seek, Up and Down bring up the controls, and Back hides them before it leaves the video. In Shorts, Up and Down move between shorts. It is the same MeuTube you know from your phone, not SmartTube's TV look (#21).
 - **Shorts have their own default quality.** Settings > Video quality has a Shorts row next to Wi-Fi and mobile data, so you can save data on Shorts and keep other videos sharp, or the other way round (#26).
 
 ### 🛠️ Changed
@@ -1859,7 +1859,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 | Issue | Asked for | In 3.1.1 |
 | :-- | :-- | :-- |
-| [#21](https://github.com/yashoncode/meetube/issues/21) | Use MeeTube with a TV remote | A TV home screen entry and remote control on every screen |
+| [#21](https://github.com/yashoncode/meetube/issues/21) | Use MeuTube with a TV remote | A TV home screen entry and remote control on every screen |
 | [#25](https://github.com/yashoncode/meetube/issues/25) | Shorts stretched on tablets | Tablets show the whole short when zoom is Default |
 | [#26](https://github.com/yashoncode/meetube/issues/26) | A separate quality for Shorts | A Shorts row in Settings > Video quality |
 | [#27](https://github.com/yashoncode/meetube/issues/27) | Shorts comments don't open fully | Comments take two thirds of the screen |
@@ -1874,7 +1874,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ### ✨ New
 
-- **Like, comment and share in fullscreen.** A small frosted pill under the seek bar, in landscape and vertical fullscreen, has like, dislike, comments, download and share, with the same state as the watch page. The arrow beside the fullscreen button hides it, and MeeTube remembers your choice (#9).
+- **Like, comment and share in fullscreen.** A small frosted pill under the seek bar, in landscape and vertical fullscreen, has like, dislike, comments, download and share, with the same state as the watch page. The arrow beside the fullscreen button hides it, and MeuTube remembers your choice (#9).
 - **The video box takes the video's shape.** A square or vertical video no longer sits in a 16:9 box with black bars at its sides. The box follows the video, up to two thirds of the screen, so the title and buttons stay in sight (#13).
 - **Live frosted glass over the player.** The settings sheet and the pickers opened over a video (download quality, repeat, zoom, save to playlist) blur the video as it keeps playing, instead of a frozen copy of it. Android 12 and newer (#17).
 - **Shorts swipe faster.** The next short starts opening while the old one slides away, and stays preloaded while the current one loops. A swipe now plays the next short about a third sooner, with no red spinner over it and no jump from its picture to its video.
@@ -1894,14 +1894,14 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 ### 🐛 Fixed
 
 - **Home's grey placeholder stayed over the loaded videos** for seconds on slower phones, and could flash back when leaving Shorts. It now fades once (#20).
-- **My videos looked broken with private or unlisted uploads.** YouTube never lists those to MeeTube's sign-in, only public ones; an empty My videos now says so instead of "Nothing to show here yet" (#19).
-- **No pause and rewind at the one minute mark.** When YouTube refuses a session at 60 seconds, the buffered video keeps playing while MeeTube fetches a working link for the same stream.
+- **My videos looked broken with private or unlisted uploads.** YouTube never lists those to MeuTube's sign-in, only public ones; an empty My videos now says so instead of "Nothing to show here yet" (#19).
+- **No pause and rewind at the one minute mark.** When YouTube refuses a session at 60 seconds, the buffered video keeps playing while MeuTube fetches a working link for the same stream.
 - **Previous goes back even with SponsorBlock.** A second tap returns to the previous video even when SponsorBlock skipped an intro, and that video resumes where you left it.
 - **The app opens on Android 7.0 again.**
 - **Fullscreen on Android 11:** the gesture bar no longer stays on screen.
 - Audio tracks are labelled better: original, dubbed and audio description tracks are told apart.
 - Home no longer looks like it is loading again after you leave the fullscreen player.
-- The app icon you picked shows on every launch screen and in recent apps, also after Android restarted MeeTube in the background.
+- The app icon you picked shows on every launch screen and in recent apps, also after Android restarted MeuTube in the background.
 - Videos open a little lighter: the remote control service is built only when it is used.
 
 ### ✅ Issues resolved
@@ -1916,12 +1916,12 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ## 3.0.5
 
-> **MeeTube in Traditional Chinese, Shorts on channels, search chips**<br>
+> **MeuTube in Traditional Chinese, Shorts on channels, search chips**<br>
 > 📅 2026-10-21
 
 ### ✨ New
 
-- **MeeTube in Traditional Chinese (繁體中文).** Every phone screen is translated for Taiwan, thanks to [@Capricornus007](https://github.com/Capricornus007) (#14). Channel pages now also show their stats in your language's own script.
+- **MeuTube in Traditional Chinese (繁體中文).** Every phone screen is translated for Taiwan, thanks to [@Capricornus007](https://github.com/Capricornus007) (#14). Channel pages now also show their stats in your language's own script.
 - **A Shorts tab on channel pages.** Like YouTube's: tall tiles three to a row with the view count on each. Tap one to open the Shorts player and swipe through the channel's Shorts. Channels that only post Shorts no longer show an empty page.
 - **Subscribe on the channel page.** Signed in, the channel header has a Subscribe button with the same splash as the watch page, and Undo.
 - **Search chips.** All, Videos, Shorts, Live and Recently uploaded sit under the search bar, like YouTube's. One tap filters the results.
@@ -1960,7 +1960,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 ### ✨ New
 
 - **Choose your bottom bar.** Home, Search and You always stay; the tab before Search and the tab after it are yours: Shorts, Subscriptions, Downloads, History or none. Settings › Customization › Tabs. Picking what the other tab shows swaps the two. Subscriptions can be on the bar again (#7).
-- **A third icon: MeeTube (Fantasy).** The red heart with a white play button on a white tile, beside MeeTube (default) and MeeTube (Classic). The icon list shows each one.
+- **A third icon: MeuTube (Fantasy).** The red heart with a white play button on a white tile, beside MeuTube (default) and MeuTube (Classic). The icon list shows each one.
 - **The icon is everywhere.** The icon you pick now also shows in the Home pill, the launch screen and the update sheet, not only on the home screen. Picking one offers Restart to switch right away.
 
 ### 🛠️ Changed
@@ -1988,13 +1988,13 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 - **Choose your double-tap.** Settings › Playback › Double-tap to seek: 3, 5, 10, 15 or 30 seconds.
 - **A new icon.** A glossy heart with a play button, on the home screen, the launch animation and the Home pill. Prefer the old one? Settings › Customization › App icon › Classic.
 - **Customization page.** Settings › Customization holds the theme, app icon, glass, interface size, start screen, Home layout, tabs, video menu, thumbnails and playlist style. General keeps language, country, voice search and number formats.
-- **Update pop-up.** When a new version is out, MeeTube asks once with Update now or Later. Later asks again a day later; Don't ask again turns it off (Settings › About › Update pop-up).
+- **Update pop-up.** When a new version is out, MeuTube asks once with Update now or Later. Later asks again a day later; Don't ask again turns it off (Settings › About › Update pop-up).
 
 ### 🛠️ Changed
 
 - Group titles in Settings and pop-ups are smaller and red, so they no longer look like options.
 - The account and Buy me a coffee rows left the top of Settings. Switch accounts from the You tab; the thank-you stays at the bottom of About.
-- Updating to 2.9.9 removes MeeTube from your home screen once (the launcher entry was renamed for the icon choice). It is still in the app drawer; pin it again from there.
+- Updating to 2.9.9 removes MeuTube from your home screen once (the launcher entry was renamed for the icon choice). It is still in the app drawer; pin it again from there.
 
 ### 🐛 Fixed
 
@@ -2011,7 +2011,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ### ✨ New
 
-- **Filters on Home.** Liquid-glass chips at the top of Home: All, Music, Gaming, News, Sports and Live. They slide away as you scroll down; scrolling back up shows a small arrow beside the MeeTube pill that brings them back.
+- **Filters on Home.** Liquid-glass chips at the top of Home: All, Music, Gaming, News, Sports and Live. They slide away as you scroll down; scrolling back up shows a small arrow beside the MeuTube pill that brings them back.
 - **Home as rows.** Settings › General › Home layout › Rows shows Home like SmartTube: one titled row per topic that you swipe sideways. Feed stays the default.
 - **Channels on Subscriptions.** A row of your subscribed channels heads Subscriptions. Tap one to see only that channel's videos; tap All for everything again.
 - **Sleep timer.** In the player's settings: pause after 10 to 90 minutes, or at the end of the video.
@@ -2020,7 +2020,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 
 ### 🐛 Fixed
 
-- **Music stopped, and the app was closed, with the screen off.** MeeTube now keeps the phone awake and connected while it plays, and asks once to be allowed to run in the background, which battery savers on phones like realme respect. Settings › Playback › "Keep playing with the screen off" shows whether it's allowed.
+- **Music stopped, and the app was closed, with the screen off.** MeuTube now keeps the phone awake and connected while it plays, and asks once to be allowed to run in the background, which battery savers on phones like realme respect. Settings › Playback › "Keep playing with the screen off" shows whether it's allowed.
 
 ## 2.9.6
 
@@ -2041,7 +2041,7 @@ Thanks to everyone who reports issues, and in this release to @sushi1579, @AshUc
 - **Headphones on the mini player.** The in-app mini player has a headphones button to switch to audio only, and so does its floating picture-in-picture window.
 - **iOS-style switches.** Settings switches are compact capsules with a white pill knob that turns into clear glass as it slides.
 - **Frosted search in Settings.** The "Search settings" bar is liquid glass, and the list scrolls under it. It follows the Liquid glass setting.
-- **Buy me a coffee.** If you love MeeTube and want to support it, there's a link in Settings and a small thank-you at the bottom of About.
+- **Buy me a coffee.** If you love MeuTube and want to support it, there's a link in Settings and a small thank-you at the bottom of About.
 
 ### 🛠️ Changed
 
@@ -2149,7 +2149,7 @@ The last seven fixes come from NewTube 1.15.1.
 
 ### 🐛 Fixed
 
-- **Smoother picture-in-picture.** MeeTube no longer resends the window's buttons every time the video buffers, which stalled the window's animation.
+- **Smoother picture-in-picture.** MeuTube no longer resends the window's buttons every time the video buffers, which stalled the window's animation.
 
 ## 2.5.1
 
@@ -2163,7 +2163,7 @@ The last seven fixes come from NewTube 1.15.1.
 
 ### 🐛 Fixed
 
-- **No more crash after picture-in-picture at high quality.** At 1440p and above, MeeTube kept up to two minutes of already-watched video in memory, and coming back from picture-in-picture could run out of memory. Video memory now has a hard limit tied to what the app may use; seeking back more than 20 seconds reloads from the disk cache.
+- **No more crash after picture-in-picture at high quality.** At 1440p and above, MeuTube kept up to two minutes of already-watched video in memory, and coming back from picture-in-picture could run out of memory. Video memory now has a hard limit tied to what the app may use; seeking back more than 20 seconds reloads from the disk cache.
 - **Settings in fullscreen.** The settings and More menus no longer bring back the status and navigation bars, and no longer show a second plain panel beside the frosted one.
 - **Diagnostic logs are named meetube-diagnostics.**
 
@@ -2176,19 +2176,19 @@ The last seven fixes come from NewTube 1.15.1.
 
 - **Up next countdown.** When a video ends, a small card in the player counts down ten seconds to the next one. Tap Play now to go at once, Replay to watch it again, or Cancel to stay put. Seeking back cancels it too.
 - **A splash when you like or subscribe.** A ring and a burst of colour come off the button.
-- **Floating glass top bar.** The full-width bar is gone: the MeeTube logo and the cast and search buttons float as two liquid glass pills, like the navigation bar.
-- **A quote when you tap the MeeTube logo.** It shows for three seconds, and every tap brings a new one: no quote comes back until you have seen them all.
+- **Floating glass top bar.** The full-width bar is gone: the MeuTube logo and the cast and search buttons float as two liquid glass pills, like the navigation bar.
+- **A quote when you tap the MeuTube logo.** It shows for three seconds, and every tap brings a new one: no quote comes back until you have seen them all.
 - **Frosted menus.** The player's settings, More and card menus are frosted glass over a blurred copy of what's behind them, while the page around them stays sharp.
 - **Liquid glass setting.** Turn it off in Settings → General for a plain frosted blur that is easier on the battery.
 - **Counts in K and M.** Views and likes read 250K and 12M even when your phone is set to English (India). Prefer lakh and crore? Turn on Lakh and crore counts in Settings → General.
 
 ### 🛠️ Changed
 
-- **Shorts swipe faster.** MeeTube now looks up the short after the next one in advance, and a short that was still preloading when you swiped to it plays from what it already has instead of starting over. Neighbouring thumbnails load at once.
+- **Shorts swipe faster.** MeuTube now looks up the short after the next one in advance, and a short that was still preloading when you swiped to it plays from what it already has instead of starting over. Neighbouring thumbnails load at once.
 - **Subscribed is a glass pill**, like the buttons above it.
 - **The title and view count of a video are one button** that opens the description.
 - **A small bounce on the navigation bar** when you switch tabs.
-- **Downloads go to Movies/MeeTube and Music/MeeTube.** Earlier downloads stay where they are.
+- **Downloads go to Movies/MeuTube and Music/MeuTube.** Earlier downloads stay where they are.
 
 ## 2.0.2
 
@@ -2204,10 +2204,10 @@ The last seven fixes come from NewTube 1.15.1.
 
 ### 🛠️ Changed
 
-- **Shorts start faster.** While you watch a short, MeeTube now preloads the first seconds of the next one: it asks for the next short 0.3 seconds in (it used to wait 5 seconds) and loads it once the current one has 3 seconds buffered. In testing, a short you swipe to after about 3 seconds started in about half a second.
+- **Shorts start faster.** While you watch a short, MeuTube now preloads the first seconds of the next one: it asks for the next short 0.3 seconds in (it used to wait 5 seconds) and loads it once the current one has 3 seconds buffered. In testing, a short you swipe to after about 3 seconds started in about half a second.
 - **A fatter seek bar while you drag it**, with a bigger dot, like YouTube's.
 - **The minimize button in fullscreen** is a small round button, easy to spot over any picture.
-- **No page titles in the top bar.** Just the MeeTube logo, cast and search.
+- **No page titles in the top bar.** Just the MeuTube logo, cast and search.
 - **Shorts comments:** dragging them down no longer shows the short as an ordinary video underneath, and the short grows back to full screen as the comments slide away.
 
 ## 2.0.1
@@ -2225,7 +2225,7 @@ The last seven fixes come from NewTube 1.15.1.
 
 ### 🛠️ Changed
 
-- **Shorts you've seen stay seen.** MeeTube remembers the last 3,000 shorts for 7 days, across restarts, so the Shorts tab keeps serving new ones. If a feed has nothing new for three pages, it plays what it has instead of loading forever.
+- **Shorts you've seen stay seen.** MeuTube remembers the last 3,000 shorts for 7 days, across restarts, so the Shorts tab keeps serving new ones. If a feed has nothing new for three pages, it plays what it has instead of loading forever.
 - **The Shorts progress line moves now.** In 2.0.0 it stayed empty while a short played.
 
 ## 2.0.0
@@ -2257,7 +2257,7 @@ The last seven fixes come from NewTube 1.15.1.
 
 - **Shorts.** A Shorts tab with a grid of tall cards. Tap one and it plays full screen; swipe up for the next short and down for the previous one. Each short loops until you swipe, and the next one loads while you watch. Like, dislike and share sit on the right.
 - **Ambient glow.** On the watch page the colours of the playing video spread softly under the player and fade into the page, and follow the scene as it changes.
-- **A new MeeTube icon.** A rounded M on a coral-to-magenta tile, with a little glass bubble.
+- **A new MeuTube icon.** A rounded M on a coral-to-magenta tile, with a little glass bubble.
 
 ### 🛠️ Changed
 
@@ -2274,7 +2274,7 @@ The last seven fixes come from NewTube 1.15.1.
 
 - **Floating glass.** The bottom navigation is now a frosted glass capsule floating over the page, with a live blur of what scrolls underneath. On Android 13 and later its edge bends the content like a lens.
 - **A new look.** A darker page, a red accent, large tab titles, rounded thumbnails, and glass buttons and cards on the watch page.
-- **MeeTube.** A new name and app id, so it installs alongside NewTube. Updates come from github.com/yashoncode/meetube.
+- **MeuTube.** A new name and app id, so it installs alongside NewTube. Updates come from github.com/yashoncode/meetube.
 
 ### 🛠️ Changed
 

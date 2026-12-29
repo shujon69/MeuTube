@@ -492,7 +492,7 @@ final class MeeTuneSettings {
             try {
                 if (MusicApi.signedIn(app)) shelves.addAll(MusicApi.browse(app, "FEmusic_library_landing", null));
             } catch (Exception e) {
-                android.util.Log.w("MeeTune", "offline sources: " + e);
+                android.util.Log.w("MeuTune", "offline sources: " + e);
             }
             shelves.add(MeeTuneLibrary.shelf(app));
             for (MusicApi.Shelf shelf : shelves) {

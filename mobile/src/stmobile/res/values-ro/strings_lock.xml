@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">Folosește %1$s cifre</string>
     <string name="meetune_lock_code_no_recovery">Acest telefon nu are blocarea ecranului, așa că un cod uitat nu poate fi recuperat.</string>
     <string name="meetune_lock_code_forgot">Ai uitat codul?</string>
-    <string name="meetune_lock_code_forgot_title">Elimină codul MeeTune</string>
+    <string name="meetune_lock_code_forgot_title">Elimină codul MeuTune</string>
     <string name="meetune_lock_code_forgot_text">Deblochează cu blocarea ecranului telefonului.</string>
     <string name="meetune_lock_code_fingerprint">Folosește amprenta</string>
-    <string name="meetune_lock_code_fingerprint_title">Deblochează MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">Deblochează MeuTune</string>
     <string name="meetune_lock_code_use_code">Folosește codul</string>
     <string name="meetune_lock_code_delete">Șterge</string>
     <string name="meetune_lock_code_cancel">Anulează</string>
@@ -130,7 +130,7 @@
     <string name="meetune_lock_set_digits_6">6 cifre</string>
     <string name="meetune_lock_set_fingerprint">Deblochează cu amprenta</string>
     <string name="meetune_lock_set_fingerprint_summary">Codul funcționează în continuare</string>
-    <string name="meetune_lock_set_passcode_note">Acesta este codul propriu MeeTune, separat de cel al telefonului. Blochează acest ecran de muzică, nu telefonul.</string>
+    <string name="meetune_lock_set_passcode_note">Acesta este codul propriu MeuTune, separat de cel al telefonului. Blochează acest ecran de muzică, nu telefonul.</string>
     <string name="meetune_lock_set_awake">Ține ecranul aprins</string>
     <string name="meetune_lock_set_awake_summary">Cât timp se redă o melodie pe acest ecran</string>
     <string name="meetune_lock_set_over">Arată peste ecranul de blocare al telefonului</string>

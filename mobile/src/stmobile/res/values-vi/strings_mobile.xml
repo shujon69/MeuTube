@@ -468,7 +468,7 @@
     <string name="mobile_cast_direct_no_wifi">Truyền trực tiếp yêu cầu điện thoại và TV dùng chung một mạng Wi-Fi</string>
     <string name="mobile_cast_link_code">Liên kết bằng mã TV</string>
     <string name="mobile_cast_car">Ô tô</string>
-    <string name="mobile_cast_car_subtitle">MeeTune tiếp tục phát trên ô tô</string>
+    <string name="mobile_cast_car_subtitle">MeuTune tiếp tục phát trên ô tô</string>
     <string name="mobile_cast_car_playing">Đang phát trên ô tô</string>
     <string name="mobile_cast_link_code_subtitle">Hoạt động với YouTube và MeuTube TV / SmartTube TV</string>
     <string name="mobile_cast_code_hint">Mã gồm 12 chữ số</string>
@@ -728,7 +728,7 @@
     <string name="mobile_about_credit_tr">Bản dịch tiếng Thổ Nhĩ Kỳ (#569)</string>
     <string name="mobile_about_credit_zh_cn">Bản dịch tiếng Trung giản thể (#594)</string>
     <string name="mobile_about_credit_lyrics">Lời bài hát tự xuống dòng vừa màn hình, sửa menu tải xuống (#584, #560)</string>
-    <string name="mobile_about_credit_history">Khôi phục phiên trước và sửa lỗi xóa khỏi lịch sử, lượt thích trong MeeTune, thông báo phát media và liên kết Shorts (#693, #691, #690, #688, #716)</string>
+    <string name="mobile_about_credit_history">Khôi phục phiên trước và sửa lỗi xóa khỏi lịch sử, lượt thích trong MeuTune, thông báo phát media và liên kết Shorts (#693, #691, #690, #688, #716)</string>
     <string name="mobile_about_credit_icons">Các biểu tượng Red CRT, Chrome Play, Pixel Play, Starry Night và GTA VI (#193)</string>
     <string name="mobile_about_credit_smarttube">SmartTube: trình phát và hệ thống YouTube mà MeuTube vận hành</string>
     <string name="mobile_about_credit_newtube">NewTube: ứng dụng điện thoại tiền thân của MeuTube</string>

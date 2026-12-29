@@ -193,7 +193,7 @@ public class BackupAndRestoreHelper implements OnResult {
             if (!root.isDirectory()) root = newDir;
 
             if (!isBackup(root)) {
-                throw new IllegalStateException("not a MeeTube backup");
+                throw new IllegalStateException("not a MeuTube backup");
             }
 
             FileHelpers.delete(oldDir);

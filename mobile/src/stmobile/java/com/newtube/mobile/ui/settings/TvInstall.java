@@ -198,7 +198,7 @@ final class TvInstall {
         TextView hint = root.findViewById(R.id.tv_code_hint);
         root.findViewById(R.id.tv_code_card).setOnClickListener(v -> {
             ClipboardManager clipboard = (ClipboardManager) mContext.getSystemService(Context.CLIPBOARD_SERVICE);
-            clipboard.setPrimaryClip(ClipData.newPlainText("MeeTube TV", digits));
+            clipboard.setPrimaryClip(ClipData.newPlainText("MeuTube TV", digits));
             v.performHapticFeedback(HapticFeedbackConstants.VIRTUAL_KEY);
             hint.setText(R.string.mobile_settings_tv_code_copied);
             hint.removeCallbacks(mHintReset);
@@ -509,7 +509,7 @@ final class TvInstall {
         connection.setConnectTimeout(15000);
         connection.setReadTimeout(30000);
         connection.setInstanceFollowRedirects(true);
-        connection.setRequestProperty("User-Agent", "MeeTube");
+        connection.setRequestProperty("User-Agent", "MeuTube");
         return connection;
     }
 

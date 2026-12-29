@@ -127,7 +127,7 @@
     <string name="meetune_lock_set_digits_6">6 digits</string>
     <string name="meetune_lock_set_fingerprint">Unlock with fingerprint</string>
     <string name="meetune_lock_set_fingerprint_summary">The passcode still works too</string>
-    <string name="meetune_lock_set_passcode_note">This is MeeTune\'s own passcode, apart from the one your phone uses. It locks this music screen, not your phone.</string>
+    <string name="meetune_lock_set_passcode_note">This is MeuTune\'s own passcode, apart from the one your phone uses. It locks this music screen, not your phone.</string>
 
     <!-- More -->
     <string name="meetune_lock_set_awake">Keep the screen on</string>

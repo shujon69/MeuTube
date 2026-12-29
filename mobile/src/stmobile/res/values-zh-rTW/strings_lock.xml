@@ -15,10 +15,10 @@
     <string name="meetune_lock_code_digits">改用 %1$s 位數字</string>
     <string name="meetune_lock_code_no_recovery">此手機未設定螢幕鎖定，忘記密碼後將無法找回。</string>
     <string name="meetune_lock_code_forgot">忘記密碼？</string>
-    <string name="meetune_lock_code_forgot_title">移除 MeeTune 密碼</string>
+    <string name="meetune_lock_code_forgot_title">移除 MeuTune 密碼</string>
     <string name="meetune_lock_code_forgot_text">使用手機本身的螢幕鎖定解鎖。</string>
     <string name="meetune_lock_code_fingerprint">使用指紋</string>
-    <string name="meetune_lock_code_fingerprint_title">解鎖 MeeTune</string>
+    <string name="meetune_lock_code_fingerprint_title">解鎖 MeuTune</string>
     <string name="meetune_lock_code_use_code">使用密碼</string>
     <string name="meetune_lock_code_delete">刪除</string>
     <string name="meetune_lock_code_cancel">取消</string>
@@ -130,7 +130,7 @@
     <string name="meetune_lock_set_digits_6">6 位數字</string>
     <string name="meetune_lock_set_fingerprint">指紋解鎖</string>
     <string name="meetune_lock_set_fingerprint_summary">密碼仍然可用</string>
-    <string name="meetune_lock_set_passcode_note">這是 MeeTune 自己的密碼，與手機密碼分開。它鎖定的是這個音樂畫面，而不是你的手機。</string>
+    <string name="meetune_lock_set_passcode_note">這是 MeuTune 自己的密碼，與手機密碼分開。它鎖定的是這個音樂畫面，而不是你的手機。</string>
     <string name="meetune_lock_set_awake">保持螢幕開啟</string>
     <string name="meetune_lock_set_awake_summary">在此畫面播放歌曲時</string>
     <string name="meetune_lock_set_over">顯示在手機鎖定畫面之上</string>

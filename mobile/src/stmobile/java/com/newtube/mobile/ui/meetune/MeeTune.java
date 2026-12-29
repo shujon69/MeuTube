@@ -132,7 +132,7 @@ public final class MeeTune {
                     }
                 }
             } catch (Exception e) {
-                android.util.Log.w("MeeTune", "No name for the linked song: " + e);
+                android.util.Log.w("MeuTune", "No name for the linked song: " + e);
             }
             MusicApi.Item named = found;
             MAIN.post(() -> {
@@ -669,7 +669,7 @@ public final class MeeTune {
                     if (ms <= 0 || length <= 0 || Math.abs(ms - length) > 5000) at = 0;
                 }
             } catch (Exception e) {
-                android.util.Log.w("MeeTune", "continueAsSong: no song for " + video.videoId + ": " + e);
+                android.util.Log.w("MeuTune", "continueAsSong: no song for " + video.videoId + ": " + e);
             }
             long from = at;
             MAIN.post(() -> play(app, song, from)); // app, not the Activity: it may be gone by now
@@ -1369,9 +1369,9 @@ public final class MeeTune {
             WORKER.execute(() -> {
                 try {
                     MusicApi.addToHistory(app, videoId);
-                    android.util.Log.d("MeeTune", "History synced: " + videoId);
+                    android.util.Log.d("MeuTune", "History synced: " + videoId);
                 } catch (Exception e) {
-                    android.util.Log.w("MeeTune", "History sync failed: " + e.getMessage());
+                    android.util.Log.w("MeuTune", "History sync failed: " + e.getMessage());
                 }
             });
         }

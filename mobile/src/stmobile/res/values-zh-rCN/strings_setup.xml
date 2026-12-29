@@ -49,8 +49,8 @@
     <string name="setup_blur">磨砂模糊</string>
     <string name="setup_blur_summary">栏和按钮后面的内容会模糊透出。关闭后为纯色，在较慢的手机上轻得多</string>
     <string name="setup_music_title">你的音乐播放器</string>
-    <string name="setup_music_text">MeeTune 播放你的音乐。选择播放器显示多少内容以及它的样式。</string>
-    <string name="setup_music_note">每个按钮和控制条在 MeeTune 设置中都有单独的开关。</string>
+    <string name="setup_music_text">MeuTune 播放你的音乐。选择播放器显示多少内容以及它的样式。</string>
+    <string name="setup_music_note">每个按钮和控制条在 MeuTune 设置中都有单独的开关。</string>
     <string name="setup_player_minimal">极简</string>
     <string name="setup_player_minimal_text">只有封面、歌曲和控件，没有音量条和歌曲详情</string>
     <string name="setup_player_essentials">基本</string>

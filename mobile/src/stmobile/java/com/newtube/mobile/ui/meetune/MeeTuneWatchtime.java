@@ -119,7 +119,7 @@ public final class MeeTuneWatchtime {
             try {
                 MusicApi.ping(mApp, url);
             } catch (Exception e) {
-                android.util.Log.w("MeeTune", "Watchtime ping failed: " + e.getMessage());
+                android.util.Log.w("MeuTune", "Watchtime ping failed: " + e.getMessage());
             }
         });
     }

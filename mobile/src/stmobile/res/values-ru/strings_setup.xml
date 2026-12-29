@@ -49,8 +49,8 @@
     <string name="setup_blur">Матовое размытие</string>
     <string name="setup_blur_summary">За панелями и кнопками видно размытое содержимое. Если выключить, будет простая заливка, намного легче для медленного телефона</string>
     <string name="setup_music_title">Ваш музыкальный плеер</string>
-    <string name="setup_music_text">MeeTune играет вашу музыку. Выберите, что показывает плеер, и его стиль.</string>
-    <string name="setup_music_note">У каждой кнопки и полосы есть свой переключатель в настройках MeeTune.</string>
+    <string name="setup_music_text">MeuTune играет вашу музыку. Выберите, что показывает плеер, и его стиль.</string>
+    <string name="setup_music_note">У каждой кнопки и полосы есть свой переключатель в настройках MeuTune.</string>
     <string name="setup_player_minimal">Минимум</string>
     <string name="setup_player_minimal_text">Только обложка, песня и управление. Без громкости и сведений о песне</string>
     <string name="setup_player_essentials">Основное</string>

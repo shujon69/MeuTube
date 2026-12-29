@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- MeeTune interface: Russian translation. Brand names remain unchanged. -->
-    <string name="meetune_try">Попробовать MeeTune</string>
+    <string name="meetune_try">Попробовать MeuTune</string>
     <string name="meetune_home">Главная</string>
     <string name="meetune_explore">Обзор</string>
     <string name="meetune_library">Библиотека</string>
     <string name="meetune_search">Поиск</string>
     <string name="meetune_search_hint">Песни, альбомы, исполнители</string>
     <string name="meetune_back">Назад</string>
-    <string name="meetune_settings">Настройки MeeTune</string>
+    <string name="meetune_settings">Настройки MeuTune</string>
     <string name="meetune_account">Аккаунт и настройки</string>
     <string name="meetune_add_account">Добавить аккаунт</string>
     <string name="meetune_to_meetube">Вернуться в MeuTube</string>
@@ -39,7 +39,7 @@
     <string name="meetune_filter_artists">Исполнители</string>
     <string name="meetune_filter_playlists">Плейлисты</string>
     <string name="meetune_set_customize">Персонализация</string>
-    <string name="meetune_set_brand_name">Название MeeTune рядом с логотипом</string>
+    <string name="meetune_set_brand_name">Название MeuTune рядом с логотипом</string>
     <string name="meetune_set_brand_name_summary">Без подписи в углу главной останется только сердце.</string>
     <string name="meetune_queue">Далее</string>
     <string name="meetune_lyrics">Текст песни</string>
@@ -59,10 +59,10 @@
     <string name="meetune_save_sign_in">Войдите, чтобы сохранять музыку в библиотеку</string>
     <string name="meetune_save_failed">Не удалось изменить библиотеку</string>
     <!-- MeeTune's Equalizer -->
-    <string name="meetune_eq">Эквалайзер MeeTune</string>
+    <string name="meetune_eq">Эквалайзер MeuTune</string>
     <string name="meetune_eq_sound">Звук</string>
     <string name="meetune_eq_off">Выкл.</string>
-    <string name="meetune_eq_note">Для музыки MeeTune; на видео MeuTube не влияет.</string>
+    <string name="meetune_eq_note">Для музыки MeuTune; на видео MeuTube не влияет.</string>
     <string name="meetune_eq_dynamic">Динамический</string>
     <string name="meetune_eq_manual">Вручную</string>
     <string name="meetune_eq_tone">Тембр</string>
@@ -99,16 +99,16 @@
     <string name="meetune_eq_system">Системный эквалайзер</string>
     <string name="meetune_eq_system_summary">Системная панель эквалайзера телефона</string>
     <string name="meetune_eq_system_none">На этом телефоне нет панели эквалайзера</string>
-    <string name="meetune_eq_system_note">Обрабатывает звук после эквалайзера MeeTune, на уровне телефона. При включении обоих применяются обе настройки.</string>
+    <string name="meetune_eq_system_note">Обрабатывает звук после эквалайзера MeuTune, на уровне телефона. При включении обоих применяются обе настройки.</string>
     <string name="meetune_link_meetube">MeuTube →</string>
-    <string name="meetune_link_meetune">MeeTune →</string>
-    <string name="meetune_home_hint">Нажмите на значок, чтобы перейти в MeeTune</string>
+    <string name="meetune_link_meetune">MeuTune →</string>
+    <string name="meetune_home_hint">Нажмите на значок, чтобы перейти в MeuTune</string>
     <string name="meetune_meetube_hint">Нажмите на значок, чтобы перейти в MeuTube</string>
     <string name="meetune_cached">Песни в кеше</string>
     <string name="meetune_cached_summary">Воспроизведение без сети</string>
     <string name="meetune_local">Музыка на телефоне</string>
     <string name="meetune_local_summary">Ваши музыкальные файлы</string>
-    <string name="meetune_storage_songs">Песни MeeTune (в кеше)</string>
+    <string name="meetune_storage_songs">Песни MeuTune (в кеше)</string>
     <plurals name="meetune_storage_songs_value">
         <item quantity="one">%1$s · %2$d песня</item>
         <item quantity="few">%1$s · %2$d песни</item>
@@ -191,7 +191,7 @@
     <string name="meetune_downloads_delete_body">Файлы песен будут удалены с этого телефона. Это нельзя отменить.</string>
     <string name="meetune_downloads_deleted">Удалено загрузок: %1$d</string>
     <string name="meetune_downloads_none_coming">Ничего не скачивается</string>
-    <string name="meetune_discover">MeeTune Reels</string>
+    <string name="meetune_discover">MeuTune Reels</string>
     <string name="meetune_discover_summary">Листайте песни, подобранные для вас</string>
     <string name="meetune_discover_empty">Пока нечего открыть. Проверьте подключение и попробуйте снова.</string>
     <string name="meetune_discover_next">Следующая песня</string>
@@ -212,19 +212,19 @@
         <item quantity="many">%1$d треков сохранено, %2$s</item>
         <item quantity="other">%1$d трека сохранено, %2$s</item>
     </plurals>
-    <string name="meetune_stats_hero_label">в MeeTune сегодня</string>
+    <string name="meetune_stats_hero_label">в MeuTune сегодня</string>
     <string name="meetune_stats_listened">Прослушано</string>
-    <string name="meetune_stats_day">%1$s: %2$s в MeeTune, прослушано %3$s, песен: %4$s</string>
+    <string name="meetune_stats_day">%1$s: %2$s в MeuTune, прослушано %3$s, песен: %4$s</string>
     <string name="meetune_sleep_idle">Таймер сна · %1$d мин</string>
     <string name="meetune_sleep_running">Таймер сна · %1$s</string>
     <string name="meetune_plain_lyrics_hint">Есть текст песни</string>
     <string name="meetune_lyrics_coming">Текст загружается…</string>
-    <string name="meetune_widget_square">Обложка MeeTune</string>
+    <string name="meetune_widget_square">Обложка MeuTune</string>
     <string name="meetune_widget_square_desc">Обложка песни с кнопками управления</string>
-    <string name="meetune_widget_pill">Капсула MeeTune</string>
+    <string name="meetune_widget_pill">Капсула MeuTune</string>
     <string name="meetune_widget_pill_desc">Узкая капсула с песней и перемешиванием</string>
     <string name="meetune_set_widgets">Виджеты</string>
-    <string name="meetune_widgets_note">Удерживайте главный экран, нажмите «Виджеты» и выберите MeuTube, чтобы добавить «Обложку MeeTune» или «Капсулу MeeTune». Когда ничего не играет, они показывают последнюю песню на паузе там, где вы остановились.</string>
+    <string name="meetune_widgets_note">Удерживайте главный экран, нажмите «Виджеты» и выберите MeuTube, чтобы добавить «Обложку MeuTune» или «Капсулу MeuTune». Когда ничего не играет, они показывают последнюю песню на паузе там, где вы остановились.</string>
     <string name="meetune_because_played">Потому что вы слушали</string>
     <string name="meetune_liked_account">Аккаунт</string>
     <string name="meetune_local_folders">Папки с музыкой на телефоне</string>
@@ -301,7 +301,7 @@
     <string name="meetune_mini_like">Лайк в мини-плеере</string>
     <string name="meetune_mini_like_summary">Сердечко рядом с паузой на панели песни. Если выкл., остаются только воспроизведение и пауза</string>
     <string name="meetune_player_style">Стиль плеера</string>
-    <string name="meetune_player_style_meetune">Стиль MeeTune</string>
+    <string name="meetune_player_style_meetune">Стиль MeuTune</string>
     <string name="meetune_player_style_glacier">Стиль Glacier</string>
     <string name="meetune_player_style_glastic">Стиль Glastic Glacier</string>
     <string name="meetune_cust_player">Плеер</string>
@@ -309,7 +309,7 @@
     <string name="meetune_cust_player_shows">Что показывать</string>
     <string name="meetune_cust_player_buttons">Нижние кнопки</string>
     <string name="meetune_cust_brand">Название и шрифт</string>
-    <string name="meetune_cust_brand_summary">Название MeeTune на Главной, его подпись и шрифт приложения</string>
+    <string name="meetune_cust_brand_summary">Название MeuTune на Главной, его подпись и шрифт приложения</string>
     <string name="meetune_cust_home">Главная и мини-плеер</string>
     <string name="meetune_cust_home_summary">Быстрый набор, сердечко на панели песни, значок на главном экране</string>
     <string name="meetune_cust_effects">Эффекты</string>
@@ -323,28 +323,28 @@
     <string name="meetune_player_format_summary">Кодек, битрейт и частота дискретизации под громкостью. Нажатие показывает, где играет песня</string>
     <string name="meetune_connect_car">Подключить к машине</string>
     <string name="meetune_karaoke">Караоке</string>
-    <string name="meetune_karaoke_name">MeeTune AI Karaoke</string>
-    <string name="meetune_karaoke_beta">MeeTune AI Karaoke (бета)</string>
+    <string name="meetune_karaoke_name">MeuTune AI Karaoke</string>
+    <string name="meetune_karaoke_beta">MeuTune AI Karaoke (бета)</string>
     <string name="meetune_karaoke_beta_detail">%1$s · бета</string>
-    <string name="meetune_karaoke_on_snack">MeeTune AI Karaoke включено. Голос удаляется, песня скоро начнётся</string>
+    <string name="meetune_karaoke_on_snack">MeuTune AI Karaoke включено. Голос удаляется, песня скоро начнётся</string>
     <string name="meetune_karaoke_preparing">Удаление голоса…</string>
     <string name="meetune_karaoke_off_snack">Караоке выключено</string>
     <string name="meetune_karaoke_off_title">Выключить караоке?</string>
     <string name="meetune_karaoke_off_message">Песня снова зазвучит с вокалом.</string>
     <string name="meetune_karaoke_off_action">Выключить</string>
     <string name="meetune_karaoke_download">Загрузить, %1$d МБ</string>
-    <string name="meetune_karaoke_download_message">Чтобы удалять голос, MeeTune один раз загружает модель YkAI (%1$d МБ). Она работает на телефоне, ничего не отправляется. MeeTune AI Karaoke в бета-версии и может удалять не каждый голос.\n\nМодель YkAI можно удалить в любой момент в настройках MeeTune.</string>
-    <string name="meetune_karaoke_downloading_snack">Загрузка MeeTune AI Karaoke</string>
-    <string name="meetune_karaoke_still_downloading">MeeTune AI Karaoke ещё загружается</string>
-    <string name="meetune_karaoke_download_failed">Не удалось загрузить MeeTune AI Karaoke. Проверьте подключение и попробуйте снова</string>
-    <string name="meetune_karaoke_load_failed">Не удалось запустить MeeTune AI Karaoke. Попробуйте снова</string>
-    <string name="meetune_karaoke_note">MeeTune AI Karaoke работает на телефоне. Ничего не отправляется. Включается в меню плеера.</string>
+    <string name="meetune_karaoke_download_message">Чтобы удалять голос, MeuTune один раз загружает модель YkAI (%1$d МБ). Она работает на телефоне, ничего не отправляется. MeuTune AI Karaoke в бета-версии и может удалять не каждый голос.\n\nМодель YkAI можно удалить в любой момент в настройках MeuTune.</string>
+    <string name="meetune_karaoke_downloading_snack">Загрузка MeuTune AI Karaoke</string>
+    <string name="meetune_karaoke_still_downloading">MeuTune AI Karaoke ещё загружается</string>
+    <string name="meetune_karaoke_download_failed">Не удалось загрузить MeuTune AI Karaoke. Проверьте подключение и попробуйте снова</string>
+    <string name="meetune_karaoke_load_failed">Не удалось запустить MeuTune AI Karaoke. Попробуйте снова</string>
+    <string name="meetune_karaoke_note">MeuTune AI Karaoke работает на телефоне. Ничего не отправляется. Включается в меню плеера.</string>
     <string name="meetune_karaoke_not_downloaded">Не загружено, %1$d МБ</string>
     <string name="meetune_karaoke_model">Модель YkAI</string>
-    <string name="meetune_karaoke_model_hint">ИИ-модель, которая удаляет голос для MeeTune AI Karaoke. Загружается один раз, работает на телефоне, удалить её можно здесь в любой момент.</string>
+    <string name="meetune_karaoke_model_hint">ИИ-модель, которая удаляет голос для MeuTune AI Karaoke. Загружается один раз, работает на телефоне, удалить её можно здесь в любой момент.</string>
     <string name="meetune_karaoke_downloaded">Загружено</string>
     <string name="meetune_karaoke_delete_label">Удалить модель YkAI</string>
-    <string name="meetune_karaoke_delete_message">Удалить модель YkAI? MeeTune AI Karaoke выключится, пока вы не загрузите её снова.</string>
+    <string name="meetune_karaoke_delete_message">Удалить модель YkAI? MeuTune AI Karaoke выключится, пока вы не загрузите её снова.</string>
     <string name="meetune_karaoke_delete_failed">Не удалось удалить караоке. Попробуйте снова</string>
     <string name="meetune_spatial">Пространственный звук</string>
     <string name="meetune_spatial_off_summary">Песни в том виде, в каком записаны</string>
@@ -411,10 +411,10 @@
         <item>Исполняемая строка светится цветом обложки</item>
         <item>Строки тускнеют тем сильнее, чем дальше они от исполняемой</item>
     </string-array>
-    <string name="meetune_smooth_switch_hint">Песни меняются медленно? Выключите «Плавную смену песен» в настройках MeeTune</string>
+    <string name="meetune_smooth_switch_hint">Песни меняются медленно? Выключите «Плавную смену песен» в настройках MeuTune</string>
     <string name="meetune_speed_dial_summary">«Слушать снова» на Главной в виде страниц квадратных плиток, по девять сразу</string>
     <string name="meetune_home_shortcut">Добавить на главный экран</string>
-    <string name="meetune_home_shortcut_summary">Значок MeeTune, который сразу открывает MeeTune. Он также есть в меню, если удерживать значок MeuTube.</string>
+    <string name="meetune_home_shortcut_summary">Значок MeuTune, который сразу открывает MeuTune. Он также есть в меню, если удерживать значок MeuTube.</string>
     <string name="meetune_set_playback">Воспроизведение</string>
     <string name="meetune_set_canvas">Canvas</string>
     <string name="meetune_canvas">Canvas</string>
@@ -481,7 +481,7 @@
     <string name="meetune_exported">Библиотека экспортирована</string>
     <string name="meetune_export_failed">Не удалось записать файл</string>
     <string name="meetune_imported">Импортировано плейлистов: %1$d, сохранённых страниц: %2$d</string>
-    <string name="meetune_import_failed">Этот файл не является библиотекой MeeTune</string>
+    <string name="meetune_import_failed">Этот файл не является библиотекой MeuTune</string>
     <string name="meetune_spotify_import">Импорт из Spotify</string>
     <string name="meetune_spotify_import_summary">Скопировать сюда ваши плейлисты Spotify, сопоставив их с песнями YouTube Music. Сначала нужно войти в Spotify</string>
     <string name="meetune_spotify_loading">Чтение ваших плейлистов Spotify</string>
@@ -507,7 +507,7 @@
     <string name="meetune_spotify_not_linked">Не подключено. Нажмите, чтобы войти</string>
     <string name="meetune_spotify_old_webview">Странице входа Spotify нужна более новая версия Android System WebView. На этом телефоне версия %1$d. Обновите её и попробуйте снова.</string>
     <string name="meetune_spotify_update_webview">Обновить</string>
-    <string name="meetune_addons_note">Дополнения связывают MeeTune с другими сервисами. Они неофициальные, только для чтения и могут перестать работать, если эти сервисы изменятся.</string>
+    <string name="meetune_addons_note">Дополнения связывают MeuTune с другими сервисами. Они неофициальные, только для чтения и могут перестать работать, если эти сервисы изменятся.</string>
     <string name="meetune_hints">Что это делает</string>
     <string name="meetune_car_unlike">Убрать из понравившихся</string>
     <string name="meetune_car_shuffle_off">Перемешивание выкл.</string>
@@ -528,9 +528,9 @@
     <string name="meetune_car_autoplay_summary">Когда выбранные песни закончатся, продолжат играть похожие.</string>
     <string name="meetune_car_lyrics">Текст на экране машины</string>
     <string name="meetune_car_lyrics_summary">Исполняемая строка показывается вместо названия песни. В плеере машины есть такой же переключатель.</string>
-    <string name="meetune_car_note">В машине используется ваше качество потока. Скажите «Окей, Google, включи мои любимые песни в MeeTune» (или мои загрузки, недавние, мой микс или любую песню или исполнителя).</string>
-    <string name="meetune_car_show">Показывать MeeTune в Android Auto</string>
-    <string name="meetune_car_show_summary">Android Auto скрывает приложения не из Play Маркета, пока вы их не разрешите. Нажмите здесь, чтобы открыть его настройки, прокрутите вниз и нажмите «Версия» около 10 раз, затем откройте меню с тремя точками, «Настройки для разработчиков» и включите «Неизвестные источники». Переподключитесь к машине, и MeeTune появится рядом с другими музыкальными приложениями.</string>
+    <string name="meetune_car_note">В машине используется ваше качество потока. Скажите «Окей, Google, включи мои любимые песни в MeuTune» (или мои загрузки, недавние, мой микс или любую песню или исполнителя).</string>
+    <string name="meetune_car_show">Показывать MeuTune в Android Auto</string>
+    <string name="meetune_car_show_summary">Android Auto скрывает приложения не из Play Маркета, пока вы их не разрешите. Нажмите здесь, чтобы открыть его настройки, прокрутите вниз и нажмите «Версия» около 10 раз, затем откройте меню с тремя точками, «Настройки для разработчиков» и включите «Неизвестные источники». Переподключитесь к машине, и MeuTune появится рядом с другими музыкальными приложениями.</string>
     <string name="meetune_player_style_minimal">Стиль Minimal</string>
     <string name="meetune_player_appearance">Вид плеера</string>
     <string name="meetune_player_appearance_summary">Тема, полоса и расположение плеера</string>
@@ -553,7 +553,7 @@
     <string name="meetune_min_no_handle">Скрыть ручку плеера</string>
     <string name="meetune_filter_addons">Дополнения</string>
     <string name="meetune_sources">Источники музыки</string>
-    <string name="meetune_sources_note">Вставьте ссылку на дополнение, чтобы слушать музыку со своего сервера или из другого источника. Подходят дополнения для BitChord. Песни, которые есть в дополнении, играют из него, а всё остальное по-прежнему из YouTube Music. Некоторые дополнения добавляют тексты или сведения о песнях. Нажмите на дополнение, чтобы открыть его настройки. В MeeTune нет встроенных источников, поэтому добавляйте только те, которым доверяете: они видят, что вы ищете и слушаете.</string>
+    <string name="meetune_sources_note">Вставьте ссылку на дополнение, чтобы слушать музыку со своего сервера или из другого источника. Подходят дополнения для BitChord. Песни, которые есть в дополнении, играют из него, а всё остальное по-прежнему из YouTube Music. Некоторые дополнения добавляют тексты или сведения о песнях. Нажмите на дополнение, чтобы открыть его настройки. В MeuTune нет встроенных источников, поэтому добавляйте только те, которым доверяете: они видят, что вы ищете и слушаете.</string>
     <string name="meetune_source_add">Добавить источник</string>
     <string name="meetune_source_add_summary">Вставьте ссылку на дополнение</string>
     <string name="meetune_source_add_button">Добавить</string>

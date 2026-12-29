@@ -5,7 +5,7 @@
     <string name="mobile_player_back">Back</string>
     <string name="mobile_player_minimize">Minimize</string>
     <string name="mobile_player_audio_only">Audio only</string>
-    <string name="mobile_player_open_meetune">Open in MeeTune</string>
+    <string name="mobile_player_open_meetune">Open in MeuTune</string>
     <string name="mobile_player_audio_off">Video on</string>
     <string name="mobile_player_play">Play</string>
     <string name="mobile_player_pause">Pause</string>
@@ -456,7 +456,7 @@
     <string name="mobile_accounts_sign_in_again">Sign in again to use it everywhere</string>
     <string name="mobile_accounts_sign_in_first">Sign in to %1$s first</string>
     <string name="mobile_accounts_sign_in_again_title">Sign in again</string>
-    <string name="mobile_accounts_sign_in_again_why">For a better experience, MeuTube now has one sign-in instead of two. Sign in again once, and comments, live chat and MeeTune use your account too.</string>
+    <string name="mobile_accounts_sign_in_again_why">For a better experience, MeuTube now has one sign-in instead of two. Sign in again once, and comments, live chat and MeuTune use your account too.</string>
     <string name="mobile_accounts_sign_in_again_button">Sign in</string>
     <string name="mobile_accounts_close_in">Close (%1$d)</string>
     <string name="mobile_accounts_sign_out_title">Sign out?</string>
@@ -574,7 +574,7 @@
     <string name="mobile_cast_direct_no_wifi">Direct cast needs the phone and TV on the same Wi-Fi</string>
     <string name="mobile_cast_link_code">Link with TV code</string>
     <string name="mobile_cast_car">Car</string>
-    <string name="mobile_cast_car_subtitle">MeeTune carries on in the car</string>
+    <string name="mobile_cast_car_subtitle">MeuTune carries on in the car</string>
     <string name="mobile_cast_car_playing">Playing in the car</string>
     <string name="mobile_cast_link_code_subtitle">Works with YouTube and MeuTube TV / SmartTube TV</string>
     <string name="mobile_cast_code_hint">12-digit code</string>
@@ -869,7 +869,7 @@
     <string name="mobile_about_credit_tr">Turkish translation (#569)</string>
     <string name="mobile_about_credit_zh_cn">Simplified Chinese translation (#594)</string>
     <string name="mobile_about_credit_lyrics">Lyrics that wrap to fit the screen, download menu fix (#584, #560)</string>
-    <string name="mobile_about_credit_history">Restore last session, and fixes for History removal, MeeTune likes, the media notification and Shorts links (#693, #691, #690, #688, #716)</string>
+    <string name="mobile_about_credit_history">Restore last session, and fixes for History removal, MeuTune likes, the media notification and Shorts links (#693, #691, #690, #688, #716)</string>
     <string name="mobile_about_credit_vi">Vietnamese translation and changelog (#315)</string>
     <string name="mobile_about_credit_signin">Web account sign-in fix for regions YouTube refuses (#422)</string>
     <string name="mobile_about_credit_storage">Smaller caches on phones low on storage or memory (#434)</string>

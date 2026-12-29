@@ -432,11 +432,11 @@
     <string name="mobile_settings_transfer_share_text">إعداداتي في MeuTube. في MeuTube: الإعدادات &gt; النسخ الاحتياطي &gt; استيراد الإعدادات من ملف</string>
     <string name="mobile_settings_transfer_import">استيراد الإعدادات من ملف</string>
     <string name="mobile_settings_transfer_import_summary">تحميل ملف إعدادات حفظته أو أرسله صديق</string>
-    <string name="mobile_settings_transfer_import_confirm">ستُستبدل إعداداتك بإعدادات الملف ويُعاد تشغيل MeuTube. تبقى حساباتك وسجلّ المشاهدة والتنزيلات وكلمات المرور كما هي. وتُضاف قوائم تشغيل MeeTune الموجودة في الملف إلى قوائمك.</string>
+    <string name="mobile_settings_transfer_import_confirm">ستُستبدل إعداداتك بإعدادات الملف ويُعاد تشغيل MeuTube. تبقى حساباتك وسجلّ المشاهدة والتنزيلات وكلمات المرور كما هي. وتُضاف قوائم تشغيل MeuTune الموجودة في الملف إلى قوائمك.</string>
     <string name="mobile_settings_transfer_import_button">استيراد</string>
     <string name="mobile_settings_transfer_include">ما يُضمَّن</string>
     <string name="mobile_settings_transfer_meetube">إعدادات MeuTube</string>
-    <string name="mobile_settings_transfer_meetune">إعدادات MeeTune وقوائم التشغيل</string>
+    <string name="mobile_settings_transfer_meetune">إعدادات MeuTune وقوائم التشغيل</string>
     <string name="mobile_settings_transfer_both">كلاهما</string>
     <string name="mobile_settings_transfer_saved">تم حفظ الإعدادات</string>
     <string name="mobile_settings_transfer_imported">تم استيراد الإعدادات. جارٍ إعادة تشغيل MeuTube</string>
@@ -502,7 +502,7 @@
     <string name="mobile_settings_seek_preview_quality_default">افتراضي</string>
     <string name="mobile_settings_seek_preview_quality_same">نفس جودة الفيديو</string>
     <string name="mobile_settings_background_play">التشغيل في الخلفية</string>
-    <string name="mobile_settings_background_play_summary">يستمر الصوت عند مغادرة MeuTube أو قفل الشاشة أو إزالته من التطبيقات الأخيرة. عند الإيقاف، يتوقف الفيديو مؤقتًا (تستمر أغاني MeeTune)</string>
+    <string name="mobile_settings_background_play_summary">يستمر الصوت عند مغادرة MeuTube أو قفل الشاشة أو إزالته من التطبيقات الأخيرة. عند الإيقاف، يتوقف الفيديو مؤقتًا (تستمر أغاني MeuTune)</string>
     <string name="mobile_settings_smart_offline">Smart Offline</string>
     <string name="mobile_settings_on">تشغيل</string>
     <string name="mobile_settings_smart_offline_summary">يحفظ عبر Wi-Fi دفعة من الرئيسية أو Shorts أو الاشتراكات أو قوائم التشغيل لمشاهدتها دون اتصال. لا تأتي الدفعة التالية إلا بعد أن تشاهد كل فيديوهات هذه الدفعة أو تحذفها.</string>
@@ -557,7 +557,7 @@
     <string name="mobile_settings_home_effect_sakura_desc">بتلات أزهار الكرز تتساقط خلف البطاقات</string>
     <string name="mobile_settings_home_effect_stars">نجوم</string>
     <string name="mobile_settings_home_effect_stars_desc">سماء هادئة مليئة بنجوم تتلألأ</string>
-    <string name="mobile_settings_home_effect_note">يظهر خلف خلاصاتك وصفحة «أنت» ونتائج البحث في MeuTube وMeeTune، أو في الصفحة الرئيسية فقط. يستهلك قليلًا من البطارية الإضافية، وقد يصبح التمرير أقل سلاسة قليلًا على الهواتف الأقدم. يتوقف عند تفعيل توفير البطارية أو إيقاف رسوم الهاتف المتحركة، ويستريح توهج الأغلفة في MeeTune خلال ذلك.</string>
+    <string name="mobile_settings_home_effect_note">يظهر خلف خلاصاتك وصفحة «أنت» ونتائج البحث في MeuTube وMeeTune، أو في الصفحة الرئيسية فقط. يستهلك قليلًا من البطارية الإضافية، وقد يصبح التمرير أقل سلاسة قليلًا على الهواتف الأقدم. يتوقف عند تفعيل توفير البطارية أو إيقاف رسوم الهاتف المتحركة، ويستريح توهج الأغلفة في MeuTune خلال ذلك.</string>
     <string name="mobile_settings_home_effect_glow_rest">متوقف مؤقتًا أثناء تشغيل تأثير الخلفية، لتبقى الحركة سلسة</string>
     <string name="mobile_settings_home_effect_home_only">في الصفحة الرئيسية فقط</string>
     <string name="mobile_settings_home_effect_home_only_summary">إظهاره في الصفحة الرئيسية في MeuTube وMeeTune فقط، لا في الصفحات الأخرى</string>
@@ -799,9 +799,9 @@
     <string name="mobile_settings_message_pills">الرسائل المنبثقة</string>
     <string name="mobile_settings_message_pills_summary">الرسالة القصيرة في الأسفل بعد الإعجاب أو الحفظ أو التنزيل. عند إيقافها تختفي في كل مكان</string>
     <string name="mobile_settings_restore_session">استعادة الجلسة الأخيرة</string>
-    <string name="mobile_settings_restore_session_summary">إعادة فتح MeuTube أو MeeTune من حيث توقفت، بما في ذلك آخر تبويب أو قائمة تشغيل أو بحث أو فيديو متوقف مؤقتًا</string>
+    <string name="mobile_settings_restore_session_summary">إعادة فتح MeuTube أو MeuTune من حيث توقفت، بما في ذلك آخر تبويب أو قائمة تشغيل أو بحث أو فيديو متوقف مؤقتًا</string>
     <string name="mobile_settings_nav_style">نمط شريط التنقّل</string>
-    <string name="mobile_settings_nav_style_summary">ينطبق أيضًا على شريط التنقّل في MeeTune. انقر على علامة تبويب في المعاينة لترى كيف تتبدّل.</string>
+    <string name="mobile_settings_nav_style_summary">ينطبق أيضًا على شريط التنقّل في MeuTune. انقر على علامة تبويب في المعاينة لترى كيف تتبدّل.</string>
     <string name="mobile_settings_nav_style_meetube">MeuTube</string>
     <string name="mobile_settings_nav_style_glassy">زجاج لامع</string>
     <string name="mobile_settings_nav_style_jelly">هلام بسيط</string>
@@ -829,7 +829,7 @@
     <string name="mobile_settings_seek_thumb_failed">تعذّر استخدام هذه الصورة (5 م.ب كحد أقصى)</string>
     <string name="mobile_settings_mini_type">نوع المشغّل المصغّر</string>
     <string name="mobile_settings_mini_type_pill">كبسولة</string>
-    <string name="mobile_settings_mini_type_pill_desc">مثل MeeTune: مرّر لأسفل فتنطوي بين زرَّي البحث والرئيسية</string>
+    <string name="mobile_settings_mini_type_pill_desc">مثل MeuTune: مرّر لأسفل فتنطوي بين زرَّي البحث والرئيسية</string>
     <string name="mobile_settings_mini_type_default">بطاقة</string>
     <string name="mobile_settings_mini_type_default_desc">بطاقة عائمة. قرّب إصبعيك أو باعدهما لتغيير حجمها</string>
     <string name="mobile_settings_mini_type_minimal">بسيط</string>
@@ -885,7 +885,7 @@
     <string name="mobile_settings_customize_bars">الشريط العلوي</string>
     <string name="mobile_settings_customize_bars_summary">الشرائح واسم التطبيق وإبقاؤه ظاهرًا</string>
     <string name="mobile_settings_customize_nav">شريط التنقّل</string>
-    <string name="mobile_settings_customize_nav_summary">النمط والحجم والزجاج وعلامات التبويب والتوهّج والتسميات، ولـ MeeTune أيضًا</string>
+    <string name="mobile_settings_customize_nav_summary">النمط والحجم والزجاج وعلامات التبويب والتوهّج والتسميات، ولـ MeuTune أيضًا</string>
     <string name="mobile_settings_nav_og_note">لا يدعم وضع OG تخصيص شريط التنقّل: شريطه مثبّت ومسطّح. تعود الإعدادات الباهتة عند إيقاف وضع OG.</string>
     <string name="mobile_settings_video_layout_all">تنسيق الفيديو في كل الصفحات</string>
     <string name="mobile_settings_video_layout_follow">مثل كل الصفحات</string>
@@ -1078,7 +1078,7 @@
     <string name="discord_show_videos">إظهار الفيديوهات</string>
     <string name="discord_show_videos_summary">يشاهد MeuTube</string>
     <string name="discord_show_music">إظهار الموسيقى</string>
-    <string name="discord_show_music_summary">يستمع إلى MeeTune</string>
+    <string name="discord_show_music_summary">يستمع إلى MeuTune</string>
     <string name="discord_note">أثناء التشغيل تعرض حالتك في Discord العنوان والقناة أو الفنان والوقت. وتختفي عند الإيقاف المؤقت.</string>
     <string name="discord_button_watch">المشاهدة على YouTube</string>
     <string name="discord_button_listen">الاستماع على YouTube Music</string>
@@ -1088,7 +1088,7 @@
     <string name="mobile_settings_gemini_key_save">حفظ</string>
     <string name="mobile_settings_gemini_key_clear">إزالة</string>
     <string name="mobile_settings_parts">أجزاء التطبيق</string>
-    <string name="mobile_settings_meetune_on_summary">عند إيقافه لا يعرض MeuTube أي طريق إلى MeeTune: لا مفتاح في الشريط العلوي، ولا «فتح في MeeTune» في المشغّل، ولا اختصاره، وتعمل روابط music.youtube.com هنا</string>
+    <string name="mobile_settings_meetune_on_summary">عند إيقافه لا يعرض MeuTube أي طريق إلى MeuTune: لا مفتاح في الشريط العلوي، ولا «فتح في MeuTune» في المشغّل، ولا اختصاره، وتعمل روابط music.youtube.com هنا</string>
     <string name="mobile_settings_music_videos">الفيديوهات الموسيقية</string>
     <string name="mobile_settings_music_videos_on_summary">عند إيقافها لا تظهر فيديوهات موسيقية في الرئيسية أو البحث، ولا شريحة الموسيقى</string>
     <string name="mobile_settings_shorts_on_summary">عند إيقافها لا تظهر Shorts في أي مكان: لا تبويب Shorts ولا رف الرئيسية ولا شرائح Shorts ولا تبويب Shorts في القنوات، ولا في أي قائمة</string>

@@ -49,8 +49,8 @@
     <string name="setup_blur">Desfoque fosco</string>
     <string name="setup_blur_summary">O que está atrás das barras e dos botões aparece desfocado. Desativado: uma cor lisa, bem mais leve em um celular lento</string>
     <string name="setup_music_title">Seu player de música</string>
-    <string name="setup_music_text">O MeeTune toca suas músicas. Escolha quanto o player mostra e o estilo dele.</string>
-    <string name="setup_music_note">Cada botão e barra tem seu próprio controle nas configurações do MeeTune.</string>
+    <string name="setup_music_text">O MeuTune toca suas músicas. Escolha quanto o player mostra e o estilo dele.</string>
+    <string name="setup_music_note">Cada botão e barra tem seu próprio controle nas configurações do MeuTune.</string>
     <string name="setup_player_minimal">Mínimo</string>
     <string name="setup_player_minimal_text">Só a capa, a música e os controles. Sem barra de volume nem detalhes da música</string>
     <string name="setup_player_essentials">Essencial</string>

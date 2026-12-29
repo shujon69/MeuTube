@@ -294,7 +294,7 @@ public final class MeeTuneLibrary {
             for (int n; (n = in.read(buffer)) > 0 && bytes.size() < 20 * 1024 * 1024; ) bytes.write(buffer, 0, n);
         }
         JSONObject theirs = new JSONObject(bytes.toString("UTF-8"));
-        if (theirs.optInt("meetune_library") != 1) throw new JSONException("not a MeeTune library");
+        if (theirs.optInt("meetune_library") != 1) throw new JSONException("not a MeuTune library");
         return merge(c, theirs);
     }
 
@@ -358,7 +358,7 @@ public final class MeeTuneLibrary {
                             .addToPlaylistObserve(list.getPlaylistId(), song.videoId).ignoreElements().blockingAwait();
                     added++;
                 } catch (RuntimeException e) { // one refused: the others still go in
-                    android.util.Log.w("MeeTune", song.videoId + " not added: " + e);
+                    android.util.Log.w("MeuTune", song.videoId + " not added: " + e);
                 }
             }
             MusicApi.forget(a, "VL" + list.getPlaylistId());

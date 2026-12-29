@@ -49,8 +49,8 @@
     <string name="setup_blur">Buzlu bulanıklık</string>
     <string name="setup_blur_summary">Çubukların ve düğmelerin arkası bulanık görünür. Kapalı: düz bir renk, yavaş telefonda çok daha hafif</string>
     <string name="setup_music_title">Müzik oynatıcınız</string>
-    <string name="setup_music_text">MeeTune müziğinizi çalar. Oynatıcının ne kadarını göstereceğini ve stilini seçin.</string>
-    <string name="setup_music_note">Her düğmenin ve çubuğun MeeTune ayarlarında kendi anahtarı vardır.</string>
+    <string name="setup_music_text">MeuTune müziğinizi çalar. Oynatıcının ne kadarını göstereceğini ve stilini seçin.</string>
+    <string name="setup_music_note">Her düğmenin ve çubuğun MeuTune ayarlarında kendi anahtarı vardır.</string>
     <string name="setup_player_minimal">Minimal</string>
     <string name="setup_player_minimal_text">Yalnızca kapak, şarkı ve denetimler. Ses çubuğu veya şarkı ayrıntıları yok</string>
     <string name="setup_player_essentials">Temel</string>

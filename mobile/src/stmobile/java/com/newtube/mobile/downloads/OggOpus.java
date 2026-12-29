@@ -172,7 +172,7 @@ final class OggOpus {
         ByteArrayOutputStream b = new ByteArrayOutputStream();
         byte[] magic = "OpusTags".getBytes(StandardCharsets.US_ASCII);
         b.write(magic, 0, magic.length);
-        text(b, "MeeTube");
+        text(b, "MeuTube");
         le32(b, count);
         b.write(list.toByteArray(), 0, list.size());
         return b.toByteArray();

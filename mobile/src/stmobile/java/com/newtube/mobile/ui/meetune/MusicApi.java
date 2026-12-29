@@ -203,7 +203,7 @@ final class MusicApi {
             try {
                 restOfLibrary(context, response);
             } catch (Exception e) { // what came on the first page still shows
-                android.util.Log.w("MeeTune", "library: rest not loaded: " + e);
+                android.util.Log.w("MeuTune", "library: rest not loaded: " + e);
                 whole = false;
             }
         }

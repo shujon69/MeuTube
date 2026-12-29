@@ -33,12 +33,12 @@ ABIS = ["arm64-v8a", "armeabi-v7a", "x86"]
 SKIP_SECTIONS = re.compile(r"still limited|behind the scenes|todav[ií]a limitad|sigue limitad|entre bastidores",
                            re.IGNORECASE)
 MAX_LINES_PER_VERSION = 6
-BRAND = re.compile(r"\bMee(?:Tune|Tube)\w*")  # MeeTune, MeeTuneMix, MeeTube: never translated
+BRAND = re.compile(r"\bMeu(?:Tune|Tube)\w*")  # MeuTune, MeeTuneMix, MeuTube: never translated
 # The last line of the newest version's notes in the update sheet and "What's new".
 SUPPORT_LINES = {
-    "en": "If MeeTube makes your day a little better, please consider buying me a coffee (sudo brew coffee in About). "
+    "en": "If MeuTube makes your day a little better, please consider buying me a coffee (sudo brew coffee in About). "
           "It keeps the updates coming. No pressure at all, thank you for being here ❤️",
-    "es": "Si MeeTube te alegra un poco el día, considera invitarme a un café (sudo brew coffee en Acerca de). "
+    "es": "Si MeuTube te alegra un poco el día, considera invitarme a un café (sudo brew coffee en Acerca de). "
           "Así siguen llegando las actualizaciones. Sin ninguna presión, gracias por estar aquí ❤️",
 }
 
@@ -62,7 +62,7 @@ def app_languages():
 
 def translate(lines, target):
     """lines in target, one for one, or None when Google Translate fails or merges lines."""
-    # The names go through as __0__, __1__: translated, MeeTune came back "MeetTune" in Spanish and
+    # The names go through as __0__, __1__: translated, MeuTune came back "MeetTune" in Spanish and
     # "PoznajTuneMix" in Polish.
     names = []
 
