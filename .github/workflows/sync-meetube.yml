@@ -47,4 +47,4 @@ jobs:
           UP=$(git rev-parse --short upstream/main)
           git commit -m "Sync with yashoncode/meetube@$UP (MeeTube, GPLv3)"
           git push origin HEAD:main
-          echo "Imported upstream commit $UP" >> "$GITHUB_STEP_SUMMARY"
+          echo "Imported upstream commit $UP into ${{ github.repository }}" >> "$GITHUB_STEP_SUMMARY"
