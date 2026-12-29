@@ -1,6 +1,9 @@
 # Imports the full yashoncode/meetube (MeeTube, GPLv3) codebase into this repo,
 # including submodule references (SharedModules, MediaServiceCore).
 # Run it again any time to pull the latest upstream changes.
+# Workflow files are kept as-is: GITHUB_TOKEN may not create/update workflows,
+# so if upstream changes its workflows a warning is printed and they must be
+# updated manually.
 name: Sync MeeTube upstream
 
 on:
@@ -23,10 +26,13 @@ jobs:
           set -eu
           git remote add upstream https://github.com/yashoncode/meetube
           git fetch --depth 1 upstream main
-          cp .github/workflows/sync-meetube.yml "$RUNNER_TEMP/sync-meetube.yml"
+          cp -r .github/workflows "$RUNNER_TEMP/workflows"
           git read-tree -u --reset upstream/main
-          mkdir -p .github/workflows
-          cp "$RUNNER_TEMP/sync-meetube.yml" .github/workflows/sync-meetube.yml
+          if ! diff -rq .github/workflows "$RUNNER_TEMP/workflows" >/dev/null 2>&1; then
+            echo "::warning::Upstream workflow files differ from this repo's; update them manually (GITHUB_TOKEN cannot push workflow files)."
+          fi
+          rm -rf .github/workflows
+          cp -r "$RUNNER_TEMP/workflows" .github/workflows
           git add -A
 
       - name: Commit and push
