@@ -1,0 +1,35 @@
+# Creates and pushes a release tag (e.g. v3.9.0) at the current main HEAD.
+# The Release workflow builds the signed APKs from that tag.
+name: Make release tag
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag to create, e.g. v3.9.0
+        required: true
+        default: v3.9.0
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create and push tag
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          TAG="${{ inputs.tag }}"
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            echo "Tag $TAG already exists." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git tag -a "$TAG" -m "MeeTube $TAG"
+          git push origin "$TAG"
+          echo "Created tag $TAG at $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
