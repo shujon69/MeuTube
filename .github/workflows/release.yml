@@ -1,46 +1,83 @@
-# Builds the signed MeuTube APKs.
-# - Push a tag vX.Y.Z (matching build.gradle's stmobile versionName "X.Y.Z Name" and the top
-#   CHANGELOG.md entry): publishes the GitHub release "MeuTube X.Y.Z Name" with the APKs and
-#   meetube.json for the in-app updater. Its notes are a download table, then the changelog entry.
-# It can also be run by hand: pick the vX.Y.Z tag (not a branch) under "Use workflow from".
-# Secrets: SIGNING_KEY (the .jks, base64), KEY_STORE_PASSWORD, ALIAS, KEY_PASSWORD. Every release
-# must use the same key or installed apps refuse the update.
+
+# Builds and publishes signed MeuTube APKs.
+#
+# Push tag vX.Y.Z to publish a GitHub Release.
+# Version must match build.gradle and CHANGELOG.md.
+#
+# Required secrets:
+# SIGNING_KEY
+# KEY_STORE_PASSWORD
+# ALIAS
+# KEY_PASSWORD
+
 name: Release
 
 on:
   workflow_dispatch:
+
   push:
-    tags: [ "v*" ]
+    tags:
+      - "v*"
 
 permissions:
   contents: write
-  actions: write # starts the Badges workflow
+  actions: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
+    name: Build and Publish MeuTube
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      actions: write
+
     steps:
+
+      # 1. Checkout repository
       - name: Checkout
-        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
         with:
           submodules: recursive
+          fetch-depth: 0
 
+      # 2. Setup Java
       - name: Set up JDK 21
-        uses: actions/setup-java@be666c2fcd27ec809703dec50e508c2fdc7f6654 # v5.2.0
+        uses: actions/setup-java@be666c2fcd27ec809703dec50e508c2fdc7f6654
         with:
-          java-version: '21'
-          distribution: 'temurin'
-          cache: 'gradle'
+          java-version: "21"
+          distribution: temurin
+          cache: gradle
 
-      - name: Signing key
+      # 3. Configure signing
+      - name: Configure signing key
         env:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
           ALIAS: ${{ secrets.ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+
         run: |
-          if [ -z "$SIGNING_KEY" ]; then echo "::error::SIGNING_KEY secret is missing"; exit 1; fi
+          set -euo pipefail
+
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::SIGNING_KEY is missing"
+            exit 1
+          fi
+
+          if [ -z "$KEY_STORE_PASSWORD" ] || [ -z "$ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::Signing credentials are incomplete"
+            exit 1
+          fi
+
           echo "$SIGNING_KEY" | base64 --decode > "$RUNNER_TEMP/release.jks"
+
+          test -s "$RUNNER_TEMP/release.jks"
+
           {
             echo "storeFile=$RUNNER_TEMP/release.jks"
             echo "storePassword=$KEY_STORE_PASSWORD"
@@ -48,47 +85,177 @@ jobs:
             echo "keyPassword=$KEY_PASSWORD"
           } > keystore.properties
 
-      - name: Build
+      # 4. Build signed APKs
+      - name: Build Release APKs
         run: |
+          set -euo pipefail
           chmod +x gradlew
-          ./gradlew :mobile:assembleStmobileRelease
+          ./gradlew :mobile:assembleStmobileRelease --stacktrace
 
+      # 5. Collect APK files
       - name: Collect APKs
         id: meta
+        shell: bash
         run: |
-          mkdir dist
-          cp mobile/build/outputs/renamed_apks/stmobileRelease/*.apk dist/
-          ls -l dist
-          # The stmobile flavor's versionName, e.g. "3.2.0 Rebirth" (defaultConfig's comes first). It's the
-          # last quoted name on the line, after the betas' -PbetaVersion ternary.
-          name=$(grep -oP 'versionName\b.*"\K[0-9]+\.[0-9]+\.[0-9]+[^"]*' mobile/build.gradle | tail -n 1)
-          if [ -z "$name" ]; then echo "::error::no X.Y.Z versionName in mobile/build.gradle"; exit 1; fi
-          echo "name=$name" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
 
-      - name: Publish release
+          mkdir -p dist
+
+          APK_DIR="mobile/build/outputs/renamed_apks/stmobileRelease"
+
+          if [ ! -d "$APK_DIR" ]; then
+            echo "::error::APK output directory not found: $APK_DIR"
+            find mobile/build/outputs -type f -name "*.apk" || true
+            exit 1
+          fi
+
+          cp "$APK_DIR"/*.apk dist/
+
+          if ! ls dist/*.apk >/dev/null 2>&1; then
+            echo "::error::No APK files found"
+            exit 1
+          fi
+
+          echo "Built APKs:"
+          ls -lh dist/
+
+          NAME=$(grep -oP 'versionName\b.*"\K[0-9]+\.[0-9]+\.[0-9]+[^"]*' mobile/build.gradle | tail -n 1)
+
+          if [ -z "$NAME" ]; then
+            echo "::error::Could not detect versionName"
+            exit 1
+          fi
+
+          echo "Detected version: $NAME"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+
+      # 6. Validate tag
+      - name: Validate release tag
         if: startsWith(github.ref, 'refs/tags/v')
         env:
-          GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
           NAME: ${{ steps.meta.outputs.name }}
         run: |
-          # Fails unless the tag, build.gradle and CHANGELOG.md agree on the version.
-          python3 tools/update_manifest.py --tag "$TAG" --dist dist --out dist/meetube.json
-          # Release notes: which APK to pick, then this version's CHANGELOG.md section without its heading.
-          awk -v h="## $NAME" '$0 == h {on=1; next} on && /^## / {exit} on' CHANGELOG.md > changes.md
-          test -s changes.md
-          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/MeuTube_${TAG#v}"
+          set -euo pipefail
+
+          VERSION="${NAME%% *}"
+          EXPECTED="v$VERSION"
+
+          if [ "$TAG" != "$EXPECTED" ]; then
+            echo "::error::Tag $TAG does not match build version $EXPECTED"
+            exit 1
+          fi
+
+          echo "Version validation successful: $TAG"
+
+      # 7. Generate updater manifest
+      - name: Generate updater manifest
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+
+          python3 tools/update_manifest.py \
+            --tag "$TAG" \
+            --dist dist \
+            --out dist/meetube.json
+
+          if [ ! -s dist/meetube.json ]; then
+            echo "::error::Manifest generation failed"
+            exit 1
+          fi
+
+          echo "Manifest generated successfully"
+
+      # 8. Prepare release notes
+      - name: Prepare release notes
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          NAME: ${{ steps.meta.outputs.name }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+
+          awk -v h="## $NAME" '
+            $0 == h { found=1; next }
+            found && /^## / { exit }
+            found { print }
+          ' CHANGELOG.md > changes.md
+
+          if [ ! -s changes.md ]; then
+            echo "::error::CHANGELOG.md entry missing for $NAME"
+            exit 1
+          fi
+
+          URL="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/MeuTube_${TAG#v}"
+
           {
             echo "### Download"
             echo
             echo "| Your phone | APK |"
             echo "| :-- | :-- |"
-            echo "| **Most phones** | [arm64-v8a](${url}_arm64-v8a.apk) |"
-            echo "| **Low end phones** (older or 32-bit) | [armeabi-v7a](${url}_armeabi-v7a.apk) |"
-            echo "| **Universal** (not sure? this one works on all) | [universal](${url}_universal.apk) |"
+            echo "| **Most phones** | [arm64-v8a](${URL}_arm64-v8a.apk) |"
+            echo "| **Low end phones** | [armeabi-v7a](${URL}_armeabi-v7a.apk) |"
+            echo "| **Universal** | [universal](${URL}_universal.apk) |"
             echo
             cat changes.md
           } > notes.md
-          gh release create "$TAG" dist/* --title "MeuTube $NAME" --notes-file notes.md --target "$GITHUB_SHA"
-          # A release made with this token never fires release: published elsewhere, so start Badges ourselves.
-          gh workflow run badges.yml --ref main || echo "::warning::could not start the Badges workflow"
+
+      # 9. Publish GitHub Release
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          NAME: ${{ steps.meta.outputs.name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Publishing $TAG..."
+
+          gh auth status
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+
+            echo "Existing release found. Updating assets..."
+
+            gh release upload "$TAG" dist/* --clobber
+
+            gh release edit "$TAG" \
+              --title "MeuTube $NAME" \
+              --notes-file notes.md
+
+          else
+
+            echo "Creating new release..."
+
+            gh release create "$TAG" \
+              dist/* \
+              --title "MeuTube $NAME" \
+              --notes-file notes.md \
+              --target "$GITHUB_SHA"
+
+          fi
+
+          echo "GitHub Release published successfully!"
+
+      # 10. Start Badges workflow
+      - name: Start Badges workflow
+        if: startsWith(github.ref, 'refs/tags/v')
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run badges.yml --ref main
+
+      # 11. Upload build artifacts
+      - name: Upload APK artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: MeuTube-APKs
+          path: dist/
+          if-no-files-found: ignore
+          retention-days: 14
