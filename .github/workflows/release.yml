@@ -2,12 +2,13 @@
 # - Push a tag vX.Y.Z (matching build.gradle's stmobile versionName "X.Y.Z Name" and the top
 #   CHANGELOG.md entry): publishes the GitHub release "MeeTube X.Y.Z Name" with the APKs and
 #   meetube.json for the in-app updater. Its notes are a download table, then the changelog entry.
-# Nothing else runs it: no manual runs, no pushes, no pull requests.
+# It can also be run by hand: pick the vX.Y.Z tag (not a branch) under "Use workflow from".
 # Secrets: SIGNING_KEY (the .jks, base64), KEY_STORE_PASSWORD, ALIAS, KEY_PASSWORD. Every release
 # must use the same key or installed apps refuse the update.
 name: Release
 
 on:
+  workflow_dispatch:
   push:
     tags: [ "v*" ]
 
