@@ -77,7 +77,7 @@ jobs:
           # Release notes: which APK to pick, then this version's CHANGELOG.md section without its heading.
           awk -v h="## $NAME" '$0 == h {on=1; next} on && /^## / {exit} on' CHANGELOG.md > changes.md
           test -s changes.md
-          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/MeeTube_${TAG#v}"
+          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/MeuTube_${TAG#v}"
           # MeeTube TV ships from yashoncode/meetube-tv under tv-vX.Y.Z tags: the newest non-beta one's universal APK.
           tv_repo=yashoncode/meetube-tv
           tv=$(gh release list --repo "$tv_repo" --exclude-pre-releases --limit 100 --json tagName \
@@ -96,6 +96,6 @@ jobs:
             echo
             cat changes.md
           } > notes.md
-          gh release create "$TAG" dist/* --title "MeeTube $NAME" --notes-file notes.md --target "$GITHUB_SHA"
+          gh release create "$TAG" dist/* --title "MeuTube $NAME" --notes-file notes.md --target "$GITHUB_SHA"
           # A release made with this token never fires release: published elsewhere, so start Badges ourselves.
           gh workflow run badges.yml --ref main || echo "::warning::could not start the Badges workflow"
