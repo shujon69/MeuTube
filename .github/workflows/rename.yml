@@ -1,0 +1,31 @@
+name: Rename to MeuTube
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rename
+        run: |
+          set -eu
+          # App-er bhetore dekha nam
+          find . -path '*/src/*/res/values*/strings*.xml' -print0 | xargs -0 sed -i 's/MeeTube/MeuTube/g'
+          # APK file-er nam
+          sed -i 's/MeeTube_/MeuTube_/g' mobile/build.gradle tools/update_manifest.py
+          # App-er update nijer repo theke
+          sed -i 's#yashoncode/meetube/#shujon69/MyTube/#g' common/src/main/res/values/update_urls.xml
+          sed -i 's#^REPO = "yashoncode/meetube"#REPO = "shujon69/MyTube"#' tools/update_manifest.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Rename app to MeuTube"
+          git push
