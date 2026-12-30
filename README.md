@@ -17,7 +17,7 @@ MeuTube হলো [MeeTube](https://github.com/yashoncode/meetube) (yashoncode �
 পুরো তালিকা: [FEATURES.md](FEATURES.md)
 
 ## Download
-[Releases](https://github.com/shujon69/MyTube/releases) থেকে APK নামান। সেখানে `.apk` ফাইল না থাকলে build এখনো প্রকাশ হয়নি।
+[Releases](https://github.com/shujon69/MeuTube/releases) থেকে APK নামান। সেখানে `.apk` ফাইল না থাকলে build এখনো প্রকাশ হয়নি।
 
 | আপনার ফোন | কোন APK |
 | :-- | :-- |
@@ -35,8 +35,8 @@ Install-এর সময় Play Protect সতর্ক করতে পার�
 Source থেকে build করার নিয়ম: [docs/BUILDING.md](docs/BUILDING.md)
 
 ```bash
-git clone --recursive https://github.com/shujon69/MyTube
-cd MyTube
+git clone --recursive https://github.com/shujon69/MeuTube
+cd MeuTube
 ./gradlew :mobile:assembleStmobileDebug
 ```
 

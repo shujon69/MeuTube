@@ -170,6 +170,9 @@ public final class SettingsPages {
 
         // MEETUBE: no account or coffee rows here - the You tab switches accounts, About thanks.
         rows.add(SettingsRow.header(context.getString(R.string.mobile_settings_group_app)));
+        // MEETUBE(profiles): not ic_settings_account, the search takes that one for the account row.
+        rows.add(SettingsRow.action(R.drawable.ic_mobile_account, context.getString(R.string.profiles_title), null,
+                page -> com.newtube.mobile.ui.profiles.ProfilePickerActivity.openFromSettings(page.requireActivity())));
         rows.add(SettingsRow.page(R.drawable.ic_settings_general, context.getString(R.string.mobile_settings_general),
                 context.getString(R.string.mobile_settings_general_summary), GENERAL));
         rows.add(SettingsRow.page(R.drawable.ic_settings_customize, context.getString(R.string.mobile_settings_customize),
@@ -274,10 +277,6 @@ public final class SettingsPages {
         }
 
         rows.add(SettingsRow.divider());
-        rows.add(SettingsRow.page(R.drawable.ic_about_groups, context.getString(R.string.mobile_about_reporters),
-                context.getString(R.string.mobile_about_reporters_summary), ABOUT_REPORTERS));
-        rows.add(SettingsRow.page(R.drawable.ic_about_handshake, context.getString(R.string.mobile_about_contributors),
-                context.getString(R.string.mobile_about_contributors_summary), ABOUT_CONTRIBUTORS));
         rows.add(icon(R.drawable.ic_about_code, SettingsRow.action(context.getString(R.string.about_source_code),
                 context.getString(R.string.about_source_code_url).replace("https://", ""),
                 page -> Utils.openLinkExt(page.requireContext(), context.getString(R.string.about_source_code_url)))));

@@ -182,6 +182,8 @@
     <string name="pin_unpin_from_sidebar">Fijar en Tú</string>
     <string name="mobile_settings_experimental">Experimental</string>
     <string name="mobile_settings_gestures">Gestos</string>
+    <string name="mobile_settings_gesture_fullscreen">Deslizar para la pantalla completa</string>
+    <string name="mobile_settings_gesture_fullscreen_summary">Hacia arriba sobre el vídeo para entrar, hacia abajo en el centro para salir</string>
     <string name="mobile_settings_gesture_brightness">Deslizar para el brillo</string>
     <string name="mobile_settings_gesture_brightness_summary">Arriba y abajo a la izquierda del vídeo a pantalla completa</string>
     <string name="mobile_settings_gesture_remember_brightness">Recordar el brillo</string>
@@ -199,6 +201,7 @@
 
     <!-- Player menu -->
     <string name="mobile_menu_more">Más</string>
+    <string name="mobile_menu_customize">Personalizar menú</string>
     <string name="mobile_menu_watch_regular">Ver en el reproductor normal</string>
     <string name="mobile_shorts_autoscroll">Desplazamiento automático</string>
     <string name="mobile_player_skip_segment">Saltar</string>
@@ -250,6 +253,8 @@
     <string name="mobile_comments_show_less">Mostrar menos</string>
     <string name="mobile_comments_open_replies">Abrir respuestas</string>
     <string name="mobile_comments_copy">Copiar comentario</string>
+    <string name="mobile_live_chat_copy_name">Copiar nombre</string>
+    <string name="mobile_live_chat_action_failed">No se pudo completar la acción. Inténtalo de nuevo.</string>
     <string name="mobile_comments_copied">Comentario copiado</string>
     <string name="mobile_comments_like">Me gusta el comentario</string>
     <string name="mobile_comments_unlike">Quitar me gusta</string>
@@ -459,6 +464,8 @@
     <string name="mobile_dislike_removed">Se ha quitado el «No me gusta»</string>
     <string name="mobile_rate_not_ready">El vídeo aún se está cargando. Vuelve a intentarlo en un momento.</string>
     <string name="mobile_rating_not_saved">No se ha podido guardar tu valoración. Comprueba la conexión y vuelve a intentarlo.</string>
+    <string name="mobile_download_waiting_title">Descargas en pausa por ahora</string>
+    <string name="mobile_download_waiting_text">Quedan por descargar: %1$d. El resto continúa solo.</string>
     <string name="mobile_download_started">Descarga iniciada</string>
     <string name="mobile_download_started_size">Descarga iniciada • %1$s</string>
     <string name="mobile_download_done">Descargado</string>
@@ -479,6 +486,11 @@
     <string name="mobile_download_error_link">El enlace de descarga ha caducado. Toca para reintentar.</string>
     <string name="mobile_download_done_title">Descarga completada</string>
     <string name="mobile_download_retry">Reintentar la descarga</string>
+    <string name="mobile_download_again">Descargar de nuevo</string>
+    <string name="mobile_download_keep_both">Conservar ambas</string>
+    <string name="mobile_download_keep_both_description">La nueva descarga se guarda junto a la anterior</string>
+    <string name="mobile_download_replace">Reemplazar</string>
+    <string name="mobile_download_replace_description">La descarga anterior se elimina cuando termina la nueva</string>
     <string name="mobile_download_cancel">Cancelar la descarga</string>
     <string name="mobile_download_delete">Eliminar la descarga</string>
     <string name="mobile_download_delete_all">Eliminar todas las descargas</string>
@@ -548,7 +560,7 @@
     <string name="mobile_about_share_short">Compartir</string>
     <string name="mobile_about_log_short">Enviar registro</string>
     <string name="mobile_about_creator">Creador</string>
-    <string name="mobile_about_coffee_note"><![CDATA[<font color="#FF5F56">●</font> <font color="#FFBD2E">●</font> <font color="#27C93F">●</font><br><br><font color="#4ADE80">$</font> meetube --gracias<br><font color="#E6EDF3">&#160;&#160;anuncios: 0 | patrocinios: saltados</font><br><font color="#8B949E">// hecho a las 3am a base de café<br>// ¿recarga? totalmente opcional :)</font>]]></string>
+    <string name="mobile_about_coffee_note"><![CDATA[<font color="#FF5F56">●</font> <font color="#FFBD2E">●</font> <font color="#27C93F">●</font><br><br><font color="#4ADE80">$</font> whoami<br><font color="#E6EDF3">&#160;&#160;Senior Programmer, Swadesh IT</font><br><font color="#8B949E">// Middle Badda, Dhaka, Bangladesh</font>]]></string>
     <string name="mobile_about_reporters">Quienes reportaron problemas</string>
     <string name="mobile_about_reporters_summary">Gracias a quienes reportaron problemas</string>
     <string name="mobile_about_reporters_note">Gracias a todas las personas que abrieron un issue. Cada reporte e idea hizo mejor a MeuTube.</string>
