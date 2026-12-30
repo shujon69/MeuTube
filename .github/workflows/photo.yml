@@ -1,0 +1,64 @@
+name: Round profile photo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  avatar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make round photo
+        run: |
+          set -eu
+          pip install --quiet pillow
+          curl -sfL -o /tmp/photo.jpg https://swadeshit.github.io/SHUJON/img/shujon.jpg
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+
+          S = 1536  # boro kore eke pore chhoto kora, jate kinara mosrin hoy
+          STOPS = [(45, 212, 191), (139, 92, 246), (244, 114, 182), (251, 191, 36), (45, 212, 191)]
+
+          def circle(inset):
+              m = Image.new('L', (S, S), 0)
+              ImageDraw.Draw(m).ellipse((inset, inset, S - 1 - inset, S - 1 - inset), fill=255)
+              return m
+
+          # Page-er moto rongin ring
+          ring = Image.new('RGBA', (S, S), (0, 0, 0, 0))
+          d = ImageDraw.Draw(ring)
+          for deg in range(360):
+              t = deg / 360 * (len(STOPS) - 1)
+              a, b = STOPS[int(t)], STOPS[int(t) + 1]
+              f = t - int(t)
+              color = tuple(round(x + (y - x) * f) for x, y in zip(a, b)) + (255,)
+              d.pieslice((0, 0, S - 1, S - 1), deg - 90, deg - 88.5, fill=color)
+          out = Image.new('RGBA', (S, S), (0, 0, 0, 0))
+          out.paste(ring, (0, 0), circle(0))
+          out.paste((7, 11, 31, 255), (0, 0), circle(42))
+
+          photo = Image.open('/tmp/photo.jpg').convert('RGBA').resize((S - 156, S - 156), Image.LANCZOS)
+          layer = Image.new('RGBA', (S, S), (0, 0, 0, 0))
+          layer.paste(photo, (78, 78))
+          out.paste(layer, (0, 0), circle(78))
+          out.resize((512, 512), Image.LANCZOS).save(
+              'mobile/src/stmobile/res/drawable-nodpi/about_avatar.webp', quality=92)
+          PY
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mobile
+          git diff --cached --quiet || git commit -m "Round profile photo in About"
+          git push
+          git tag -f v3.9.5
+          git push -f origin v3.9.5
+          gh workflow run release.yml --ref v3.9.5
