@@ -1,0 +1,84 @@
+name: Add About button
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  about:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Edit
+        run: |
+          python3 - <<'PY'
+          import pathlib
+
+          p = pathlib.Path('mobile/src/stmobile/java/com/newtube/mobile/ui/browse/MobileBrowseActivity.java')
+          s = p.read_bytes().decode('utf-8')
+          if 'youAboutPill' in s:
+              raise SystemExit(0)
+          old = """        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                          ViewGroup.LayoutParams.WRAP_CONTENT);
+                  params.gravity = android.view.Gravity.CENTER_HORIZONTAL;
+                  params.topMargin = Math.round(28 * dp);
+                  params.bottomMargin = Math.round(14 * dp);
+                  mYouRows.addView(support, params);
+          """
+          new = """        // Support-er dan pashe About
+                  TextView youAboutPill = new TextView(this);
+                  youAboutPill.setText("About");
+                  youAboutPill.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11);
+                  youAboutPill.setTextColor(ink);
+                  youAboutPill.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+                  android.graphics.drawable.GradientDrawable youAboutFill = new android.graphics.drawable.GradientDrawable(
+                          android.graphics.drawable.GradientDrawable.Orientation.LEFT_RIGHT, new int[] {from, to});
+                  youAboutFill.setCornerRadius(100 * dp);
+                  youAboutPill.setBackground(new android.graphics.drawable.RippleDrawable(
+                          android.content.res.ColorStateList.valueOf(0x33FFFFFF), youAboutFill, null));
+                  youAboutPill.setGravity(android.view.Gravity.CENTER);
+                  youAboutPill.setPadding(Math.round(13 * dp), Math.round(5 * dp), Math.round(13 * dp), Math.round(5 * dp));
+                  youAboutPill.setElevation(2 * dp);
+                  youAboutPill.setStateListAnimator(android.animation.AnimatorInflater.loadStateListAnimator(this, R.animator.press_3d));
+                  youAboutPill.setOnClickListener(v -> startActivity(com.newtube.mobile.ui.settings.MobileSettingsActivity.intent(
+                          this, com.newtube.mobile.ui.settings.SettingsPages.ABOUT)));
+
+                  LinearLayout youPills = new LinearLayout(this);
+                  youPills.setOrientation(LinearLayout.HORIZONTAL);
+                  youPills.setGravity(android.view.Gravity.CENTER);
+                  youPills.setClipChildren(false);
+                  youPills.setClipToPadding(false);
+                  youPills.addView(support, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                          ViewGroup.LayoutParams.WRAP_CONTENT));
+                  LinearLayout.LayoutParams youAboutParams = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                          ViewGroup.LayoutParams.MATCH_PARENT);
+                  youAboutParams.leftMargin = Math.round(10 * dp);
+                  youPills.addView(youAboutPill, youAboutParams);
+
+                  LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                          ViewGroup.LayoutParams.WRAP_CONTENT);
+                  params.topMargin = Math.round(28 * dp);
+                  params.bottomMargin = Math.round(14 * dp);
+                  mYouRows.addView(youPills, params);
+          """
+          if s.count(old) != 1:
+              raise SystemExit('Support button code not found')
+          p.write_bytes(s.replace(old, new).encode('utf-8'))
+          PY
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mobile
+          git diff --cached --quiet || git commit -m "Add About button next to Support"
+          git push
+          git tag -f v3.9.5
+          git push -f origin v3.9.5
+          gh workflow run release.yml --ref v3.9.5
