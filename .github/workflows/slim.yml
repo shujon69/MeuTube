@@ -1,0 +1,59 @@
+name: Remove Explore and reduce size
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  slim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Edit
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+
+          UI = 'mobile/src/stmobile/java/com/newtube/mobile/ui/'
+
+          def edit(path, pattern, new, done):
+              p = pathlib.Path(path)
+              s = p.read_bytes().decode('utf-8')
+              if re.search(done, s) and not re.search(pattern, s):
+                  return
+              s, n = re.subn(pattern, lambda m: new, s)
+              if n != 1:
+                  raise SystemExit(f'{path}: expected one match for {pattern}, found {n}')
+              p.write_bytes(s.encode('utf-8'))
+
+          # You tab-er Explore
+          edit(UI + 'browse/MobileBrowseActivity.java', r'if \(!explore\.isEmpty\(\)\) \{', 'if (false) { // Explore off',
+               r'// Explore off')
+          # Settings > Tabs-er Explore
+          edit(UI + 'settings/AppPages.java',
+               r'[ \t]*rows\.add\(SettingsRow\.header\(context\.getString\(R\.string\.mobile_you_explore\)\)\);\r?\n'
+               r'[ \t]*rows\.add\(YouSectionEditor\.row\(context, false\)\);\r?\n', '', r'mobile_you_library')
+          # MeuTune-er Explore tab
+          edit(UI + 'meetune/MeeTuneActivity.java',
+               r'[ \t]*menu\.add\(Menu\.NONE, EXPLORE, [^\n]*\n', '', r'menu\.add\(Menu\.NONE, HOME')
+          # Size: shudhu English ar Bangla resource
+          edit('mobile/build.gradle', r"localeFilters \+= \['en', 'ar',[^\]]*\]", "localeFilters += ['en', 'bn']",
+               r"localeFilters \+= \['en', 'bn'\]")
+          PY
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mobile
+          git diff --cached --quiet || git commit -m "Remove Explore, keep English and Bangla resources"
+          git push
+          git tag -f v3.9.5
+          git push -f origin v3.9.5
+          gh workflow run release.yml --ref v3.9.5
