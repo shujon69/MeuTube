@@ -3207,12 +3207,41 @@ public class MobileBrowseActivity extends MobileActivity
         support.setElevation(2 * dp);
         support.setStateListAnimator(android.animation.AnimatorInflater.loadStateListAnimator(this, R.animator.press_3d));
         support.setOnClickListener(v -> com.newtube.mobile.ui.settings.CoffeeSheet.show(this));
-        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+        // Support-er dan pashe About
+        TextView youAboutPill = new TextView(this);
+        youAboutPill.setText("About");
+        youAboutPill.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11);
+        youAboutPill.setTextColor(ink);
+        youAboutPill.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+        android.graphics.drawable.GradientDrawable youAboutFill = new android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.LEFT_RIGHT, new int[] {from, to});
+        youAboutFill.setCornerRadius(100 * dp);
+        youAboutPill.setBackground(new android.graphics.drawable.RippleDrawable(
+                android.content.res.ColorStateList.valueOf(0x33FFFFFF), youAboutFill, null));
+        youAboutPill.setGravity(android.view.Gravity.CENTER);
+        youAboutPill.setPadding(Math.round(13 * dp), Math.round(5 * dp), Math.round(13 * dp), Math.round(5 * dp));
+        youAboutPill.setElevation(2 * dp);
+        youAboutPill.setStateListAnimator(android.animation.AnimatorInflater.loadStateListAnimator(this, R.animator.press_3d));
+        youAboutPill.setOnClickListener(v -> startActivity(com.newtube.mobile.ui.settings.MobileSettingsActivity.intent(
+                this, com.newtube.mobile.ui.settings.SettingsPages.ABOUT)));
+
+        LinearLayout youPills = new LinearLayout(this);
+        youPills.setOrientation(LinearLayout.HORIZONTAL);
+        youPills.setGravity(android.view.Gravity.CENTER);
+        youPills.setClipChildren(false);
+        youPills.setClipToPadding(false);
+        youPills.addView(support, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT));
+        LinearLayout.LayoutParams youAboutParams = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.MATCH_PARENT);
+        youAboutParams.leftMargin = Math.round(10 * dp);
+        youPills.addView(youAboutPill, youAboutParams);
+
+        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT);
-        params.gravity = android.view.Gravity.CENTER_HORIZONTAL;
         params.topMargin = Math.round(28 * dp);
         params.bottomMargin = Math.round(14 * dp);
-        mYouRows.addView(support, params);
+        mYouRows.addView(youPills, params);
     }
 
     /** The last built You rows' inputs; null until the first build. */
