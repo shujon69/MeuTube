@@ -1,4 +1,3 @@
-
 # Builds and publishes signed MeuTube APKs.
 #
 # Push tag vX.Y.Z to publish a GitHub Release.
@@ -111,6 +110,9 @@ jobs:
 
           cp "$APK_DIR"/*.apk dist/
 
+          # Shudhu arm64-v8a ar universal prokash hobe
+          rm -f dist/*_armeabi-v7a.apk dist/*_x86.apk
+
           if ! ls dist/*.apk >/dev/null 2>&1; then
             echo "::error::No APK files found"
             exit 1
@@ -196,7 +198,6 @@ jobs:
             echo "| Your phone | APK |"
             echo "| :-- | :-- |"
             echo "| **Most phones** | [arm64-v8a](${URL}_arm64-v8a.apk) |"
-            echo "| **Low end phones** | [armeabi-v7a](${URL}_armeabi-v7a.apk) |"
             echo "| **Universal** | [universal](${URL}_universal.apk) |"
             echo
             cat changes.md
@@ -222,6 +223,11 @@ jobs:
             echo "Existing release found. Updating assets..."
 
             gh release upload "$TAG" dist/* --clobber
+
+            # Ager build-er bad deya file muche felo
+            for abi in armeabi-v7a x86; do
+              gh release delete-asset "$TAG" "MeuTube_${TAG#v}_$abi.apk" --yes || true
+            done
 
             gh release edit "$TAG" \
               --title "MeuTube $NAME" \
