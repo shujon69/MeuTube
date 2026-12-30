@@ -1,0 +1,162 @@
+name: Update to new version
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  VERSION: "3.9.5"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bring new version and keep MeuTube changes
+        run: |
+          set -eu
+          cat > "$RUNNER_TEMP/apply.py" <<'PY'
+          import os, pathlib, re
+
+          SUPPORT = 'https://swadeshit.github.io/SHUJON/'
+          REPO = 'shujon69/MeuTube'
+          MINE = 'https://github.com/' + REPO
+          UI = 'mobile/src/stmobile/java/com/newtube/mobile/ui/'
+          ROOTS = ('common/src/main', 'mobile/src/main', 'mobile/src/stmobile')
+
+          BRAND = re.compile(r'(?<![\w.])Mee(Tube|Tune)(?!\w|\.\w)')
+          TOKEN = re.compile(r'//[^\n]*|/\*.*?\*/|\'(?:\\.|[^\'\\\n])*\'|("(?:\\.|[^"\\\n])*")', re.S)
+          ATTR = re.compile(r'(android:(?:text|label|contentDescription|hint|title|summary|description)=")([^"]*)(")')
+          TEXT = re.compile(r'(<(string|item)\b[^>]*>)(.*?)(</\2>)', re.S)
+
+          def brand(t):
+              return BRAND.sub(r'Meu\1', t)
+
+          def read(p):
+              return pathlib.Path(p).read_bytes().decode('utf-8')
+
+          def write(p, s):
+              pathlib.Path(p).write_bytes(s.encode('utf-8'))
+
+          def edit(p, old, new, required=True):
+              s = read(p)
+              if old in s:
+                  write(p, s.replace(old, new))
+              elif required:
+                  raise SystemExit(f'{p}: expected text not found: {old}')
+
+          # 1. Nam
+          for root in ROOTS:
+              for p in pathlib.Path(root).rglob('*'):
+                  if p.suffix in ('.java', '.kt'):
+                      old = read(p)
+                      new = TOKEN.sub(lambda m: brand(m[1]) if m[1] else m[0], old)
+                  elif p.suffix == '.xml':
+                      old = read(p)
+                      new = old.replace('MeeTube', 'MeuTube') if p.name.startswith('strings') else old
+                      new = ATTR.sub(lambda m: m[1] + brand(m[2]) + m[3], new)
+                      new = TEXT.sub(lambda m: m[1] + brand(m[3]) + m[4], new)
+                  else:
+                      continue
+                  if new != old:
+                      write(p, new)
+
+          for name in ('CHANGELOG.md', 'CHANGELOG.es.md', 'CHANGELOG.vi.md', 'FEATURES.md', 'tools/update_manifest.py'):
+              if pathlib.Path(name).exists():
+                  write(name, brand(read(name).replace('Mee(?:Tune|Tube)', 'Meu(?:Tune|Tube)')))
+
+          # Release note theke mul app-er chhobi bad
+          for name in ('CHANGELOG.md', 'CHANGELOG.es.md', 'CHANGELOG.vi.md'):
+              if pathlib.Path(name).exists():
+                  write(name, re.sub(r'(?m)^!\[[^\n]*\n', '', read(name)))
+
+          # 2. APK nam, package ID, update-er thikana
+          edit('mobile/build.gradle', 'MeeTube_', 'MeuTube_')
+          edit('mobile/build.gradle', 'applicationId "io.yash.meetube"', 'applicationId "io.github.shujon69.meutube"')
+          edit('tools/update_manifest.py', 'MeeTube_', 'MeuTube_', required=False)
+          edit('tools/update_manifest.py', 'REPO = "yashoncode/meetube"', f'REPO = "{REPO}"')
+          edit('common/src/main/res/values/update_urls.xml', 'yashoncode/meetube/', REPO + '/')
+
+          # 3. Support link ar nijer repo
+          write(UI + 'settings/CoffeeSheet.java', '''package com.newtube.mobile.ui.settings;
+
+          import android.content.Context;
+
+          import com.liskovsoft.smartyoutubetv2.common.utils.Utils;
+
+          public final class CoffeeSheet {
+              private CoffeeSheet() { }
+
+              public static void show(Context context) {
+                  Utils.openLinkExt(context, "%s");
+              }
+          }
+          ''' % SUPPORT)
+          for teaser, title in (('tvTeaser', 'mobile_about_tv_title'), ('desktopTeaser', 'mobile_about_desktop_title')):
+              edit(UI + 'settings/SettingsPages.java',
+                   f'        rows.add(SettingsRow.custom(context.getString(R.string.{title}), SettingsPages::{teaser}));\n', '')
+          edit('mobile/src/stmobile/res/values/strings_settings.xml', 'https://buymeacoffee.com/yashwynth', SUPPORT, required=False)
+          for f in ('common/src/main/res/values/strings.xml', 'mobile/src/stmobile/res/values/strings_mobile.xml',
+                    UI + 'playback/Lyrics.java'):
+              edit(f, 'https://github.com/yashoncode/meetube', MINE, required=False)
+          edit(UI + 'common/ReportForm.java', 'yashoncode/meetube', REPO, required=False)
+
+          # 4. About-e nijer totthyo
+          PAGE = 'https://swadeshit.github.io/SHUJON/'
+          RES = 'mobile/src/stmobile/res/'
+          NOTE = ('<![CDATA[<font color="#FF5F56">●</font> <font color="#FFBD2E">●</font> <font color="#27C93F">●</font><br><br>'
+                  '<font color="#4ADE80">$</font> whoami<br><font color="#E6EDF3">&#160;&#160;Senior Programmer, Swadesh IT</font><br>'
+                  '<font color="#8B949E">// Middle Badda, Dhaka, Bangladesh</font>]]>')
+          VALUES = {'mobile_about_dev_name': 'MD. SUJAN MIAH', 'mobile_about_dev_handle': 'swadeshit.github.io/SHUJON',
+                    'mobile_about_dev_url': PAGE, 'mobile_about_coffee_cta': 'Contact me', 'mobile_about_coffee_note': NOTE}
+          for p in pathlib.Path(RES).glob('values*/strings*.xml'):
+              s = read(p)
+              new = s
+              for name, value in VALUES.items():
+                  new = re.sub(rf'(<string name="{name}"[^>]*>).*?(</string>)', lambda m: m[1] + value + m[2], new, flags=re.S)
+              if new != s:
+                  write(p, new)
+
+          pages = UI + 'settings/SettingsPages.java'
+          s = read(pages)
+          for kind in ('REPORTERS', 'CONTRIBUTORS'):
+              s = re.sub(rf'[ \t]*rows\.add\(SettingsRow\.page\([^;]*?ABOUT_{kind}\)\);\r?\n', '', s)
+          if re.search(r'summary\), ABOUT_(REPORTERS|CONTRIBUTORS)', s):
+              raise SystemExit('About rows were not removed')
+          write(pages, s)
+
+          from PIL import Image, ImageOps
+          ImageOps.fit(Image.open(os.environ['PHOTO']).convert('RGB'), (480, 480)).save(RES + 'drawable-nodpi/about_avatar.webp', quality=90)
+          PY
+          KEEP=".github/workflows README.md
+          mobile/src/stmobile/res/drawable-nodpi/ic_launcher_default.webp
+          mobile/src/stmobile/res/drawable-nodpi/ic_meetube_mark_default.png
+          mobile/src/stmobile/res/mipmap-anydpi-v26/app_icon.xml
+          $(git ls-files 'mobile/src/stmobile/res/mipmap-*dpi/app_icon.png')"
+          git fetch --no-tags https://github.com/yashoncode/meetube "refs/tags/v$VERSION"
+          git read-tree -u --reset FETCH_HEAD
+          git rm -rq --cached --ignore-unmatch .github/workflows
+          rm -rf .github/workflows
+          git checkout HEAD -- $KEEP
+          pip install --quiet pillow
+          export PHOTO="$RUNNER_TEMP/photo.jpg"
+          curl -sfL -o "$PHOTO" https://swadeshit.github.io/SHUJON/img/shujon.jpg
+          python3 "$RUNNER_TEMP/apply.py"
+          sed -i 's#shujon69/MyTube#shujon69/MeuTube#g; s/^cd MyTube$/cd MeuTube/' README.md
+          git add -A
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "Update to $VERSION"
+          git push
+          git tag -f "v$VERSION"
+          git push -f origin "v$VERSION"
+          gh workflow run release.yml --ref "v$VERSION"
