@@ -1467,8 +1467,6 @@ public final class AppPages {
                 on -> NavTabs.setShownInYou(context, MediaGroup.TYPE_HISTORY, on)));
         rows.add(SettingsRow.header(context.getString(R.string.mobile_you_library)));
         rows.add(YouSectionEditor.row(context, true)); // MEETUBE(you order): save each group's order on drop
-        rows.add(SettingsRow.header(context.getString(R.string.mobile_you_explore)));
-        rows.add(YouSectionEditor.row(context, false));
         rows.add(SettingsRow.note(context.getString(R.string.mobile_settings_tabs_note)));
 
         return new SettingsPages.Page(context.getString(R.string.mobile_settings_tabs), rows);

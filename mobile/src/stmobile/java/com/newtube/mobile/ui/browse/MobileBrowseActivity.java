@@ -3174,7 +3174,7 @@ public class MobileBrowseActivity extends MobileActivity
             addYouLines(library, 4); // MEETUBE(you page): small tiles, like Explore
         }
 
-        if (!explore.isEmpty()) {
+        if (false) { // Explore off
             addYouGroupLabel(getString(R.string.mobile_you_explore));
             addYouSectionRows(explore, 4);
         }
