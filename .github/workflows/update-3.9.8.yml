@@ -1,0 +1,139 @@
+name: Update to 3.9.8
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Merge new version
+        run: |
+          set -eu
+          git fetch --no-tags https://github.com/yashoncode/meetube refs/tags/v3.9.5
+          git update-ref refs/up/old "$(git rev-parse 'FETCH_HEAD^{commit}')"
+          git fetch --no-tags https://github.com/yashoncode/meetube refs/tags/v3.9.8
+          git update-ref refs/up/new "$(git rev-parse 'FETCH_HEAD^{commit}')"
+
+          # 3-way merge: nijer bodol thake, sudhu 3.9.5 -> 3.9.8 er poriborton jukto hoy
+          git merge-tree --write-tree --name-only --no-messages --merge-base=refs/up/old HEAD refs/up/new > "$RUNNER_TEMP/merge.txt" || true
+          TREE=$(head -n 1 "$RUNNER_TEMP/merge.txt")
+          git read-tree -u --reset "$TREE"
+          for f in $(tail -n +2 "$RUNNER_TEMP/merge.txt"); do
+            case "$f" in README.md|.github/*) continue ;; esac
+            git show "HEAD:$f" > "$RUNNER_TEMP/ours"
+            git show "refs/up/old:$f" > "$RUNNER_TEMP/base"
+            git show "refs/up/new:$f" > "$RUNNER_TEMP/theirs"
+            git merge-file -p --theirs "$RUNNER_TEMP/ours" "$RUNNER_TEMP/base" "$RUNNER_TEMP/theirs" > "$f"
+          done
+          git rm -rq --cached --ignore-unmatch .github/workflows
+          rm -rf .github/workflows
+          git checkout HEAD -- .github/workflows README.md
+
+          cat > "$RUNNER_TEMP/post.py" <<'PY'
+          import pathlib, re
+
+          SUPPORT = 'https://swadeshit.github.io/SHUJON/'
+          REPO = 'shujon69/MeuTube'
+          MINE = 'https://github.com/' + REPO
+          UI = 'mobile/src/stmobile/java/com/newtube/mobile/ui/'
+          ROOTS = ('common/src/main', 'mobile/src/main', 'mobile/src/stmobile')
+
+          BRAND = re.compile(r'(?<![\w.])Mee(Tube|Tune)(?!\w|\.\w)')
+          TOKEN = re.compile(r'//[^\n]*|/\*.*?\*/|\'(?:\\.|[^\'\\\n])*\'|("(?:\\.|[^"\\\n])*")', re.S)
+          ATTR = re.compile(r'(android:(?:text|label|contentDescription|hint|title|summary|description)=")([^"]*)(")')
+          TEXT = re.compile(r'(<(string|item)\b[^>]*>)(.*?)(</\2>)', re.S)
+
+          def brand(t):
+              return BRAND.sub(r'Meu\1', t)
+
+          def read(p):
+              return pathlib.Path(p).read_bytes().decode('utf-8')
+
+          def write(p, s):
+              pathlib.Path(p).write_bytes(s.encode('utf-8'))
+
+          def edit(p, old, new, required=True):
+              s = read(p)
+              if old in s:
+                  write(p, s.replace(old, new))
+              elif required:
+                  raise SystemExit(f'{p}: expected text not found: {old}')
+
+          # 1. Nam
+          for root in ROOTS:
+              for p in pathlib.Path(root).rglob('*'):
+                  if p.suffix in ('.java', '.kt'):
+                      old = read(p)
+                      new = TOKEN.sub(lambda m: brand(m[1]) if m[1] else m[0], old)
+                  elif p.suffix == '.xml':
+                      old = read(p)
+                      new = old.replace('MeeTube', 'MeuTube') if p.name.startswith('strings') else old
+                      new = ATTR.sub(lambda m: m[1] + brand(m[2]) + m[3], new)
+                      new = TEXT.sub(lambda m: m[1] + brand(m[3]) + m[4], new)
+                  else:
+                      continue
+                  if new != old:
+                      write(p, new)
+
+          for name in ('CHANGELOG.md', 'CHANGELOG.es.md', 'CHANGELOG.vi.md', 'FEATURES.md', 'tools/update_manifest.py'):
+              if pathlib.Path(name).exists():
+                  write(name, brand(read(name).replace('Mee(?:Tune|Tube)', 'Meu(?:Tune|Tube)')))
+
+          # Release note theke mul app-er chhobi bad
+          for name in ('CHANGELOG.md', 'CHANGELOG.es.md', 'CHANGELOG.vi.md'):
+              if pathlib.Path(name).exists():
+                  write(name, re.sub(r'(?m)^!\[[^\n]*\n', '', read(name)))
+
+          # 2. Conflict-er por nijer build setting thik rakha
+          def sub(path, pattern, new, done):
+              s = read(path)
+              s, n = re.subn(pattern, lambda m: new, s)
+              if n == 0 and done not in s:
+                  raise SystemExit(f'{path}: not found: {pattern}')
+              write(path, s)
+
+          G = 'mobile/build.gradle'
+          sub(G, r"localeFilters \+= \[[^\]]*\]", "localeFilters += ['en', 'bn']", "localeFilters += ['en', 'bn']")
+          sub(G, r'applicationId "io\.yash\.meetube"', 'applicationId "io.github.shujon69.meutube"', 'io.github.shujon69.meutube')
+          sub(G, r'MeeTube_', 'MeuTube_', 'MeuTube_')
+
+          # 3. Theme bad: gallery ar apply dutoi bondho
+          hits = list(pathlib.Path('mobile/src/stmobile/java').rglob('Look.java'))
+          if len(hits) != 1:
+              raise SystemExit(f'Look.java: {hits}')
+          sub(hits[0], r'(?<=boolean supported\(\) \{)[^}]*(?=\})', '\n        return false; // themes off\n    ', 'themes off')
+
+          # 4. Offline voice search bad: engine file na thakle option-i dekhay na
+          for so in pathlib.Path('mobile/src/stmobile/jniLibs').glob('*/libtinyasr.so'):
+              so.unlink()
+
+          # 5. Release note theke bad deya feature ar mul app-er chhobi
+          for name in ('CHANGELOG.md', 'CHANGELOG.es.md', 'CHANGELOG.vi.md'):
+              if pathlib.Path(name).exists():
+                  s = re.sub(r'(?m)^!\[[^\n]*\n', '', read(name))
+                  s = re.sub(r'(?m)^- \*\*(18 new themes|Offline voice search)[^\n]*\n', '', s)
+                  s = s.replace('New themes for the whole app, songs that circle your head, and a search that listens without the internet.',
+                                'Songs that circle your head, a bigger equalizer and more.')
+                  write(name, s)
+          PY
+          python3 "$RUNNER_TEMP/post.py"
+          git add -A
+
+      - name: Commit and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet || git commit -m "Update to 3.9.8 without themes and offline voice search"
+          git push
+          git tag -f v3.9.8
+          git push -f origin v3.9.8
+          gh workflow run release.yml --ref v3.9.8
