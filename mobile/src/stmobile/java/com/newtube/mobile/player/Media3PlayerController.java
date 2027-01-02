@@ -186,6 +186,8 @@ public class Media3PlayerController implements Player.Listener {
     private float mOriginalGain = 1f;
     /** MEETUNE(crossfade): 0..1 over the user's volume while a song fades in; 1 otherwise. */
     private float mFadeGain = 1f;
+    /** MEETUBE(mini close): 0..1 over everything else while the mini player is dragged away or leaves; 1 otherwise. */
+    private float mCardGain = 1f;
     /** The crossfade drives {@link #mFadeGain} (it set it below 1): song-change fades stay out of its way. */
     private boolean mExternalFade;
     /**
@@ -912,6 +914,14 @@ public class Media3PlayerController implements Player.Listener {
             NetPath.log(NetPath.context() + " wall-swap cancelled video=" + session.videoId);
             session.fail();
         }
+    }
+
+    /** MEETUBE(issue #845): the next open resumes here, over OkHttp: a new connection, not Cronet's slow one. */
+    public void leaveSlowRoute() {
+        noteRecoveryResume();
+        Media3SourceFactory.markCronetBypass(NetPath.networkId(mContext), "slow-media", "long-stall");
+        // Already on OkHttp the reload would take the same slow connection again. Closing one writes to it: not here.
+        new Thread(com.liskovsoft.sharedutils.okhttp.OkHttpManager::evictConnections, "LeaveSlowRoute").start();
     }
 
     private void noteRecoveryResume() {
@@ -1850,17 +1860,31 @@ public class Media3PlayerController implements Player.Listener {
             mPlayer.setVolume(playerVolume());
         }
         if (mAudioEffects != null) {
-            mAudioEffects.setFade(mFadeGain);
+            // The crossfade's two songs share the boost: it stays up, and their volumes make the blend.
+            mAudioEffects.setFade(mExternalFade ? mCardGain : mFadeGain * mCardGain);
         }
+    }
+
+    /** MEETUBE(mini close): apart from the user's volume and the crossfade's fade, so putting back 1 restores both. */
+    public void setCardGain(float gain) {
+        mCardGain = Math.max(0f, Math.min(1f, gain));
+        applyFadeGain(mFadeGain);
+    }
+
+    public float getCardGain() {
+        return mCardGain;
     }
 
     /**
      * media3's volume: the user's (at most 1, the session effect boosts past it) times loudness.
      * MEETUNE(crossfade, issue #444): a fade comes off the boost first ({@link AudioEffects#setFade}),
-     * then this - the first two thirds of a fade only take the boost down.
+     * then this - the first two thirds of a fade only take the boost down. Not in a crossfade, whose
+     * outgoing song plays under the same boost.
      */
     private float playerVolume() {
-        return Math.min(mUserVolume * mFadeGain, 1f) * (mTrimmed ? 1f : mLoudnessGain) * mOriginalGain;
+        float volume = mExternalFade ? Math.min(mUserVolume * mCardGain, 1f) * mFadeGain
+                : Math.min(mUserVolume * mFadeGain * mCardGain, 1f);
+        return volume * (mTrimmed ? 1f : mLoudnessGain) * mOriginalGain;
     }
 
     /** MEETUBE(voice-over): turns the original sound down under the translated voice; 1 restores it. */

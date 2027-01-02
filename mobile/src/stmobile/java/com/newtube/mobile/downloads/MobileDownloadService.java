@@ -148,13 +148,12 @@ public final class MobileDownloadService extends Service {
 
     /**
      * Stops an active item and removes it. The running job polls the flag at its next progress
-     * tick and drops the part files itself; a queued item simply leaves the registry.
+     * tick and drops its files itself; a queued item may have some too, from before a pause.
      */
     public static void cancel(Context context, DownloadItem item) {
         item.cancelRequested = true;
         if (item.state == DownloadItem.STATE_QUEUED) {
-            DownloadSubtitles.delete(context, item.id);
-            DownloadRegistry.instance(context).remove(item);
+            DownloadMenu.delete(context, item);
         }
     }
 
@@ -502,7 +501,7 @@ public final class MobileDownloadService extends Service {
                     .setProgress(100, Math.max(0, percent), percent < 0);
             builder.addAction(R.drawable.ic_player_pause, context.getString(R.string.mobile_download_action_pause),
                     actionIntent(context, item, ACTION_PAUSE));
-            builder.addAction(R.drawable.ic_sheet_close, context.getString(R.string.cancel),
+            builder.addAction(R.drawable.ic_sheet_close, context.getString(android.R.string.cancel),
                     actionIntent(context, item, ACTION_CANCEL));
         }
         return builder.build();

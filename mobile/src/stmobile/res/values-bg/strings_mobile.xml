@@ -64,6 +64,7 @@
     <string name="mobile_player_speed_mode">Режим на скоростта</string>
     <!-- That panel's title: "2× SPEED". -->
     <string name="mobile_player_speed_mode_title">СКОРОСТ %1$s×</string>
+    <string name="mobile_player_speed_lock">Дръпнете надолу за заключване</string>
     <string name="mobile_player_pip">Картина в картината</string>
     <string name="mobile_player_previous">Предишен</string>
     <string name="mobile_player_next">Следващ</string>
@@ -220,6 +221,7 @@
     <string name="mobile_launch_ripple_desc">Знакът за пускане изскача и от него се разлива стъклен пръстен</string>
     <string name="mobile_launch_off">Изключено</string>
     <string name="mobile_launch_off_desc">Отваря се направо Начало</string>
+    <string name="mobile_launch_original_desc">Първата: знакът за пускане се разтапя в матово стъкло</string>
     <string name="mobile_hype_title">Дайте тласък на този видеоклип</string>
     <string name="mobile_hype_points">Точки за тласък</string>
     <string name="mobile_comments_title">Коментари</string>
@@ -519,6 +521,8 @@
     <string name="mobile_settings_gesture_seek_summary">Настрани върху видеоклипа</string>
     <string name="mobile_settings_gesture_hold_speed">Задържане за скорост 2x</string>
     <string name="mobile_settings_gesture_hold_speed_summary">Задръжте върху видеоклипа, за да се ускори</string>
+    <string name="mobile_settings_gesture_shorts_hold">Задържане в Shorts</string>
+    <string name="mobile_settings_gesture_shorts_hold_hide">Скриване на бутоните</string>
     <string name="mobile_settings_gesture_hold_mode">Режим на скоростта при задържане</string>
     <string name="mobile_settings_gesture_hold_mode_summary">Плъзнете наляво или надясно при задържане, за да промените скоростта. Изкл.: само 2x</string>
     <string name="mobile_settings_auto_fullscreen">Отваряне на видеоклиповете на цял екран</string>
@@ -997,4 +1001,18 @@
     <string name="mobile_incognito_turn_off">Изключване на режим „Инкогнито“</string>
     <string name="mobile_incognito_sub">Гледаното и търсенията не се запазват</string>
     <string name="mobile_incognito_summary">Това, което гледате, пускате и търсите, не се запазва нито на този телефон, нито в акаунта ви, докато не изключите режима</string>
+    <string name="mobile_download_cancel_all">Отмяна на всички изтегляния</string>
+    <string name="mobile_download_cancel_all_title">Да се отменят ли всички изтегляния (%1$d)?</string>
+    <string name="mobile_download_cancel_all_body">Всичко, което още се изтегля, чака или е на пауза, се премахва. Завършените изтегляния остават.</string>
+    <string name="mobile_download_cancel_all_smart">Умният офлайн режим няма да започне нова партида, докато не я поискате от настройките му.</string>
+    <string name="mobile_download_cancel_all_keep">Продължаване на изтеглянето</string>
+    <string name="mobile_look_page">Цвят на страницата</string>
+    <string name="mobile_look_cards">Карти и менюта</string>
+    <string name="mobile_look_pattern">Шарка на страницата</string>
+    <string name="mobile_look_glow">Сияние</string>
+    <string name="mobile_look_lines">Линии</string>
+    <string name="mobile_look_dots">Точки</string>
+    <string name="mobile_look_save">Запазване като тема</string>
+    <string name="mobile_look_mine">Вашите теми</string>
+    <string name="mobile_look_make">Създайте своя</string>
 </resources>

@@ -34,8 +34,10 @@ import java.util.List;
 public final class SettingsPages {
     public static final String ROOT = "root";
     public static final String GENERAL = "general";
+    public static final String VOICE = "voice"; // MEETUBE(offline voice search)
     public static final String CUSTOMIZE = "customize";
     public static final String CUSTOMIZE_THEME = "customize_theme";
+    public static final String THEMES = "themes"; // MEETUBE(themes)
     public static final String CUSTOMIZE_LISTS = "customize_lists";
     public static final String CUSTOMIZE_PLAYER = "customize_player";
     public static final String CUSTOMIZE_BARS = "customize_bars";
@@ -89,10 +91,14 @@ public final class SettingsPages {
         switch (id) {
             case GENERAL:
                 return AppPages.general(context);
+            case VOICE:
+                return AppPages.voice(context);
             case CUSTOMIZE:
                 return AppPages.customize(context);
             case CUSTOMIZE_THEME:
                 return AppPages.customizeTheme(context);
+            case THEMES:
+                return AppPages.themes(context);
             case CUSTOMIZE_LISTS:
                 return AppPages.customizeLists(context);
             case CUSTOMIZE_PLAYER:

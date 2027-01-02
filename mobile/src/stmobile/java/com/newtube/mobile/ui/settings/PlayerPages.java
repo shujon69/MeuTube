@@ -281,6 +281,14 @@ public final class PlayerPages {
                 context.getString(R.string.mobile_settings_gesture_hold_speed_summary),
                 () -> PlayerGesturePrefs.isHoldSpeedOn(context),
                 on -> PlayerGesturePrefs.setHoldSpeedOn(context, on)));
+        // issue #846: with 2x off, a hold on a Short hides its buttons, so there is nothing to choose
+        SettingsRow.Choice<Integer> shortsHold = SettingsRow.choice(
+                context.getString(R.string.mobile_settings_gesture_shorts_hold));
+        shortsHold.option(context, R.string.mobile_player_hold_speed, PlayerGesturePrefs.SHORTS_HOLD_SPEED);
+        shortsHold.option(context, R.string.mobile_settings_gesture_shorts_hold_hide, PlayerGesturePrefs.SHORTS_HOLD_CLEAN);
+        rows.add(shortsHold.bind(() -> PlayerGesturePrefs.shortsHoldAction(context),
+                action -> PlayerGesturePrefs.setShortsHoldAction(context, action))
+                .enabledWhen(() -> PlayerGesturePrefs.isHoldSpeedOn(context)));
         rows.add(SettingsRow.toggle(context.getString(R.string.mobile_settings_gesture_hold_mode),
                 context.getString(R.string.mobile_settings_gesture_hold_mode_summary),
                 () -> PlayerGesturePrefs.isHoldSpeedModeOn(context),
@@ -1002,7 +1010,7 @@ public final class PlayerPages {
                 .option(context.getString(none), "");
         java.util.List<String[]> languages = new java.util.ArrayList<>();
         for (String code : new String[] {"en", "hi", "te", "ta", "kn", "ml", "mr", "bn", "gu", "pa", "ur", "ar",
-                "es", "fr", "de", "it", "pt", "ru", "uk", "bg", "el", "pl", "nl", "ro", "tr", "fa", "iw", "ja", "ko",
+                "es", "fr", "de", "it", "pt", "ru", "uk", "bg", "el", "pl", "cs", "nl", "ro", "tr", "fa", "iw", "ja", "ko",
                 "zh-Hans", "zh-Hant", "vi", "id", "th"}) {
             java.util.Locale locale = java.util.Locale.forLanguageTag(code);
             String name = locale.getDisplayName();

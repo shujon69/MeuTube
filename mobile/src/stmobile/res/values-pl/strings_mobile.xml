@@ -658,6 +658,7 @@
     <string name="mobile_launch_ripple_desc">Przycisk odtwarzania wyskakuje, a szklany pierścień rozchodzi się falą</string>
     <string name="mobile_launch_off">Wyłączona</string>
     <string name="mobile_launch_off_desc">Od razu otwiera stronę główną</string>
+    <string name="mobile_launch_original_desc">Ta pierwsza: przycisk odtwarzania roztapia się w matowe szkło</string>
     <string name="mobile_comments_timed_welcome">👋 Witaj w komentarzach na czas. W trakcie filmu pojawiają się tu komentarze o tym, co właśnie oglądasz. Następny pojawi się o %1$s.</string>
     <string name="mobile_channel_search">Szukaj na tym kanale</string>
     <string name="mobile_channel_search_hint">Szukaj na tym kanale</string>
@@ -855,6 +856,8 @@
     <string name="mobile_accounts_close_in">Zamknij (%1$d)</string>
     <string name="mobile_settings_gesture_hold_speed">Przytrzymaj, aby przyspieszyć 2x</string>
     <string name="mobile_settings_gesture_hold_speed_summary">Naciśnij i przytrzymaj film, aby odtwarzać go szybciej</string>
+    <string name="mobile_settings_gesture_shorts_hold">Przytrzymanie w Shorts</string>
+    <string name="mobile_settings_gesture_shorts_hold_hide">Ukryj przyciski</string>
     <string name="mobile_settings_gesture_hold_mode">Tryb prędkości podczas przytrzymania</string>
     <string name="mobile_settings_gesture_hold_mode_summary">Przesuń w lewo lub w prawo podczas przytrzymania, aby zmienić prędkość. Wyłączone: samo 2x</string>
     <string name="mobile_settings_auto_fullscreen">Otwieraj filmy na pełnym ekranie</string>
@@ -894,4 +897,19 @@
     <string name="mobile_incognito_summary">To, co oglądasz, odtwarzasz i wyszukujesz, nie jest zapisywane na tym telefonie ani na koncie, dopóki tego nie wyłączysz</string>
     <string name="mobile_player_speed_mode">Tryb prędkości</string>
     <string name="mobile_player_speed_mode_title">PRĘDKOŚĆ %1$s×</string>
+    <string name="mobile_player_speed_lock">Pociągnij w dół, aby zablokować</string>
+    <string name="mobile_download_cancel_all">Anuluj wszystkie pobierania</string>
+    <string name="mobile_download_cancel_all_title">Anulować wszystkie pobierania (%1$d)?</string>
+    <string name="mobile_download_cancel_all_body">Wszystko, co jeszcze się pobiera, czeka lub jest wstrzymane, zostanie usunięte. Ukończone pobrania zostaną.</string>
+    <string name="mobile_download_cancel_all_smart">Smart Offline nie zacznie kolejnej partii, dopóki nie poprosisz o nią w jego ustawieniach.</string>
+    <string name="mobile_download_cancel_all_keep">Pobieraj dalej</string>
+    <string name="mobile_look_page">Kolor strony</string>
+    <string name="mobile_look_cards">Karty i menu</string>
+    <string name="mobile_look_pattern">Wzór strony</string>
+    <string name="mobile_look_glow">Poświata</string>
+    <string name="mobile_look_lines">Linie</string>
+    <string name="mobile_look_dots">Kropki</string>
+    <string name="mobile_look_save">Zapisz jako motyw</string>
+    <string name="mobile_look_mine">Twoje motywy</string>
+    <string name="mobile_look_make">Stwórz własny</string>
 </resources>

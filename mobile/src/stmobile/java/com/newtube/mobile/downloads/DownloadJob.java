@@ -133,9 +133,9 @@ public final class DownloadJob {
             deleteParts(videoPart, audioPart);
         } catch (StreamFetcher.CancelledException e) {
             if (mItem.cancelRequested) {
-                deleteParts(videoPart, audioPart);
-                DownloadSubtitles.delete(mContext, mItem.id);
-                mRegistry.remove(mItem);
+                mRegistry.remove(mItem); // off the list at once
+                await(thumbnail); // it may still be on its way: its file goes too
+                DownloadMenu.delete(mContext, mItem);
                 return;
             }
             // Paused: the parts stay, and Resume appends to them.
@@ -177,7 +177,7 @@ public final class DownloadJob {
             fail(reason(e));
         }
         if (mItem.cancelRequested) {
-            mRegistry.remove(mItem);
+            DownloadMenu.delete(mContext, mItem);
             return false;
         }
         if (mItem.pauseRequested) {
@@ -506,7 +506,8 @@ public final class DownloadJob {
         if (mItem.videoItag != null && video == null) {
             throw new StreamFetcher.UrlRefusedException(0);
         }
-        if (mItem.audioItag != null && audio == null) {
+        if (mItem.audioItag != null && (audio == null // or this client doesn't list the dub that was picked
+                || DownloadOptions.isDub(mItem.audioTrack) && !DownloadOptions.isSameTrack(mItem.audioTrack, audio))) {
             throw new StreamFetcher.UrlRefusedException(0);
         }
 

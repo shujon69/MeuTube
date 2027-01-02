@@ -49,6 +49,15 @@ public class DownloadRegistryTest {
         assertSame(registry.find("running"), registry.findActive("running-video", DownloadOption.KIND_VIDEO));
         assertSame(registry.find("audio"), registry.findActive("running-video", DownloadOption.KIND_AUDIO));
         assertNull(registry.findActive("clip-video", DownloadOption.KIND_VIDEO));
+
+        // Cancelled while it waits, it leaves no file behind: it has some from before the interruption.
+        File thumb = new File(DownloadRegistry.dir(context), "running.jpg");
+        File part = new File(DownloadRegistry.partsDir(context), "running.video");
+        assertTrue(thumb.createNewFile() && part.createNewFile());
+        registry.find("running").thumbPath = thumb.getAbsolutePath();
+        MobileDownloadService.cancel(context, registry.find("running"));
+        assertNull(registry.find("running"));
+        assertFalse(thumb.exists() || part.exists());
     }
 
     /** Issue #803: Download again drops only the copy it was told to replace, and only once it is done. */
@@ -88,6 +97,28 @@ public class DownloadRegistryTest {
         assertTrue(song.song);
         assertTrue(song.isAudioOnly());
         assertFalse(DownloadItem.waiting("v", "t", "a", null, 720, false).isAudioOnly());
+    }
+
+    /** A Short is known as one before its file is here, also after a restart: it was listed as a wide video. */
+    @Test public void aShortIsKnownWhileItDownloads() throws Exception {
+        DownloadItem item = item("s", DownloadItem.STATE_QUEUED);
+        assertFalse(DownloadItem.fromJson(item.toJson()).isShort);
+        item.isShort = true;
+        assertTrue(DownloadItem.fromJson(item.toJson()).isShort);
+
+        Context context = RuntimeEnvironment.getApplication();
+        DownloadRegistry.instance(context).add(item);
+        DownloadsBridge bridge = DownloadsBridge.instance(context);
+        assertTrue(bridge.isShort(bridge.videoFor(item)));
+        item.isShort = false;
+        assertFalse(bridge.isShort(bridge.videoFor(item)));
+        assertFalse(bridge.isShort(null));
+    }
+
+    @Test public void aSmartOfflineBatchIsMostlyShorts() {
+        assertEquals(35, SmartOffline.shortsShare(50, true));
+        assertEquals(70, SmartOffline.shortsShare(100, true));
+        assertEquals(50, SmartOffline.shortsShare(50, false));
     }
 
     /** Issue #780: ten failures in a row stop the queue and wait in it, three times; fewer stay failed. */

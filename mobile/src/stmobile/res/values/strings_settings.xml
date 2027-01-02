@@ -608,6 +608,7 @@
     <string name="mobile_settings_sheet_amoled_desc">Pure black in dark mode, plain white in light mode</string>
     <string name="mobile_settings_sheet_mist">Mist</string>
     <string name="mobile_settings_sheet_mist_desc">A soft misty veil, the page behind blurred</string>
+    <string name="mobile_settings_sheet_liquid_desc">Clear glass that bends the page at its edges</string>
     <string name="mobile_settings_home_effect">Background effect</string>
     <string name="mobile_settings_home_effect_off_desc">Pages stay still</string>
     <string name="mobile_settings_home_effect_snow">Snow</string>
@@ -618,6 +619,7 @@
     <string name="mobile_settings_home_effect_stars_desc">A quiet starry sky that twinkles</string>
     <string name="mobile_settings_home_effect_note">Shows behind your feeds, the You page and search results in MeuTube and MeuTune, or only on Home. It uses a little more battery and can make scrolling slightly less smooth on older phones. It stops while Battery Saver or the phone\'s animations are off, and MeuTune\'s cover glow rests meanwhile.</string>
     <string name="mobile_settings_home_effect_glow_rest">Resting while a background effect is on, to keep scrolling smooth</string>
+    <string name="mobile_settings_home_effect_still">Animations are turned off (phone settings or Battery Saver), so pages show no effect</string>
     <string name="mobile_settings_home_effect_home_only">Only on Home</string>
     <string name="mobile_settings_home_effect_home_only_summary">Show it on MeuTube\'s and MeuTune\'s Home only, not on other pages</string>
     <string name="mobile_effects_hint">Try background effects</string>
@@ -828,6 +830,7 @@
     <string name="mobile_settings_subs_strip_summary">Show the row of channel pictures on top of Subscriptions</string>
     <string name="mobile_settings_subs_posts">Community posts on Subscriptions</string>
     <string name="mobile_settings_subs_posts_summary">Show your channels\' latest posts between the videos</string>
+    <string name="mobile_settings_home_posts">Community posts on Home</string>
     <string name="mobile_settings_haptics">Haptics</string>
     <string name="mobile_settings_haptics_summary">A small vibration on taps, drags and long presses</string>
     <string name="mobile_settings_haptics_shorts">Shorts swipe</string>
@@ -1138,4 +1141,13 @@
     <string name="mobile_settings_links_some">On for %1$d of %2$d addresses. Tap to add the rest</string>
     <string name="mobile_settings_links_off">Off. Tap, then add every address. If the YouTube app still opens them, turn off its supported links too</string>
     <string name="mobile_settings_links_choose">Choose in Android settings whether YouTube links from other apps open here</string>
+
+    <!-- MEETUBE(offline voice search) -->
+    <string name="voice_offline">Offline voice search</string>
+    <string name="voice_offline_summary">Listens on this phone, in the languages you pick</string>
+    <string name="voice_offline_note">Turn on the languages you speak. Each is downloaded once. The microphone in Search then listens on this phone, and your voice never leaves it.</string>
+    <string name="voice_offline_mic">Voice search needs the microphone</string>
+    <string name="voice_offline_listening">Listening…</string>
+    <string name="voice_offline_none">Didn\'t catch that</string>
+    <string name="voice_offline_failed">Couldn\'t download the language. Check your connection.</string>
 </resources>

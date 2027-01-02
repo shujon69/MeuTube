@@ -371,21 +371,28 @@ public final class MeeTuneLockScreen implements MeeTuneLockFace.Host {
 
     /** The player's lyrics in the lock screen's own form, sooner by the song's Lyrics offset. */
     @Nullable
-    private static MeeTuneLock.Words words(@Nullable Lyrics lyrics, boolean romanized, long offset) {
+    static MeeTuneLock.Words words(@Nullable Lyrics lyrics, boolean romanized, long offset) {
         if (lyrics == null || lyrics.lines.isEmpty()) return null;
         int count = lyrics.lines.size();
         CharSequence[] lines = new CharSequence[count];
         long[][][] words = lyrics.words != null ? new long[count][][] : null;
         for (int i = 0; i < count; i++) {
             lines[i] = lyrics.text(i, romanized);
-            Lyrics.Word[] in = words != null && i < lyrics.words.length ? lyrics.words[i] : null;
-            if (in == null || in.length == 0) continue;
-            words[i] = new long[in.length][];
-            for (int w = 0; w < in.length; w++) words[i][w] = new long[] {in[w].at - offset, in[w].end - offset, in[w].from, in[w].to};
+            if (words != null) words[i] = words(lyrics, i, offset);
         }
         long[] times = lyrics.times != null ? lyrics.times.clone() : null;
         for (int i = 0; times != null && i < times.length; i++) times[i] -= offset;
         return new MeeTuneLock.Words(lines, times, words);
+    }
+
+    /** One line's words, as {start ms, end ms, first letter, letter after the last}; null when they are not timed. */
+    @Nullable
+    static long[][] words(Lyrics lyrics, int line, long offset) {
+        Lyrics.Word[] in = lyrics.words != null && line < lyrics.words.length ? lyrics.words[line] : null;
+        if (in == null || in.length == 0) return null;
+        long[][] words = new long[in.length][];
+        for (int w = 0; w < in.length; w++) words[w] = new long[] {in[w].at - offset, in[w].end - offset, in[w].from, in[w].to};
+        return words;
     }
 
     // ------------------------------------------------------------------------------ its buttons

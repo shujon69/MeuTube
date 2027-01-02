@@ -147,6 +147,10 @@
     <string name="meetune_eq_sound">Sound</string>
     <string name="meetune_eq_off">Off</string>
     <string name="meetune_eq_note">Shapes MeuTune\'s songs inside the app, before they reach the phone. MeuTube videos keep their own sound.</string>
+    <string name="meetune_eq_band_count">%1$d bands</string>
+    <string name="meetune_eq_devices">Separate for each device</string>
+    <string name="meetune_eq_devices_note">Your phone and each pair of headphones or speaker keep their own equalizer. Connect one and set it here.</string>
+    <string name="meetune_eq_wired">Wired headphones</string>
     <string name="meetune_eq_dynamic">Dynamic</string>
     <string name="meetune_eq_manual">Manual</string>
     <string name="meetune_eq_tone">Tone</string>
@@ -210,7 +214,6 @@
     <string name="meetune_button_cast">Cast button</string>
     <string name="meetune_button_queue">Queue button</string>
     <string name="meetune_button_comments">Comments button</string>
-    <string name="meetune_button_summary">In the player\'s bottom row</string>
     <string name="meetune_best_part_pill">Best part button</string>
     <string name="meetune_fold">When the bar hides</string>
     <string name="meetune_fold_both">Home and Search</string>
@@ -277,6 +280,7 @@
     <string name="meetune_info_audio">Audio</string>
     <!-- Settings: Spatial sound (issue #262) -->
     <string name="meetune_spatial">Spatial sound</string>
+    <string name="meetune_spatial_and_8d">Spatial sound and 8D</string>
     <string name="meetune_spatial_off_summary">Songs as they were recorded</string>
     <string name="meetune_spatial_light">Light</string>
     <string name="meetune_spatial_light_summary">A wider stage on headphones, close to the original</string>
@@ -286,6 +290,8 @@
     <string name="meetune_spatial_cinema_summary">The widest and roomiest, with a deeper bass</string>
     <string name="meetune_spatial_wide">Wide</string>
     <string name="meetune_spatial_wide_summary">Crisp and wide, the stereo pushed out</string>
+    <string name="meetune_spatial_orbit" translatable="false">8D</string>
+    <string name="meetune_spatial_orbit_summary">The song slowly circles your head, for headphones</string>
     <string name="meetune_enhance">Enhance sound</string>
     <string name="meetune_enhanced">Enhanced sound</string>
     <string name="meetune_enhance_summary">Tunes itself to each song: gently lifts dull treble and weak bass, and calms harsh or boomy sound. Songs that already sound balanced barely change</string>
@@ -323,7 +329,7 @@
     <string name="meetune_stream_mobile">On mobile data</string>
     <string name="meetune_stream_note">Mobile data also covers hotspots and other metered networks</string>
     <string name="meetune_set_group_music">Music</string>
-    <string name="meetune_set_sound_playback">Sound and playback</string>
+    <string name="meetune_set_headphones">Headphones</string>
     <string name="meetune_speed_dial">Speed dial</string>
     <string name="meetune_cover_glow">Cover glow</string>
     <string name="meetune_cover_glow_summary">A soft glow behind each cover. Turn it off for smoother scrolling</string>
@@ -396,6 +402,8 @@
     <string name="meetune_canvas_mobile_summary">Fetch music video loops on mobile data too, about 3 MB a song</string>
     <string name="meetune_canvas_light">Lighter loops</string>
     <string name="meetune_canvas_light_summary">Cut loops from the 480p video, about half the size</string>
+    <string name="meetune_canvas_lyrics">Lyrics on the full screen canvas</string>
+    <string name="meetune_canvas_lyrics_summary">Tap the canvas to hide the controls, and the lyrics play at the bottom</string>
     <string name="meetune_canvas_note">A loop is fetched once and plays from the phone after. The canvas holds still in battery saver, when the phone is hot, and with animations off.</string>
     <string name="meetune_canvas_song_off">No canvas for this song</string>
     <string name="meetune_canvas_song_on">Show canvas for this song</string>

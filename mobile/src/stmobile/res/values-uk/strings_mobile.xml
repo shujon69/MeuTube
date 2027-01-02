@@ -52,6 +52,7 @@
     <string name="mobile_player_release_to_cancel">Відпустіть, щоб скасувати</string>
     <string name="mobile_player_speed_mode">Керування швидкістю</string>
     <string name="mobile_player_speed_mode_title">ШВИДКІСТЬ %1$s×</string>
+    <string name="mobile_player_speed_lock">Потягніть вниз, щоб закріпити</string>
     <string name="mobile_player_pip">Картинка в картинці</string>
     <string name="mobile_player_previous">Попереднє</string>
     <string name="mobile_player_next">Далі</string>
@@ -192,6 +193,7 @@
     <string name="mobile_launch_ripple_desc">Значок відтворення виринає, від нього розходиться скляне кільце</string>
     <string name="mobile_launch_off">Вимкнено</string>
     <string name="mobile_launch_off_desc">Відкриває одразу головну</string>
+    <string name="mobile_launch_original_desc">Найперша: значок відтворення тане й стає матовим склом</string>
     <string name="mobile_hype_title">Підтримати це відео (Hype)</string>
     <string name="mobile_hype_points">Бали Hype</string>
     <string name="mobile_comments_title">Коментарі</string>
@@ -444,6 +446,8 @@
     <string name="mobile_settings_gesture_seek_summary">Убік по відео</string>
     <string name="mobile_settings_gesture_hold_speed">Утримувати для швидкості 2x</string>
     <string name="mobile_settings_gesture_hold_speed_summary">Натисніть і утримуйте відео для прискорення відтворення</string>
+    <string name="mobile_settings_gesture_shorts_hold">Утримання в Shorts</string>
+    <string name="mobile_settings_gesture_shorts_hold_hide">Приховати кнопки</string>
     <string name="mobile_settings_gesture_hold_mode">Керування швидкістю під час утримання</string>
     <string name="mobile_settings_gesture_hold_mode_summary">Проведіть ліворуч або праворуч під час утримання, щоб змінити швидкість. Вимк.: лише 2x</string>
     <string name="mobile_settings_auto_fullscreen">Відкривати відео на весь екран</string>
@@ -894,4 +898,18 @@
     <string name="mobile_incognito_turn_off">Вимкнути режим інкогніто</string>
     <string name="mobile_incognito_sub">Відтворення й пошуки не зберігаються</string>
     <string name="mobile_incognito_summary">Перегляди, відтворення й пошукові запити не зберігаються ні на телефоні, ні в обліковому записі, доки ви не вимкнете цей режим</string>
+    <string name="mobile_download_cancel_all">Скасувати всі завантаження</string>
+    <string name="mobile_download_cancel_all_title">Скасувати всі завантаження (%1$d)?</string>
+    <string name="mobile_download_cancel_all_body">Усе, що ще завантажується, очікує або призупинене, буде видалено. Завершені завантаження залишаться.</string>
+    <string name="mobile_download_cancel_all_smart">Розумний офлайн не почне нову партію, доки ви не попросите про це в його налаштуваннях.</string>
+    <string name="mobile_download_cancel_all_keep">Продовжити завантаження</string>
+    <string name="mobile_look_page">Колір сторінки</string>
+    <string name="mobile_look_cards">Картки й меню</string>
+    <string name="mobile_look_pattern">Візерунок сторінки</string>
+    <string name="mobile_look_glow">Сяйво</string>
+    <string name="mobile_look_lines">Лінії</string>
+    <string name="mobile_look_dots">Крапки</string>
+    <string name="mobile_look_save">Зберегти як тему</string>
+    <string name="mobile_look_mine">Ваші теми</string>
+    <string name="mobile_look_make">Створіть свою</string>
 </resources>
